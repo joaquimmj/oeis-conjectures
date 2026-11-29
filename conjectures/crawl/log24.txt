@@ -1,0 +1,6 @@
+Conjecture author:"Peter Bala" 110
+Conjecture author:"Vladimir Shevelev" 220
+Conjecture author:"Michel Dekking" 224
+Conjecture author:"Douglas R. Hofstadter" 224
+Conjecture author:"Aviezri S. Fraenkel" 226
+Conjecture author:"Benoit Cloitre" "a(n)" 336
