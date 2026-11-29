@@ -72,3 +72,4 @@
 - 2026-11-19 : A171947 (5 conjectures, description de Hofstadter) prouvées ; A128440 réduite, non résolue. Total 335.
 - 2026-11-19 : A081692, A081693 (Kimberling 2017) prouvées. Total 337.
 - 2026-11-19 : A045671, A045672 (Kimberling 2017) prouvées (blocs + Dumont-Thomas). Total 339.
+- 2026-11-29 : A086398 : bornes de Kimberling prouvées (via A026363, lot 6). Total 340.

@@ -1,0 +1,1 @@
+%C A086398 Kimberling's conjecture is true: by Dekking (A285301, A284753) and Fokkink-Joshi, a(n) = A284753(n) - 1 = 2*A026363(n) - 1, which gives the morphic description, and then n*(1+sqrt(3)) - a(n) = 2*(n*(1+sqrt(3))/2 - A026363(n)) + 1 lies in (-1, 2+sqrt(3)] by the exact bounds -1 < n*(1+sqrt(3))/2 - A026363(n) <= (1+sqrt(3))/2. - _Joaquim Manji-Jung_, Nov 29 2026
