@@ -132,3 +132,10 @@
 | A190163 | R. J. Mathar (Jul 22 2022) | n ≥ 6 | transcrite à la main (`prove_man.py`) |
 | A186185 | R. J. Mathar (May 07 2024) | n ≥ 6 | transcrite à la main (`prove_man.py`) |
 | A108630 (**mixte**) | R. J. Mathar (Sep 27 2014) | fausse telle qu'écrite (échoue en n = 7, 8, …) ; vraie pour n ≥ 7 après le décalage n → n+1 (b(m) = a(m−1)) | nom de l'entrée |
+| A034267 | R. J. Mathar (Feb 10 2025) | n ≥ 2 | forme close hypergéométrique de l'entrée (`hyper.py`) |
+| A060774 | R. J. Mathar (Oct 31 2015) | n ≥ 5 (fausse en n = 4) | forme close hypergéométrique de l'entrée (`hyper.py`) |
+| A060774 | R. J. Mathar (Oct 31 2015) | n ≥ 3 (fausse en n = 2) | forme close hypergéométrique de l'entrée (`hyper.py`) |
+| A228329 | R. J. Mathar (Sep 08 2013) | n ≥ 2 | forme close hypergéométrique de l'entrée (`hyper.py`) |
+| A228330 | R. J. Mathar (Sep 08 2013) | n ≥ 2 | forme close hypergéométrique de l'entrée (`hyper.py`) |
+| A228331 | R. J. Mathar (Sep 08 2013) | n ≥ 3 | forme close hypergéométrique de l'entrée (`hyper.py`) |
+| A228333 | R. J. Mathar (Dec 04 2013) | n ≥ 2 | forme close hypergéométrique de l'entrée (`hyper.py`) |

@@ -92,3 +92,4 @@
 - 2026-11-30 : 21 récurrences de Mathar de plus (g.f. donnée dans le nom de l'entrée). Total 465.
 - 2026-11-30 : 9 récurrences de plus (g.f. par réversion de série). Total 474.
 - 2026-11-30 : 16 récurrences de plus (g.f. transcrites à la main) : 15 vraies, A108630 fausse telle qu'écrite et vraie après décalage. Total 490.
+- 2026-11-30 : 6 récurrences de plus (formes closes hypergéométriques). Total 496.

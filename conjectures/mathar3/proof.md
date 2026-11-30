@@ -1,4 +1,4 @@
-# Lot 13 : 127 récurrences nouvelles vraies et une mixte (A108630) P-finies conjecturées par R. J. Mathar (2011–2020), prouvées
+# Lot 13 : 133 récurrences nouvelles vraies et une mixte (A108630) P-finies conjecturées par R. J. Mathar (2011–2020), prouvées
 
 **Entrées.** Voir `table.md` : entrée, auteur et date de la conjecture, domaine prouvé, source de la g.f.
 Il s'agit de toutes les entrées du crawl qui ont une récurrence conjecturée « Conjecture: … a(n−1) … = 0 », sans
@@ -66,6 +66,15 @@ la g.f. x·A(x) : elle est alors prouvée pour m ≥ 7. Mathar a vraisemblableme
 - A072100 : aucun facteur de l'équation ne colle aux données.
 
 Contrôle : `check5.py`, 0 échec.
+
+## Formes closes hypergéométriques (`hyper.py`, 6 entrées)
+
+A034267, A060774 (deux récurrences), A228329, A228330, A228331, A228333. L'entrée donne a(n) = Σ c_i h_i(n), où
+les h_i sont des produits de binômes et de fractions rationnelles en n. Pour chaque h_i, Σ_k p_k(n) h_i(n−k)/h_i(n)
+se réduit (combsimp) à la fraction rationnelle nulle. La récurrence vaut donc dès que tous les h_i(n−k) sont
+génériques ; les petits n sont décidés par les données. Pour A060774, a(0) = 1 n'obéit pas à la forme close : la
+première récurrence est fausse en n = 4 et vraie pour n ≥ 5, et la seconde est fausse en n = 2 et vraie pour
+n ≥ 3. Contrôle : `check_hyper.py` (forme close en entiers exacts, récurrence testée jusqu'à n = 299), 0 échec.
 
 ## Suites à série génératrice exponentielle (`egf2.py`, 9 entrées)
 
