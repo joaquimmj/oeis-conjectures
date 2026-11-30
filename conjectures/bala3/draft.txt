@@ -1,0 +1,6 @@
+A237757: replace "Conjectural g.f.:" by "G.f.:" and add
+  Proof: taking least part m, there are 2m parts >= m with at least one equal to m; subtracting m from each part gives a partition of n-2m^2 into at most 2m-1 parts. Hence g.f. Sum_{m>=1} q^(2m^2)/Prod_{k=1..2m-1}(1-q^k). - [author], Nov 2026
+A048285: replace "Conjectural g.f.:" by "G.f.:" and add
+  G.f.: Sum_{H>=0} x^H * Prod_{h=1..H} 1/(1 - x - x^2 - ... - x^h) (equivalent, since 1-2x+x^i = (1-x)(1-x-...-x^(i-1))). Proof: a path U^a1 D^b1 ... U^ak D^bk has weakly increasing peaks iff a_{i+1} >= b_i; at each peak height h the descents b in [1..h] form a composition, giving the factor 1/(1-x-...-x^h); H is the last (maximal) peak height. - [author], Nov 2026
+A167638: replace "Conjecture:" by a proved formula and add
+  Proof: with G(t,y) = Sum_{m>=1} N_m(y) t^m (Narayana polynomials, G = t(1+G)(1+yG)) one has t*G'/G = 1/sqrt(1-2t(1+y)+t^2(1-y)^2) = Sum_{n>=0} g(n,y) t^n, so exp(Sum_{n>=1} g(n,y) t^n/n) = G/t; set t = x^2, y = 1+x and compare with the g.f. above. - [author], Nov 2026

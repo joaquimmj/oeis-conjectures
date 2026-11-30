@@ -90,6 +90,7 @@ check scripts, Walnut scripts and outputs, draft OEIS comment). None of it has b
 | A101513, A143772 | Sloane's conjectures (1)-(4) on a coprimality triangle; Wilson's gcd conjecture | by hand (explicit prime bounds; Dirichlet) |
 | A049473, A001953, A001954, A047863 | Kimberling's zeta(3)-tail conjecture; Stephan's congruences | by hand (exact telescoping; periodicity mod p) |
 | A007820, A066802, A103885 | Bala's conjectures: m^2 divides S(2m,m) (m odd); C(6n,3n) = [x^n] G^(2n); A103885 via Lagrange | by hand / exact algebraic reduction |
+| A237757, A048285, A167638 | Bala's conjectural g.f.s (partitions with 2*min = #parts; Dyck paths with nondecreasing peaks; Narayana exp-form) | by hand (bijection; decomposition by peak height; t G'/G = 1/sqrt(Delta)) |
 | A078841 | Wilson's conjecture a(n+1)/a(n) -> 2 for the n-th n-almost prime | by hand (a(n) = 2^n t(n+1), prime number theorem) |
 | A005427 | Hadjicostas's general Josephus conjecture, every k >= 2 | by hand (survivor recursion = ceiling recursion) |
 | A120160 | Hadjicostas's Josephus and base-5/4 conjectures (proved for every base (k+1)/k) | by hand |

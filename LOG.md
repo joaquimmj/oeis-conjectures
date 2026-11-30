@@ -83,3 +83,4 @@
 - 2026-11-30 : A128103 (Bala 2020) prouvée. Total 351.
 - 2026-11-30 : A007837 et A185895 (conj. 3) : congruences de Gauss prouvées. Total 353.
 - 2026-11-30 : A032312 (Gauss, Bala) prouvée. Total 354.
+- 2026-11-30 : A237757, A048285, A167638 (g.f. conjecturales de Bala) prouvées. Total 357.
