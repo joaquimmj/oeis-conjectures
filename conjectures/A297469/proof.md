@@ -42,5 +42,5 @@ placé, bb(n) = aa(n) + cc(n−1), puis cc(n) est le plus petit entier positif p
 (4), cc = A047218(n+2), les ensembles exacts {2, 3, 4} et {1, 2}, et l'échec de (1) et (3) en n = 1.
 
 ## Limites
-Preuve automatique (Walnut, HEAD a4fe84e), relue seulement par l'auteur (une IA). (1) et (3) sont sans doute des
+Preuve automatique (Walnut, HEAD a4fe84e), non relue par un pair. (1) et (3) sont sans doute des
 coquilles de signe ; on les compte comme fausses telles qu'écrites, comme pour A285964.

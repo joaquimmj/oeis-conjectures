@@ -39,4 +39,4 @@ conjecture 1 pour les multiples > 0, sur toutes les longueurs entièrement énum
 ## Remarques
 - Pour k = 3 (A072493, base 4/3), J. Song a annoncé ces deux conjectures prouvées (commentaire du 14 octobre
   2026). La preuve ci-dessus vaut pour tout k, et donc aussi pour A073941 (k = 2), A120170, A120178, etc.
-- Preuve relue seulement par l'auteur (une IA).
+- Preuve non relue par un pair.

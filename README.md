@@ -19,8 +19,7 @@ not refereed yet). Part I is the original note on binary morphic words; the othe
 - [A366860](https://oeis.org/A366860), [A371176](https://oeis.org/A371176), [A005427](https://oeis.org/A005427):
   Gutkovskiy's nested recursions for every k, Kotesovec's exponent, Hadjicostas's Josephus conjecture for every k.
 
-Every proof has been checked by programs, but none has been refereed. The work was done with the help of an AI
-system; see the section "Reliability" of the paper.
+Every proof has been checked by programs, but none has been refereed; see the section "Reliability" of the paper.
 
 ## The first result: A284364
 

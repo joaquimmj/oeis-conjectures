@@ -34,7 +34,7 @@ placé, et enfin d(n) = a(n) + b(n) + c(n).
 avec le décalage et leur échec en n = 0 sans décalage, la récurrence (v) et d = a + b + c.
 
 ## Limites
-Preuve automatique, relue seulement par l'auteur (une IA). Le statut « faux tel qu'écrit » repose sur une erreur
+Preuve automatique, non relue par un pair. Le statut « faux tel qu'écrit » repose sur une erreur
 d'indexation évidente. À signaler avec tact : la correction proposée est de remplacer n par n + 1.
 
 ## Travaux antérieurs (trouvés après coup)

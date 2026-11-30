@@ -52,4 +52,4 @@ On montre H(n−1) ⇒ H(n), pour n > 1500.
 - (5) n'est pas traitée.
 - Le minimum de l'inégalité explicite est cherché sur une grille géométrique (pas de 5 %) jusqu'à 10¹². Au-delà,
   la monotonie est argumentée sans calcul.
-- Preuve relue seulement par l'auteur (une IA).
+- Preuve non relue par un pair.
