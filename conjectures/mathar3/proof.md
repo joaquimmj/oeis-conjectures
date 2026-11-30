@@ -1,4 +1,4 @@
-# Lot 13 : 103 récurrences nouvelles (107 prouvées) P-finies conjecturées par R. J. Mathar (2011–2020), prouvées
+# Lot 13 : 112 récurrences nouvelles (116 prouvées) P-finies conjecturées par R. J. Mathar (2011–2020), prouvées
 
 **Entrées.** Voir `table.md` : entrée, auteur et date de la conjecture, domaine prouvé, source de la g.f.
 Il s'agit de toutes les entrées du crawl qui ont une récurrence conjecturée « Conjecture: … a(n−1) … = 0 », sans
@@ -29,6 +29,24 @@ enchaînée (« a = b »), ou avec un décalage d'offset : 29 de plus sont prouv
 Pour ces entrées, la série génératrice figure dans le nom (« Expansion of … »), qui en est donc la définition.
 On applique la même preuve (`prove_more.handle`), sans hypothèse supplémentaire sur la provenance.
 Contrôle : `check3.py results3.json` (sortie `check3.out`, 0 échec).
+
+## g.f. définies par réversion de série (`prove_rev.py`, 9 entrées)
+
+On traduit chaque définition de l'entrée en équation P(x, Y) = 0 (avec B = rév(…) et, selon le cas, A = B/x,
+A = B² ou A = 1 + B). Les variables auxiliaires sont éliminées par résultant.
+- A085614 : Y − 3Y² + 2Y³ = x.
+- A158826 : F₃(Y) = x, avec F₁(u) = u(1 − u).
+- A200312 : (1 + xY²)² = Y²(1 − 12x²Y²).
+- A218045 : (2x − B)² = B²(1 − 4B − 4B²), avec A = B².
+- A368633 : (1 + 4B − 6B² − 2x)² = 1 + 4B − 4B², avec B = xY.
+- A392211 : (3 + 14Y − 20Y² − 8x)² = 9(1 + 4Y − 4Y²).
+- A006605 : B/M(B) = x (M de Motzkin), avec B = xY, d'où x²Y⁴ + xY² − Y + 1 = 0.
+- A006343 : B = x(1 + B²C(B)) (C de Catalan), avec B = xY.
+- A098746 : B = x(1+B)c(B/(1+B)), avec A = 1 + B.
+
+Quand on lève un radical au carré, on peut introduire des racines parasites ; le facteur retenu est celui que
+la série des données satisfait. Contrôle : `check4.py` (données prolongées à 120 termes, P = 0 mod x¹¹⁰ ;
+réversion directe pour A085614), 0 échec.
 
 ## Suites à série génératrice exponentielle (`egf2.py`, 9 entrées)
 

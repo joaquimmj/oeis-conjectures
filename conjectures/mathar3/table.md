@@ -107,3 +107,12 @@
 | A247173 | R. J. Mathar (Jan 25 2020) | n ≥ 5 | nom de l'entrée |
 | A276310 | R. J. Mathar (Sep 17 2016) | n ≥ 3 | nom de l'entrée |
 | A276314 | R. J. Mathar (Sep 17 2016) | n ≥ 4 | nom de l'entrée |
+| A085614 | R. J. Mathar (Oct 18 2013) | n ≥ 4 | réversion (voir proof.md) |
+| A158826 | R. J. Mathar (Aug 30 2021) | n ≥ 6 | réversion (voir proof.md) |
+| A200312 | R. J. Mathar (Nov 17 2011) | n ≥ 2 | réversion (voir proof.md) |
+| A218045 | R. J. Mathar (Dec 02 2025) | n ≥ 5 (fausse en n = 4) | réversion (voir proof.md) |
+| A368633 | R. J. Mathar (Jan 24 2024) | n ≥ 5 | réversion (voir proof.md) |
+| A392211 | R. J. Mathar (Feb 24 2026) | n ≥ 6 | réversion (voir proof.md) |
+| A006605 | R. J. Mathar (May 30 2014) | n ≥ 3 | réversion (voir proof.md) |
+| A006343 | R. J. Mathar (Feb 20 2020) | n ≥ 5 | réversion (voir proof.md) |
+| A098746 | R. J. Mathar (May 30 2014) | n ≥ 4 | réversion (voir proof.md) |
