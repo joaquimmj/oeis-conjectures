@@ -107,4 +107,4 @@ récurrence est prouvée pour n ≥ 3 et elle est effectivement fausse en n = 2.
   contrôle confirme qu'elle coïncide avec toutes les données. Je n'ai pas reprouvé chaque g.f. depuis la
   définition combinatoire.
 - Les preuves sont mécaniques. Leur seul intérêt est que ces 86 conjectures restaient ouvertes dans les entrées.
-- Vérifié seulement par l'auteur (une IA) et par les deux programmes.
+- Vérifié par les deux programmes ; non relu par un pair.

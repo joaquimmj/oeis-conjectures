@@ -80,4 +80,4 @@ OEIS, et vérification du lemme en y = 2 et y = 3.
 - Pour A048285, Dastidar et Wallner (arXiv:2402.17849, 2024), cités dans l'entrée, étudient ces chemins et des
   compositions. La formule (★), dont les facteurs 1/(1 − S_h) sont des séries de compositions, y figure
   peut-être déjà ; je ne l'ai pas vérifié.
-- Preuves relues seulement par l'auteur (une IA).
+- Preuves non relues par un pair.

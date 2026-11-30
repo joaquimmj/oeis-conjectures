@@ -27,5 +27,5 @@ vaut 1,015.
 
 ## Remarques
 - La preuve n'utilise que t_{k+1}/t_k → 1, qui découle du théorème des nombres premiers (et même de « p_{k+1}/p_k → 1 »).
-- Preuve relue seulement par l'auteur (une IA). Nouveauté à vérifier : l'énoncé a pu être noté ailleurs, mais
+- Preuve non relue par un pair. Nouveauté à vérifier : l'énoncé a pu être noté ailleurs, mais
   l'entrée ne cite aucune preuve.

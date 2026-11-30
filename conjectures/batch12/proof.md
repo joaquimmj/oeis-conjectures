@@ -53,4 +53,4 @@ z(n) = 3z(n−1) − 3z(n−2) pour n ≥ 3, avec z(2) = 1 et z(3) = 3 = a(0), a
   entrées ne sont pas comptées ; la preuve de la cubique de Somos pour A047098 reste valable.
 
 - Ces preuves sont routinières. L'intérêt est seulement que les conjectures restaient ouvertes dans les entrées.
-- Preuves relues seulement par l'auteur (une IA).
+- Preuves non relues par un pair.

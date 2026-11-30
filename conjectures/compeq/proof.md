@@ -73,4 +73,4 @@ changement (D = 1).
   determined ») ; le calcul ne la vérifie que sur un nombre fini de termes. Pour la preuve elle-même, c'est sans
   importance : elle s'applique à tout couple complémentaire qui satisfait l'équation et les valeurs initiales.
   Celles-ci fixent en effet les premiers termes, qui servent de base.
-- Preuve relue seulement par l'auteur (une IA).
+- Preuve non relue par un pair.

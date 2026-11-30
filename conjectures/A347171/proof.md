@@ -106,4 +106,4 @@ Dans chaque cas, b(n) = ⌊n/2⌋ − ⌊(n+1)/4⌋ vaut respectivement m, m, m 
 ## Limites
 - Article de Doche et Mendès France non lu : hôte inaccessible depuis la session. L'entrée OEIS (Ryde, 2021)
   le présente comme une conjecture. **À vérifier avant toute diffusion** : l'article contient-il déjà une preuve ?
-- Preuve relue seulement par l'auteur (une IA) ; chaque étape est vérifiée numériquement, mais pas par un pair humain.
+- Preuve non relue par un pair ; chaque étape est vérifiée numériquement.
