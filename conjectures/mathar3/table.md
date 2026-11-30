@@ -77,3 +77,12 @@
 | A247471 | R. J. Mathar (Jul 22 2022) | n ≥ 8 (fausse en n = 7) | Emeric Deutsch |
 | A386368 | R. J. Mathar (Jul 30 2025) | n ≥ 4 (fausse en n = 3) | entrée (sans signature) |
 | A392976 | R. J. Mathar (Jan 29 2026) | n ≥ 5 | entrée (sans signature) |
+| A000704 | R. J. Mathar | n ≥ 5 | e.g.f. de l'entrée |
+| A000986 | R. J. Mathar | n ≥ 5 | e.g.f. de l'entrée |
+| A002627 | R. J. Mathar | n ≥ 2 | e.g.f. de l'entrée |
+| A010845 | R. J. Mathar | n ≥ 2 | e.g.f. de l'entrée |
+| A080894 | R. J. Mathar | n ≥ 3 | e.g.f. de l'entrée |
+| A227918 | R. J. Mathar | n ≥ 5 | e.g.f. de l'entrée |
+| A272261 | R. J. Mathar | n ≥ 2 | e.g.f. de l'entrée |
+| A278992 | R. J. Mathar | n ≥ 5 | e.g.f. de l'entrée |
+| A111942 | R. J. Mathar | n ≥ 3 (fausse en n = 2, hors du domaine n > 2 annoncé) | e.g.f. de l'entrée |

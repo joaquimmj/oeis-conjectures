@@ -87,3 +87,4 @@
 - 2026-11-30 : lot 12 (A047098, A025756, A054341, A048775, A002104, A008676, A057083) prouvé. Total 364.
 - 2026-11-30 : lot 13, 48 récurrences de Mathar prouvées (mathar3/). Total 412.
 - 2026-11-30 : lot 13 étendu (équations « satisfies », séries auxiliaires) : 29 récurrences de plus, 77 au total ; contrôles corrigés (récurrences longues désormais testées). Total 441.
+- 2026-11-30 : 9 récurrences de Mathar pour des e.g.f. (somme de R·e^H, réduction exacte) prouvées. Total 450.

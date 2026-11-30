@@ -1,4 +1,4 @@
-# Lot 13 : 77 récurrences P-finies conjecturées par R. J. Mathar (2011–2020), prouvées
+# Lot 13 : 86 récurrences P-finies conjecturées par R. J. Mathar (2011–2020), prouvées
 
 **Entrées.** Voir `table.md` : entrée, auteur et date de la conjecture, domaine prouvé, source de la g.f.
 Il s'agit de toutes les entrées du crawl qui ont une récurrence conjecturée « Conjecture: … a(n−1) … = 0 », sans
@@ -24,6 +24,18 @@ enchaînée (« a = b »), ou avec un décalage d'offset : 29 de plus sont prouv
    A247471, A386368. Les auteurs ne
    précisait pas de domaine ; ces conjectures sont donc vraies à partir du seuil indiqué.
 
+## Suites à série génératrice exponentielle (`egf2.py`, 9 entrées)
+
+A000704, A000986, A002627, A010845, A080894, A111942, A227918, A272261, A278992. L'e.g.f. de l'entrée s'écrit
+f = Σ_i R_i e^{H_i}, avec R_i et H_i dans ℚ(x)[s]/(s² − Δ) (pour A111942, on a aussi un terme R·T, avec
+T = arccos(1 − x²/2) et T′ = 1/√(1 − x²/4)). On pose b(n) = a(n)/n! et on note r l'ordre de la récurrence. Alors
+Σ p_k(n) a(n−k) = (n−r)!·Σ q_k(n) b(n−k), avec q_k(n) = p_k(n)·Π_{j=k}^{r−1}(n−j), qui sont des polynômes.
+L'opérateur L = Σ x^k q_k(θ+k) s'applique terme à terme, de façon exacte, grâce à (R e^H)′ = (R′ + R H′) e^H.
+Dans les 9 cas, tous les coefficients des termes exponentiels non triviaux sont nuls, et la partie restante est
+un polynôme de degré D. La récurrence vaut donc pour n ≥ max(D+1, r). Pour A111942, Mathar annonçait n > 2 : la
+récurrence est prouvée pour n ≥ 3 et elle est effectivement fausse en n = 2. Contrôle : `check_egf.py`
+(développement de la formule d'origine par sympy, comparé aux données) ; sortie : `check_egf.out`.
+
 ## Contrôle indépendant (`check.py`/`check.out` pour le premier passage, `check2.py`/`check2.out` pour le second)
 
 - Développement de chaque g.f. par `sympy.series`, comparé aux données OEIS (25 termes).
@@ -38,5 +50,5 @@ enchaînée (« a = b »), ou avec un décalage d'offset : 29 de plus sont prouv
   Hanna, Stanley, Bevan, Russell, Eremin, Deutsch, etc.) et présentée comme un fait, non comme une conjecture. Le
   contrôle confirme qu'elle coïncide avec toutes les données. Je n'ai pas reprouvé chaque g.f. depuis la
   définition combinatoire.
-- Les preuves sont mécaniques. Leur seul intérêt est que ces 77 conjectures restaient ouvertes dans les entrées.
+- Les preuves sont mécaniques. Leur seul intérêt est que ces 86 conjectures restaient ouvertes dans les entrées.
 - Vérifié seulement par l'auteur (une IA) et par les deux programmes.
