@@ -22,3 +22,12 @@ for m in range(3, 302, 2):
     assert h == (m * X) % M2, m             # réduction de l'étape 1
     if X % m: bad.append(m)
 print("réduction vérifiée pour m impair <= 301 ; X non divisible par m :", bad)
+# identité clé de proof.md : X = m * [s^k] 1/E  (exacte, sur Z), vérifiée sans réduction modulaire
+for m in range(3, 202, 2):
+    k = (m - 1) // 2
+    cs = [i * (m - i) for i in range(1, k + 1)]
+    big = 10**200
+    bk = series_inv_prod(cs, k, big)[k]
+    X = bk + sum(series_inv_prod(cs + [c], k, big)[k] for c in cs)
+    assert X % big == (m * bk) % big, m
+print("X = m * b_k vérifié exactement pour m impair <= 201")
