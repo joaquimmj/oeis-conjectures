@@ -116,3 +116,19 @@
 | A006605 | R. J. Mathar (May 30 2014) | n ≥ 3 | réversion (voir proof.md) |
 | A006343 | R. J. Mathar (Feb 20 2020) | n ≥ 5 | réversion (voir proof.md) |
 | A098746 | R. J. Mathar (May 30 2014) | n ≥ 4 | réversion (voir proof.md) |
+| A071264 | R. J. Mathar (Dec 10 2015) | n ≥ 2 | transcrite à la main (`prove_man.py`) |
+| A071722 | R. J. Mathar (Aug 25 2013) | n ≥ 3 | transcrite à la main (`prove_man.py`) |
+| A108629 | R. J. Mathar (Jan 24 2020) | n ≥ 6 | transcrite à la main (`prove_man.py`) |
+| A182894 | R. J. Mathar (Jun 14 2016) | n ≥ 7 | transcrite à la main (`prove_man.py`) |
+| A182904 | R. J. Mathar (Jun 14 2016) | n ≥ 7 | transcrite à la main (`prove_man.py`) |
+| A191309 | R. J. Mathar (Jun 14 2016) | n ≥ 4 | transcrite à la main (`prove_man.py`) |
+| A191313 | R. J. Mathar (Jun 14 2016) | n ≥ 5 | transcrite à la main (`prove_man.py`) |
+| A211278 | R. J. Mathar (Jun 09 2013) | n ≥ 4 | transcrite à la main (`prove_man.py`) |
+| A162479 | R. J. Mathar (Nov 17 2011) | n ≥ 5 | transcrite à la main (`prove_man.py`) |
+| A157100 | R. J. Mathar (Feb 05 2015) | n ≥ 4 | transcrite à la main (`prove_man.py`) |
+| A103138 | R. J. Mathar (Dec 14 2011) | n ≥ 3 | transcrite à la main (`prove_man.py`) |
+| A187256 | R. J. Mathar (Nov 16 2011) | n ≥ 4 | transcrite à la main (`prove_man.py`) |
+| A190160 | R. J. Mathar (Jul 22 2022) | n ≥ 9 | transcrite à la main (`prove_man.py`) |
+| A190163 | R. J. Mathar (Jul 22 2022) | n ≥ 6 | transcrite à la main (`prove_man.py`) |
+| A186185 | R. J. Mathar (May 07 2024) | n ≥ 6 | transcrite à la main (`prove_man.py`) |
+| A108630 (**mixte**) | R. J. Mathar (Sep 27 2014) | fausse telle qu'écrite (échoue en n = 7, 8, …) ; vraie pour n ≥ 7 après le décalage n → n+1 (b(m) = a(m−1)) | nom de l'entrée |

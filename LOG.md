@@ -91,3 +91,4 @@
 - 2026-11-30 : audit a posteriori : A010845, A105695, A162477, A166587, A047098, A057083 étaient déjà réglées dans leur entrée (« follows easily », « verified ») ; retirées du décompte. Total 444.
 - 2026-11-30 : 21 récurrences de Mathar de plus (g.f. donnée dans le nom de l'entrée). Total 465.
 - 2026-11-30 : 9 récurrences de plus (g.f. par réversion de série). Total 474.
+- 2026-11-30 : 16 récurrences de plus (g.f. transcrites à la main) : 15 vraies, A108630 fausse telle qu'écrite et vraie après décalage. Total 490.

@@ -1,4 +1,4 @@
-# Lot 13 : 112 récurrences nouvelles (116 prouvées) P-finies conjecturées par R. J. Mathar (2011–2020), prouvées
+# Lot 13 : 127 récurrences nouvelles vraies et une mixte (A108630) P-finies conjecturées par R. J. Mathar (2011–2020), prouvées
 
 **Entrées.** Voir `table.md` : entrée, auteur et date de la conjecture, domaine prouvé, source de la g.f.
 Il s'agit de toutes les entrées du crawl qui ont une récurrence conjecturée « Conjecture: … a(n−1) … = 0 », sans
@@ -47,6 +47,25 @@ A = B² ou A = 1 + B). Les variables auxiliaires sont éliminées par résultant
 Quand on lève un radical au carré, on peut introduire des racines parasites ; le facteur retenu est celui que
 la série des données satisfait. Contrôle : `check4.py` (données prolongées à 120 termes, P = 0 mod x¹¹⁰ ;
 réversion directe pour A085614), 0 échec.
+
+## g.f. transcrites à la main (`prove_man.py`, 16 entrées)
+
+Le lecteur automatique rate des notations comme C^4, « where q = sqrt(1−4z²) » ou « G = 1 + zG + z²G(G−1) ». Ces
+g.f. sont donc transcrites à la main dans `prove_man.py` ; la source de chacune est le nom ou une formule de
+l'entrée, et elle est confrontée aux données. Une série auxiliaire G est éliminée par résultant. Les
+récurrences écrites sous la forme « n·a(n) = … » sont remises sous la forme « … = 0 ».
+
+**A108630 (mixte).** Telle qu'écrite, avec l'offset 1 de l'entrée, la récurrence de Mathar est fausse : elle
+échoue en n = 7, 8, 9, … sur les données. Elle devient vraie après le décalage b(m) = a(m−1), c'est-à-dire pour
+la g.f. x·A(x) : elle est alors prouvée pour m ≥ 7. Mathar a vraisemblablement utilisé l'offset 0.
+
+**Non traitées.**
+- A045994 : la g.f. 1/(1 − x(1+x)M(x)) de l'entrée ne coïncide pas avec les données (1, 1, 3, 8, … contre
+  1, 1, 3, 7, …) ; la formule de l'entrée semble donc erronée.
+- A187259 : la récurrence est tronquée dans l'entrée même.
+- A072100 : aucun facteur de l'équation ne colle aux données.
+
+Contrôle : `check5.py`, 0 échec.
 
 ## Suites à série génératrice exponentielle (`egf2.py`, 9 entrées)
 

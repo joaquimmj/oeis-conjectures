@@ -92,7 +92,7 @@ check scripts, Walnut scripts and outputs, draft OEIS comment). None of it has b
 | A007820, A066802, A103885 | Bala's conjectures: m^2 divides S(2m,m) (m odd); C(6n,3n) = [x^n] G^(2n); A103885 via Lagrange | by hand / exact algebraic reduction |
 | A237757, A048285, A167638 | Bala's conjectural g.f.s (partitions with 2*min = #parts; Dyck paths with nondecreasing peaks; Narayana exp-form) | by hand (bijection; decomposition by peak height; t G'/G = 1/sqrt(Delta)) |
 | A025756, A054341, A048775, A002104, A008676 | Mathar's P-recurrences, Layman's floor formula, Sykora's M^3 = 1 identity (2009-2012) | exact reduction modulo the algebraic equation; ODE; period 15 |
-| 112 entries (see conjectures/mathar3/table.md; 4 more proved but already settled in the entries) | Mathar's conjectured P-recurrences (2011-2022) | exact: radicals eliminated by resultants, operator reduced modulo the algebraic equation |
+| 128 entries (see conjectures/mathar3/table.md; A108630 is false as written, true after an index shift; 4 more proved but already settled in the entries) | Mathar's conjectured P-recurrences (2011-2022) | exact: radicals eliminated by resultants, operator reduced modulo the algebraic equation |
 | A078841 | Wilson's conjecture a(n+1)/a(n) -> 2 for the n-th n-almost prime | by hand (a(n) = 2^n t(n+1), prime number theorem) |
 | A005427 | Hadjicostas's general Josephus conjecture, every k >= 2 | by hand (survivor recursion = ceiling recursion) |
 | A120160 | Hadjicostas's Josephus and base-5/4 conjectures (proved for every base (k+1)/k) | by hand |
