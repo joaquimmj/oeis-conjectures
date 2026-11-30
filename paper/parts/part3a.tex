@@ -293,7 +293,7 @@ precision: $E_{27}=4.1068$, $E_{28}=4.1618$. Iterating the bound from $k=28$ to 
 $\delta\le9.5\ln k/k$ gives $D_k\le D_{10^4}+4.75(\ln^2k-\ln^210^4)\ll k/2$. Hence $E_k=O(\log^2k)$ and
 $\beta(n)/\log_2n\to1$. \end{proof}
 \begin{remark}[A shorter route, and prior work] The limit also follows from de Bruijn's asymptotic expansion
-for binary partitions (1948), recorded by Flajolet in \oeis{A000123}: with $L_2=\log2$,
+for binary partitions~\cite{dB}, recorded by Flajolet in \oeis{A000123}: with $L_2=\log2$,
 $\log a(n)=\frac1{2L_2}\log^2\frac n{\log n}+\bigl(\frac12+\frac{1+\log L_2}{L_2}\bigr)\log n-\bigl(1+\frac{\log L_2}{L_2}\bigr)\log\log n
 +\Phi\bigl(\log\frac n{\log n}/L_2\bigr)+o(1)$ with $\Phi$ of period $1$. Taking the difference between $2n$ and $n$, the
 periodic terms cancel up to $o(1)$ and $\log a(2n)-\log a(n)=\log n-\log\log n+\log(2\log2)+o(1)$, which gives the

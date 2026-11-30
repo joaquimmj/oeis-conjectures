@@ -69,10 +69,15 @@ Entry & $a(n)=$ & labelled\\\midrule\endhead
 \tinput tables/compeq.tex 
 \bottomrule\end{longtable}}
 
+\paragraph{Audit of December 1, 2026.} On a Linux machine with Python 3.13 (without sympy), the checks of Part I
+were re-run: \texttt{check\_handproofs.py}, \texttt{exact\_A284364.py} (both counterexamples confirmed in exact integer
+arithmetic), \texttt{discrepancy\_exact.py} and \texttt{attainment.py} give the recorded results. The divisibility of
+Section~\ref{s:A007820} was checked again for odd $m\le151$. The \Walnut{} scripts were not re-run in this audit.
+
 \section{Draft comments for the OEIS}\label{a:drafts}
 For each entry, the repository contains a draft comment in the format of the OEIS, reproduced here as it stands.
-The drafts of the original note (\texttt{drafts/}) come first, then those of the branch \texttt{conjectures}.
+The drafts of the original note (\texttt{drafts/}) come first, then those of the folder \texttt{conjectures/}.
 Where a draft still reads ``Nov xx 2026'', the date is filled in at submission. The drafts for \oeis{A284364},
-\oeis{A284365}, \oeis{A284366} (published), \oeis{A284677}, \oeis{A045671} and \oeis{A045672} (under review) have
-already been submitted.
+\oeis{A284365}, \oeis{A284366}, \oeis{A284677}, \oeis{A045671} and \oeis{A045672} have been submitted and are
+published in the OEIS.
 \tinput tables/drafts.tex 

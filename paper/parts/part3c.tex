@@ -220,7 +220,8 @@ all composites of an interval $I_n=(v_{n-1},v_n]$. If $H(n-1)$ holds, an unplace
 if $2p$ is in row $n-1$ (otherwise all multiples of $p$ exceed $v_{n-1}$), and a composite $c\in I_n$ is eligible as
 soon as $I_{n-1}$, which consists of $L_{n-1}$ consecutive integers whose composites all lie in row $n-1$, has
 length at least $\sqrt{v_n}+1$, since it then contains a multiple of the least prime factor of $c$. The
-Montgomery--Vaughan bound $\pi(x+y)-\pi(x)\le2y/\log y$ and the Rosser--Schoenfeld bound $\pi(x)<1.25506\,x/\log x$
+Montgomery--Vaughan bound $\pi(x+y)-\pi(x)\le2y/\log y$~\cite{MV} and the Rosser--Schoenfeld bound
+$\pi(x)<1.25506\,x/\log x$~\cite{RoS}
 give $(n-P_n)/(\sqrt{v_{n+1}}+1)\ge1.083$ for $1500\le n\le10^{12}$ (minimum at $n=1500$, the ratio then increases
 towards $\sqrt2$), hence $H(n-1)\Rightarrow H(n)$ for $n>1500$; $H(n)$ is checked directly for $3\le n\le1500$
 (\texttt{A101513/sim.py}, all integers below $583\,511$). Statements (2)--(4) are read off $H(n)$, and a prime
