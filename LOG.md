@@ -74,3 +74,4 @@
 - 2026-11-19 : A045671, A045672 (Kimberling 2017) prouvées (blocs + Dumont-Thomas). Total 339.
 - 2026-11-29 : A086398 : bornes de Kimberling prouvées (via A026363, lot 6). Total 340.
 - 2026-11-29 : A122399, A338040 (Bala 2022) prouvées. Total 342.
+- 2026-11-30 : A066802 (Bala 2022) prouvée (Lagrange + réduction exacte). Total 343.
