@@ -77,3 +77,4 @@
 - 2026-11-30 : A066802 (Bala 2022) prouvée (Lagrange + réduction exacte). Total 343.
 - 2026-11-30 : A002414, A002467 (Plouffe 1992-93), immédiates. Total 345.
 - 2026-11-30 : A103885 (Bala) prouvée. Total 346.
+- 2026-11-30 : A007820 : preuve pour n premier, réduction vérifiée ; cas composé ouvert (non compté).
