@@ -70,7 +70,7 @@ def handle(A):
         out = []
         for rl in recs:
             try:
-                terms = parse_rec(rl.replace("^", "**").replace("D-finite with recurrence", "").replace("D-finite with", ""))
+                terms = parse_rec(rl.replace("^", "**"))
             except Exception: out.append(("analyse impossible", "", rl[:80])); continue
             if not terms: continue
             n0 = max(terms)

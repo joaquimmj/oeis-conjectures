@@ -48,3 +48,32 @@
 | A257290 | R. J. Mathar (Sep 24 2016) | n ≥ 3 | entrée (sans signature) |
 | A257300 | R. J. Mathar (Sep 24 2016) | n ≥ 6 | entrée (sans signature) |
 | A257515 | R. J. Mathar (Jun 07 2016) | n ≥ 8 | entrée (sans signature) |
+| A064088 | R. J. Mathar (Jun 07 2013) | n ≥ 2 | entrée (sans signature) |
+| A064089 | R. J. Mathar (Jun 07 2013) | n ≥ 2 | entrée (sans signature) |
+| A064091 | R. J. Mathar (Jun 07 2013) | n ≥ 2 | entrée (sans signature) |
+| A064092 | R. J. Mathar (Jun 07 2013) | n ≥ 2 | entrée (sans signature) |
+| A089324 | R. J. Mathar (Nov 24 2012) | n ≥ 6 | entrée (sans signature) |
+| A090826 | R. J. Mathar (Jul 09 2013) | n ≥ 3 | entrée (sans signature) |
+| A095981 | R. J. Mathar (Nov 23 2014) | n ≥ 7 | entrée (sans signature) |
+| A125267 | R. J. Mathar (Jun 17 2016) | n ≥ 4 | entrée (sans signature) |
+| A128096 | R. J. Mathar (Jun 17 2016) | n ≥ 6 | entrée (sans signature) |
+| A128652 | R. J. Mathar (Oct 16 2017) | n ≥ 4 (fausse en n = 3) | Joerg Arndt |
+| A134424 | R. J. Mathar (Jul 24 2022) | n ≥ 10 | entrée (sans signature) |
+| A159769 | R. J. Mathar (May 30 2014) | n ≥ 5 | entrée (sans signature) |
+| A159772 | R. J. Mathar (May 30 2014) | n ≥ 7 | entrée (sans signature) |
+| A162477 | R. J. Mathar (Nov 17 2011) | n ≥ 4 | Ilya Gutkovskiy |
+| A171847 | R. J. Mathar (Jul 22 2022) | n ≥ 10 | entrée (sans signature) |
+| A171849 | R. J. Mathar (Jul 22 2022) | n ≥ 10 | entrée (sans signature) |
+| A171851 | R. J. Mathar (Jul 22 2022) | n ≥ 9 | entrée (sans signature) |
+| A171853 | R. J. Mathar (Dec 07 2017) | n ≥ 8 | entrée (sans signature) |
+| A182881 | R. J. Mathar (Jun 14 2016) | n ≥ 4 | entrée (sans signature) |
+| A190166 | R. J. Mathar (Apr 09 2019) | n ≥ 6 | entrée (sans signature) |
+| A190169 | R. J. Mathar (Apr 09 2019) | n ≥ 8 | entrée (sans signature) |
+| A191319 | R. J. Mathar (Dec 07 2017) | n ≥ 4 | entrée (sans signature) |
+| A225887 | R. J. Mathar (May 23 2014) | n ≥ 3 | entrée (sans signature) |
+| A243255 | R. J. Mathar (Jul 15 2017) | n ≥ 4 | entrée (sans signature) |
+| A243760 | R. J. Mathar (Jun 07 2016) | n ≥ 6 | entrée (sans signature) |
+| A243814 | R. J. Mathar (Jan 25 2020) | n ≥ 6 | entrée (sans signature) |
+| A247471 | R. J. Mathar (Jul 22 2022) | n ≥ 8 (fausse en n = 7) | Emeric Deutsch |
+| A386368 | R. J. Mathar (Jul 30 2025) | n ≥ 4 (fausse en n = 3) | entrée (sans signature) |
+| A392976 | R. J. Mathar (Jan 29 2026) | n ≥ 5 | entrée (sans signature) |

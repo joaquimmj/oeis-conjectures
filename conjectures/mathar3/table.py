@@ -1,7 +1,7 @@
 # Tableau des récurrences prouvées (depuis results.json) -> table.md
 import json, re
 from prove_all import E
-R = json.load(open("results.json"))
+R = {**json.load(open("results.json")), **json.load(open("results2.json"))}
 rows = []
 for A, v in R.items():
     if not (v["out"] and all(o[1] is not None and all(m < o[1] for m in o[2]) for o in v["out"])): continue
