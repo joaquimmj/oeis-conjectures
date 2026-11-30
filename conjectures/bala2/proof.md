@@ -20,3 +20,16 @@ terme k = pⁿ vaut 1. D'où a(pⁿ) = 1 + ((p−1)/(2p))·Σ_{f=1}^{n} p^{3f}, 
 - A001008 en arithmétique exacte pour n ≤ 15 et m ∈ {1, 2, 3, −1, −2, 5/2, −7/3, 1/2} ;
 - l'identité de Lagrange (m = 3) ;
 - A056789 pour p ≤ 11 et les petits n.
+
+## A076552 : a(n) = −(1/3)·(−4)ⁿ·E_{2n}(−1/2) (Bala 2016) — vraie
+On pose N = 2n+1. Comme B_N(x) = Σ_k C(N,k)·B_k·x^{N−k}, on a Σ_k C(N,k)·B_k·4^k = 4^N·B_N(1/4). Les termes
+d'indice impair sont nuls, sauf k = 1 (B₁ = −1/2), qui vaut −2N. D'où a(n) = (−1)^{n+1}/(3N)·(4^N·B_N(1/4) + 2N).
+
+On utilise trois identités classiques :
+- E_m(x) = (2/(m+1))·(B_{m+1}(x) − 2^{m+1}·B_{m+1}(x/2)) ;
+- B_N(−x) = (−1)^N·(B_N(x) + N·x^{N−1}) ;
+- B_N(1/2) = 0 pour N impair.
+
+Elles donnent E_{2n}(−1/2) = (2/N)·(2^N·B_N(1/4) + N·2^{1−N}), puis
+−(1/3)·(−4)ⁿ·E_{2n}(−1/2) = (−1)^{n+1}/(3N)·(4^N·B_N(1/4) + 2N) = a(n). ∎
+Contrôle : `check_A076552.py`, symbolique, pour n < 30.

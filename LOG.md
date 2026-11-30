@@ -79,3 +79,4 @@
 - 2026-11-30 : A103885 (Bala) prouvée. Total 346.
 - 2026-11-30 : A007820 (Bala 2025) prouvée pour tout n (identité X = m b_k). Total 347.
 - 2026-11-30 : A001008, A056789 (Bala) prouvées. Total 349.
+- 2026-11-30 : A076552 (Bala 2016) prouvée. Total 350.
