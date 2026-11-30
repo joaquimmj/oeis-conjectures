@@ -1,0 +1,4 @@
+For each entry in table.md, append to Mathar's "Conjecture: ... = 0" line:
+  "[Proved for n >= N: the operator reduces to a polynomial of degree N-1 modulo the algebraic equation of the g.f.]"
+and, for A105695, A109263, A174195, A210474, A228771, A244884, A257104, note the small n where it fails (see table.md).
+- [author], Nov 2026

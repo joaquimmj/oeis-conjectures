@@ -1,0 +1,76 @@
+{
+ "A000704": {
+  "data_ok": true,
+  "proved_from": 5,
+  "bad": [],
+  "rest": {},
+  "P0": "0",
+  "rec": "Conjecture: a(n) -3*a(n-1) +3*a(n-2) -a(n-3) -(n-1)*(n-3)*a(n-4) +(n-3)*(n-4)*a(n-5)=0. - _R. J. Mathar_, Jun "
+ },
+ "A000986": {
+  "data_ok": true,
+  "proved_from": 5,
+  "bad": [],
+  "rest": {},
+  "P0": "0",
+  "rec": "Conjecture: 2*a(n) +2*(-2*n+1)*a(n-1) +2*(n^2-2*n-1)*a(n-2) -2*(n-2)*(n-4)*a(n-3) +(n-1)*(n-2)*(n-3)*a(n-4) -("
+ },
+ "A002627": {
+  "data_ok": true,
+  "proved_from": 2,
+  "bad": [],
+  "rest": {},
+  "P0": "0",
+  "rec": "Conjecture: a(n) + (-n-1)*a(n-1) + (n-1)*a(n-2) = 0. - _R. J. Mathar_, Feb 16 2014"
+ },
+ "A010845": {
+  "data_ok": true,
+  "proved_from": 2,
+  "bad": [],
+  "rest": {},
+  "P0": "0",
+  "rec": "Conjecture: a(n) +(-3*n-1)*a(n-1) +3*(n-1)*a(n-2)=0. - _R. J. Mathar_, Feb 16 2014"
+ },
+ "A080894": {
+  "data_ok": true,
+  "proved_from": 3,
+  "bad": [],
+  "rest": {},
+  "P0": "0",
+  "rec": "Conjecture D-finite with recurrence: +(-2*n+3)*a(n) +(-2*n^3+9*n^2-9*n+1)*a(n-1) +(n-1)*(n-2)*(4*n^2-2*n-3)*a("
+ },
+ "A227918": {
+  "data_ok": true,
+  "proved_from": 5,
+  "bad": [],
+  "rest": {},
+  "P0": "4*x**4 - 3*x**3",
+  "rec": "Conjecture: a(n) -n*a(n-1) -a(n-2) +(n-2)*a(n-3) = 0. - _R. J. Mathar_, Jul 17 2014"
+ },
+ "A272261": {
+  "data_ok": true,
+  "proved_from": 2,
+  "bad": [],
+  "rest": {},
+  "P0": "0",
+  "rec": "Conjecture D-finite with recurrence: a(n) + 2*(-2*n+1)*a(n-1) - 4*a(n-2)=0. - _R. J. Mathar_, Jan 27 2020"
+ },
+ "A278992": {
+  "data_ok": true,
+  "proved_from": 5,
+  "bad": [],
+  "rest": {},
+  "P0": "0",
+  "rec": "Conjecture D-finite with recurrence: +(-n+2)*a(n) +(2*n^2-8*n+7)*a(n-1) +(6*n^2-18*n+11)*a(n-2) +(n-1)*(6*n-11"
+ },
+ "A111942": {
+  "data_ok": true,
+  "proved_from": 3,
+  "bad": [
+   2
+  ],
+  "rest": {},
+  "P0": "-2*x**2",
+  "rec": "Conjecture: 4*a(n) + 2*a(n-1) - (n-1)*(n-2)*a(n-2) = 0, n > 2. - _R. J. Mathar_, Nov 25 2015"
+ }
+}

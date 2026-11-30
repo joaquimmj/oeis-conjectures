@@ -63,3 +63,33 @@
 - 2026-11-19 : antériorités reportées (Josèphe : Odlyzko–Wilf ; A033485 : de Bruijn) d'après les commits de l'article.
 - 2026-11-19 : A143772 (Wilson 2008) prouvée. Total 319.
 - 2026-11-19 : A101513 (Sloane 2005) : conjectures (1)-(4) prouvées, (5) non traitée. Total 320.
+- 2026-11-19 : A100036-A100039 (Stephan 2007) prouvées via la structure en blocs de A100035. Total 324.
+- 2026-11-19 : A116731 (Meeussen 2008) prouvée. Total 325.
+- 2026-11-19 : A057194/A216151 (Perry 2012), immédiate. Total 327.
+- 2026-11-19 : lot 11 : A084091, A327551 vraies ; A088226 vraie seulement avec n-1. Total 330.
+- 2026-11-19 : A047863 (Stephan 2013) : cinq congruences prouvées. Total 331.
+- 2026-11-19 : A049473, A001953, A001954 (Kimberling 2014, queue de zeta(3)) prouvées par télescopage exact. Total 334.
+- 2026-11-19 : A171947 (5 conjectures, description de Hofstadter) prouvées ; A128440 réduite, non résolue. Total 335.
+- 2026-11-19 : A081692, A081693 (Kimberling 2017) prouvées. Total 337.
+- 2026-11-19 : A045671, A045672 (Kimberling 2017) prouvées (blocs + Dumont-Thomas). Total 339.
+- 2026-11-29 : A086398 : bornes de Kimberling prouvées (via A026363, lot 6). Total 340.
+- 2026-11-29 : A122399, A338040 (Bala 2022) prouvées. Total 342.
+- 2026-11-30 : A066802 (Bala 2022) prouvée (Lagrange + réduction exacte). Total 343.
+- 2026-11-30 : A002414, A002467 (Plouffe 1992-93), immédiates. Total 345.
+- 2026-11-30 : A103885 (Bala) prouvée. Total 346.
+- 2026-11-30 : A007820 (Bala 2025) prouvée pour tout n (identité X = m b_k). Total 347.
+- 2026-11-30 : A001008, A056789 (Bala) prouvées. Total 349.
+- 2026-11-30 : A076552 (Bala 2016) prouvée. Total 350.
+- 2026-11-30 : A128103 (Bala 2020) prouvée. Total 351.
+- 2026-11-30 : A007837 et A185895 (conj. 3) : congruences de Gauss prouvées. Total 353.
+- 2026-11-30 : A032312 (Gauss, Bala) prouvée. Total 354.
+- 2026-11-30 : A237757, A048285, A167638 (g.f. conjecturales de Bala) prouvées. Total 357.
+- 2026-11-30 : lot 12 (A047098, A025756, A054341, A048775, A002104, A008676, A057083) prouvé. Total 364.
+- 2026-11-30 : lot 13, 48 récurrences de Mathar prouvées (mathar3/). Total 412.
+- 2026-11-30 : lot 13 étendu (équations « satisfies », séries auxiliaires) : 29 récurrences de plus, 77 au total ; contrôles corrigés (récurrences longues désormais testées). Total 441.
+- 2026-11-30 : 9 récurrences de Mathar pour des e.g.f. (somme de R·e^H, réduction exacte) prouvées. Total 450.
+- 2026-11-30 : audit a posteriori : A010845, A105695, A162477, A166587, A047098, A057083 étaient déjà réglées dans leur entrée (« follows easily », « verified ») ; retirées du décompte. Total 444.
+- 2026-11-30 : 21 récurrences de Mathar de plus (g.f. donnée dans le nom de l'entrée). Total 465.
+- 2026-11-30 : 9 récurrences de plus (g.f. par réversion de série). Total 474.
+- 2026-11-30 : 16 récurrences de plus (g.f. transcrites à la main) : 15 vraies, A108630 fausse telle qu'écrite et vraie après décalage. Total 490.
+- 2026-11-30 : 6 récurrences de plus (formes closes hypergéométriques). Total 496.

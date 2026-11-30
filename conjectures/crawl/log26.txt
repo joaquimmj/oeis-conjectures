@@ -1,0 +1,3 @@
+"Plouffe in his 1992 dissertation" 110
+"conjectured by Simon Plouffe" 218
+"Plouffe" "1992 dissertation" conjectured 220

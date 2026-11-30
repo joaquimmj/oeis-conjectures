@@ -1,0 +1,5 @@
+A047098, A025756, A054341, A048775: append to each Mathar conjecture "(proved by reducing the operator modulo the algebraic equation of the g.f.)"; A047098 also: G.f. A = (1+w)/(1-w) with w = x(1+w)^3, which proves Somos's cubic.
+A002104: "The recurrence follows from the ODE (1-x)f'' - (3-2x)f' + (2-x)f = 0 satisfied by the e.g.f."
+A008676: "Layman's formula is true: both sides satisfy a(n+15) = a(n) + 1 and agree for n < 15."
+A057083: "Sykora's conjecture is true: in Z[M]/(M^3-1), N = 1-M satisfies N^3 = 3N^2 - 3N, so z(n) satisfies the recurrence of 1/(1-3x+3x^2)."
+- [author], Nov 2026

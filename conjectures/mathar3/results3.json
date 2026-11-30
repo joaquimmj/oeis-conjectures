@@ -1,0 +1,321 @@
+{
+ "A097332": {
+  "gf": "G.f.: (1/(1-x))(1+2x/(1-x+sqrt(1-2x-3x^2)))",
+  "kind": "expr",
+  "shift": 0,
+  "P": "Y**2*x**3 - 2*Y**2*x**2 + Y**2*x + Y*x**2 - Y + x + 1",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 2",
+    3,
+    [],
+    "Conjecture D-finite with recurrence: (n+1)*a(n) - 3*n*a(n-1) + (-n+5)*a(n-2) + 3*(n-2)*a(n-3) = 0. - _R. J. Ma"
+   ]
+  ]
+ },
+ "A101478": {
+  "gf": "G.f.: satisfies A(x) = x*(1+A(x))^4/(1+A(x)^2)",
+  "kind": "eq",
+  "shift": 0,
+  "P": "Y**4*x + 4*Y**3*x - Y**3 + 6*Y**2*x + 4*Y*x - Y + x",
+  "offset": 0,
+  "out": [
+   [
+    "L(A) de degré 3 >= n0 = 3",
+    4,
+    [
+     3
+    ],
+    "Conjecture: n*(n-1)*(n+1)*a(n) -12*n*(n-1)*(2*n-3)*a(n-1) +12*(n-1)*(16*n^2-64*n+65)*a(n-2) -16*(2*n-5)*(4*n-9"
+   ]
+  ]
+ },
+ "A116387": {
+  "gf": "G.f.: 1/(sqrt(1-2*x-3*x^2)*(2-M(x)))",
+  "kind": "expr",
+  "shift": 0,
+  "P": "12*Y**2*x**4 + 14*Y**2*x**3 - 3*Y**2*x**2 - 4*Y**2*x + Y**2 + 3*Y*x**2 + 2*Y*x - Y + x**2",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 4",
+    5,
+    [],
+    "Conjecture: n*(17*n-142)*a(n) + (17*n^2 + 95*n + 138)*a(n-1) + (-391*n^2 + 2488*n - 2908)*a(n-2) + (-17*n^2 - "
+   ]
+  ]
+ },
+ "A116388": {
+  "gf": "G.f.: 1/((1+x*(1-M(x)))*sqrt(1-2*x-3*x^2))",
+  "kind": "expr",
+  "shift": 0,
+  "P": "3*Y**2*x**5 + 11*Y**2*x**4 + 11*Y**2*x**3 - 2*Y**2*x**2 - 4*Y**2*x + Y**2 + 3*Y*x**2 + 2*Y*x - Y + x",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 5",
+    7,
+    [],
+    "Conjecture: n*a(n) + 7*(-n+1)*a(n-1) + 2*(4*n-9)*a(n-2) + (25*n-58)*a(n-3) + (-18*n+65)*a(n-4) + (-52*n+199)*a"
+   ]
+  ]
+ },
+ "A116391": {
+  "gf": "G.f.: 1/((1+x)*(sqrt(1-4*x^2)-x))",
+  "kind": "expr",
+  "shift": 0,
+  "P": "5*Y**2*x**4 + 10*Y**2*x**3 + 4*Y**2*x**2 - 2*Y**2*x - Y**2 + 2*Y*x**2 + 2*Y*x + 1",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 2",
+    5,
+    [],
+    "Conjecture D-finite with recurrence: n*a(n) +(n)*a(n-1) +3*(-3*n+4)*a(n-2) +3*(-3*n+4)*a(n-3) +20*(n-3)*a(n-4)"
+   ]
+  ]
+ },
+ "A116406": {
+  "gf": "G.f.: ((1 + x - 2x^2) + (1+x)*sqrt(1-4x^2))/(2(1-4x^2))",
+  "kind": "expr",
+  "shift": 0,
+  "P": "8*Y**2*x**3 - 4*Y**2*x**2 - 2*Y**2*x + Y**2 - 4*Y*x**3 + 4*Y*x**2 + Y*x - Y + x**3",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 0",
+    3,
+    [],
+    "Conjecture: n*(n-3)*a(n) +2*(-n^2+4*n-2)*a(n-1) -4*(n-2)^2*a(n-2) +8*(n-2)*(n-3)*a(n-3)=0. - _R. J. Mathar_, N"
+   ]
+  ]
+ },
+ "A117187": {
+  "gf": "G.f.: (1+x)c(x^2)/((1-x^2*c(x^2))sqrt(1-4x^2))",
+  "kind": "expr",
+  "shift": 0,
+  "P": "4*Y**2*x**6 - Y**2*x**4 + 4*Y*x**3 + 4*Y*x**2 - Y*x - Y + x**2 + 2*x + 1",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 1",
+    3,
+    [],
+    "Conjecture D-finite with recurrence: (n+4)*(31n-12)*a(n) +(37n^2+24n-156)*a(n-1) -4*(31n^2+81n+24)*a(n-2) -4*("
+   ]
+  ]
+ },
+ "A162482": {
+  "gf": "G.f.: (1/(1-x)^3)*M(x/(1-x)^3)",
+  "kind": "expr",
+  "shift": 0,
+  "P": "Y**2*x**2 + Y*x**3 - 3*Y*x**2 + 4*Y*x - Y + 1",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 4",
+    6,
+    [],
+    "Conjecture: (n+2)*a(n) +4*(-2*n-1)*a(n-1) +18*(n-1)*a(n-2) +13*(-2*n+5)*a(n-3) +17*(n-4)*a(n-4) +3*(-2*n+11)*a"
+   ]
+  ]
+ },
+ "A186239": {
+  "gf": "G.f.: A(x) satisfies A(x) = 1+x*A(x)+x^2*A(x)^2+2*x^3*A(x)^3",
+  "kind": "eq",
+  "shift": 0,
+  "P": "2*Y**3*x**3 + Y**2*x**2 + Y*x - Y + 1",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 2",
+    4,
+    [],
+    "Conjecture: 4*(2*n+3)*(n+1)*a(n) +(113*n^2-91*n-72)*a(n-1) + 3*(-135*n^2+263*n-108)*a(n-2) -3*(107*n-119)*(n-2"
+   ]
+  ]
+ },
+ "A186240": {
+  "gf": "G.f.: A(x) defined by A(x) = 1 +x*A(x) +x^2*A(x)^2 +3*x^3*A(x)^3",
+  "kind": "expr",
+  "shift": 0,
+  "P": "3*Y**3*x**3 + Y**2*x**2 + Y*x - Y + 1",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 2",
+    4,
+    [],
+    "Conjecture: 6*(2*n+3)*(n+1)*a(n) +(277*n^2-191*n-162)*a(n-1) +6*(-155*n^2+305*n-126)*a(n-2) -4*(181*n-195)*(n-"
+   ]
+  ]
+ },
+ "A190788": {
+  "gf": "G.f.: ((x-1)*sqrt(1-4*x^2))/((x-1)*sqrt(1-4*x^2)+x)",
+  "kind": "expr",
+  "shift": 0,
+  "P": "4*Y**2*x**4 - 8*Y**2*x**3 + 4*Y**2*x**2 + 2*Y**2*x - Y**2 - 8*Y*x**4 + 16*Y*x**3 - 6*Y*x**2 - 4*Y*x + 2*Y + 4*x**4 - 8*x**3 + 3*x**2 + 2*x - 1",
+  "offset": 0,
+  "out": [
+   [
+    "L(A) de degré 7 >= n0 = 7",
+    8,
+    [
+     7
+    ],
+    "Conjecture D-finite with recurrence: (-n+1)*a(n) +(3*n-5)*a(n-1) +2*(3*n-7)*a(n-2) +4*(-6*n+19)*a(n-3) +4*(n-3"
+   ]
+  ]
+ },
+ "A212205": {
+  "gf": "G.f.: ((1+2*x)*sqrt(1-6*x^2+x^4)-1+5*x^2-2*x^3)/(2*x*(1-6*x^2))",
+  "kind": "expr",
+  "shift": 0,
+  "P": "6*Y**2*x**3 - Y**2*x - 2*Y*x**3 + 5*Y*x**2 - Y - x**2 + 2*x + 1",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 7",
+    7,
+    [],
+    "Conjecture D-finite with recurrence: (n+1)*a(n) +2*(n-1)*a(n-1) +6*(-2*n+1)*a(n-2) +12*(-2*n+5)*a(n-3) +(37*n-"
+   ]
+  ]
+ },
+ "A234269": {
+  "gf": "G.f.: (1-2*x^2-sqrt(1-4*x^2-4*x^3))/(2*x*sqrt(1-4*x^2-4*x^3))",
+  "kind": "expr",
+  "shift": 0,
+  "P": "4*Y**2*x**4 + 4*Y**2*x**3 - Y**2*x + 4*Y*x**3 + 4*Y*x**2 - Y + x**3 + x**2",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 4",
+    4,
+    [],
+    "Conjecture D-finite with recurrence: -(n+1)*(2*n-5)*a(n) -2*n*(n-4)*a(n-1) +4*(n-1)*(2*n-3)*a(n-2) +2*(8*n^2-3"
+   ]
+  ]
+ },
+ "A239201": {
+  "gf": "G.f.: -(x * sqrt(5*x^2 -6*x +1) -2*x^3 +3*x^2 -x) / ((3*x^2 -4*x +1) * sqrt(5*x^2 -6*x +1) +5*x^3 -11*x^2 +7*x -1)",
+  "kind": "expr",
+  "shift": 0,
+  "P": "5*Y**2*x**3 - 11*Y**2*x**2 + 7*Y**2*x - Y**2 + 5*Y*x**3 - 6*Y*x**2 + Y*x - x**3 + 2*x**2",
+  "offset": 1,
+  "out": [
+   [
+    "prouvée pour n >= 3",
+    4,
+    [],
+    "Conjecture D-finite with recurrence: (-n+1)*a(n) +(7*n-11)*a(n-1) +(-11*n+25)*a(n-2) +5*(n-3)*a(n-3)=0. - _R. "
+   ]
+  ]
+ },
+ "A239204": {
+  "gf": "G.f.: ((x-1)*sqrt(x^2-6*x+1)-x^2-4*x+1)/(8*x^3)",
+  "kind": "expr",
+  "shift": 0,
+  "P": "4*Y**2*x**3 + Y*x**2 + 4*Y*x - Y + 1",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 2",
+    3,
+    [],
+    "Conjectured to be D-finite with recurrence: (n+3)*a(n) + (-7*n-10)*a(n-1) + (7*n-3)*a(n-2) + (-n+2)*a(n-3) = 0"
+   ]
+  ]
+ },
+ "A242781": {
+  "gf": "G.f.: (1 - 2*x - sqrt(1-4*x))/(4*x^2 + sqrt(1-4*x)*(3*x+1) - 5*x + 1)",
+  "kind": "expr",
+  "shift": 0,
+  "P": "4*Y**2*x**4 - Y**2*x**3 + 12*Y**2*x**2 - 3*Y**2*x + 4*Y*x**3 - Y*x**2 + 4*Y*x - Y + x**2",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 5",
+    5,
+    [],
+    "Conjecture D-finite with recurrence: 3*(n+1)*a(n) -18*n*a(n-1) +2*(11*n-13)*a(n-2) +6*(n-7)*a(n-3) +(7*n-9)*a("
+   ]
+  ]
+ },
+ "A244886": {
+  "gf": "G.f.: (1-x+sqrt(1-2*x-3*x^2))/(1-3*x+x^2+x^3+(1-x^2)*sqrt(1-2*x-3*x^2))",
+  "kind": "expr",
+  "shift": 0,
+  "P": "Y**2*x**5 + Y**2*x**4 - 3*Y**2*x**3 - 2*Y**2*x**2 + 4*Y**2*x - Y**2 + 2*Y*x**3 + Y*x**2 - 4*Y*x + Y + x",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 5",
+    6,
+    [],
+    "Conjecture D-finite with recurrence: n*a(n) +(-5*n+3)*a(n-1) +2*(n)*a(n-2) +(13*n-30)*a(n-3) +3*(-1)*a(n-4) +("
+   ]
+  ]
+ },
+ "A247102": {
+  "gf": "G.f.: (6*x+2)/(sqrt(-3*x^2-6*x+1)*(4*x^2+4*x)) - (2*x+1)/(2*x^2+2*x)",
+  "kind": "expr",
+  "shift": 0,
+  "P": "3*Y**2*x**4 + 9*Y**2*x**3 + 5*Y**2*x**2 - Y**2*x + 6*Y*x**3 + 15*Y*x**2 + 4*Y*x - Y + 3*x**2 + 6*x + 2",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 4",
+    4,
+    [],
+    "Conjecture D-finite with recurrence: (n+1)*a(n) +(-2*n-5)*a(n-1) +3*(-8*n+7)*a(n-2) +15*(-2*n+3)*a(n-3) +9*(-n"
+   ]
+  ]
+ },
+ "A247173": {
+  "gf": "G.f.: (-1)/(2*x^2+2*x) +(-2*x^3-3*x^2+1) / (sqrt(x^4+4*x^3-2*x^2-4*x+1)*(2*x^2+2*x))",
+  "kind": "expr",
+  "shift": 0,
+  "P": "Y**2*x**6 + 5*Y**2*x**5 + 2*Y**2*x**4 - 6*Y**2*x**3 - 3*Y**2*x**2 + Y**2*x + Y*x**4 + 4*Y*x**3 - 2*Y*x**2 - 4*Y*x + Y - x**4 - 2*x**3 + 2*x - 1",
+  "offset": 0,
+  "out": [
+   [
+    "prouvée pour n >= 4",
+    5,
+    [],
+    "Conjecture D-finite with recurrence: -(n+1)*(3*n-4)*a(n) +(9*n^2-3*n-4)*a(n-1) +2*(9*n^2-21*n+8)*a(n-2) +2*(-3"
+   ]
+  ]
+ },
+ "A276310": {
+  "gf": "G.f.: A(x) satisfies: x = A(x)-2*A(x)^2-2*A(x)^3",
+  "kind": "eq",
+  "shift": 0,
+  "P": "2*Y**3 + 2*Y**2 - Y + x",
+  "offset": 1,
+  "out": [
+   [
+    "prouvée pour n >= 3",
+    3,
+    [],
+    "Conjecture: 3*n*(n-1)*a(n) -13*(n-1)*(2*n-3)*a(n-1) -3*(3*n-5)*(3*n-7)*a(n-2)=0. - _R. J. Mathar_, Sep 17 2016"
+   ]
+  ]
+ },
+ "A276314": {
+  "gf": "G.f.: A(x) satisfies: x = A(x)-A(x)^2-3*A(x)^3",
+  "kind": "eq",
+  "shift": 0,
+  "P": "3*Y**3 + Y**2 - Y + x",
+  "offset": 1,
+  "out": [
+   [
+    "prouvée pour n >= 4",
+    4,
+    [],
+    "Conjecture: +169*n*(n+2)*(n-1)*a(n) +13*(n-1) *(13*n^2+26*n-220) *a(n-1) +(-7277*n^3+13423*n^2+43814*n-81700) "
+   ]
+  ]
+ }
+}

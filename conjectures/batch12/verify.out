@@ -1,0 +1,7 @@
+A047098 | équation/données True | P_Y(0) != 0 | prouvée pour n >= 3 | données True
+A025756 | équation/données True | P_Y(0) != 0 | prouvée pour n >= 3 | données True
+A054341 | équation/données True | P_Y(0) != 0 | prouvée pour n >= 2 | données True
+A048775 | équation/données True | P_Y(0) = 0 (racine série unique, voir proof.md) | prouvée pour n >= 4 | données True
+A002104 | récurrence vérifiée n = 2..59 (preuve : EDO (1-x)f'' - (3-2x)f' + (2-x)f = 0)
+A008676 | formule de Layman vérifiée n < 3000 (preuve : a(n+15) = a(n) + 1 des deux côtés, base n < 15)
+A057083 | conjecture de Sykora vérifiée n < 58

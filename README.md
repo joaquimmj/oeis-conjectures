@@ -1,8 +1,10 @@
 # oeis-conjectures
 
 Proofs and disproofs of open conjectures in the [OEIS](https://oeis.org), with every result re-checked by an
-independent program. 335 entries are settled in the paper (300 true, 29 false, 5 mixed, 1 true from n = 2 on),
-and more in `conjectures/`. The tools are hand proofs, the [Walnut](https://github.com/firetto/Walnut) theorem
+independent program. In all, 496 entries have a newly settled conjecture (461 true, 26 false, 6 mixed, 1 true
+from n = 2 on, 2 partial; details in `conjectures/REPORT.md`). The paper writes up 335 of them (300 true, 29 false,
+5 mixed, 1 true from n = 2 on); the later batches (the Mathar recurrences of batch 13 and others) are in
+`conjectures/` and not yet in the paper. The tools are hand proofs, the [Walnut](https://github.com/firetto/Walnut) theorem
 prover, exact computation with certificates, Perron–Frobenius frequencies and exact computer algebra. The
 repository was called `oeis-walnut` when it held only the first note on binary morphic words.
 
@@ -87,6 +89,11 @@ check scripts, Walnut scripts and outputs, draft OEIS comment). None of it has b
 | A033485 | Cloitre's constant for a(n) = a(n-1) + a(n/2): the limit is 2 log 2, not 1.64 | by hand + explicit dyadic bootstrap |
 | A155200 | Hanna's 2-adic valuation conjecture for exp(Sum 2^(n^2) x^n/n) | by hand (Legendre's formula) |
 | A101513, A143772 | Sloane's conjectures (1)-(4) on a coprimality triangle; Wilson's gcd conjecture | by hand (explicit prime bounds; Dirichlet) |
+| A049473, A001953, A001954, A047863 | Kimberling's zeta(3)-tail conjecture; Stephan's congruences | by hand (exact telescoping; periodicity mod p) |
+| A007820, A066802, A103885 | Bala's conjectures: m^2 divides S(2m,m) (m odd); C(6n,3n) = [x^n] G^(2n); A103885 via Lagrange | by hand / exact algebraic reduction |
+| A237757, A048285, A167638 | Bala's conjectural g.f.s (partitions with 2*min = #parts; Dyck paths with nondecreasing peaks; Narayana exp-form) | by hand (bijection; decomposition by peak height; t G'/G = 1/sqrt(Delta)) |
+| A025756, A054341, A048775, A002104, A008676 | Mathar's P-recurrences, Layman's floor formula, Sykora's M^3 = 1 identity (2009-2012) | exact reduction modulo the algebraic equation; ODE; period 15 |
+| 134 entries (see conjectures/mathar3/table.md; A108630 is false as written, true after an index shift; 4 more proved but already settled in the entries) | Mathar's conjectured P-recurrences (2011-2022) | exact: radicals eliminated by resultants, operator reduced modulo the algebraic equation |
 | A078841 | Wilson's conjecture a(n+1)/a(n) -> 2 for the n-th n-almost prime | by hand (a(n) = 2^n t(n+1), prime number theorem) |
 | A005427 | Hadjicostas's general Josephus conjecture, every k >= 2 | by hand (survivor recursion = ceiling recursion) |
 | A120160 | Hadjicostas's Josephus and base-5/4 conjectures (proved for every base (k+1)/k) | by hand |

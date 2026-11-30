@@ -1,0 +1,4 @@
+conjectured 1975 110
+conjecture 1985 sequence 203
+"conjectured in 19" 203
+"conjecture of" 1970 210
