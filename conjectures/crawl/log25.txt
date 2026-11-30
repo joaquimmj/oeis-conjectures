@@ -1,0 +1,2 @@
+"[x^n] G(x)^" Bala conjecture 27
+"[x^n] G(x)" "algebraic function" Bala 28
