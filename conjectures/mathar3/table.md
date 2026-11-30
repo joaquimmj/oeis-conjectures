@@ -10,7 +10,7 @@
 | A100097 | R. J. Mathar (Nov 24 2012) | n ≥ 5 | entrée (sans signature) |
 | A100098 | R. J. Mathar (Nov 22 2012) | n ≥ 3 | entrée (sans signature) |
 | A100099 | R. J. Mathar (Dec 14 2011) | n ≥ 4 | entrée (sans signature) |
-| A105695 | R. J. Mathar (Dec 13 2011) | n ≥ 4 (fausse en n = 3) | entrée (sans signature) |
+| A105695 (non comptée : déjà réglée dans l'entrée (« follows easily »)) | R. J. Mathar (Dec 13 2011) | n ≥ 4 (fausse en n = 3) | entrée (sans signature) |
 | A108600 | R. J. Mathar (Aug 24 2013) | n ≥ 6 | entrée (sans signature) |
 | A109263 | R. J. Mathar (Nov 09 2012) | n ≥ 4 (fausse en n = 3) | entrée (sans signature) |
 | A110199 | R. J. Mathar (Nov 09 2012) | n ≥ 3 | entrée (sans signature) |
@@ -26,7 +26,7 @@
 | A163493 | R. J. Mathar (Nov 28 2011) | n ≥ 6 | Richard Stanley |
 | A165537 | R. J. Mathar (Jun 14 2016) | n ≥ 7 | David Bevan |
 | A165540 | R. J. Mathar (Jun 14 2016) | n ≥ 5 | David Bevan |
-| A166587 | R. J. Mathar (Nov 15 2012) | n ≥ 3 | entrée (sans signature) |
+| A166587 (non comptée : déjà réglée par R. Israel (2016)) | R. J. Mathar (Nov 15 2012) | n ≥ 3 | entrée (sans signature) |
 | A171416 | R. J. Mathar (Jul 24 2012) | n ≥ 5 | entrée (sans signature) |
 | A173993 | R. J. Mathar (Oct 10 2014) | n ≥ 6 | entrée (sans signature) |
 | A174013 | R. J. Mathar (Jan 12 2013) | n ≥ 7 | entrée (sans signature) |
@@ -61,7 +61,7 @@
 | A134424 | R. J. Mathar (Jul 24 2022) | n ≥ 10 | entrée (sans signature) |
 | A159769 | R. J. Mathar (May 30 2014) | n ≥ 5 | entrée (sans signature) |
 | A159772 | R. J. Mathar (May 30 2014) | n ≥ 7 | entrée (sans signature) |
-| A162477 | R. J. Mathar (Nov 17 2011) | n ≥ 4 | Ilya Gutkovskiy |
+| A162477 (non comptée : déjà signalée par Munarini (2017) comme « straightforward to prove ») | R. J. Mathar (Nov 17 2011) | n ≥ 4 | Ilya Gutkovskiy |
 | A171847 | R. J. Mathar (Jul 22 2022) | n ≥ 10 | entrée (sans signature) |
 | A171849 | R. J. Mathar (Jul 22 2022) | n ≥ 10 | entrée (sans signature) |
 | A171851 | R. J. Mathar (Jul 22 2022) | n ≥ 9 | entrée (sans signature) |
@@ -80,7 +80,7 @@
 | A000704 | R. J. Mathar | n ≥ 5 | e.g.f. de l'entrée |
 | A000986 | R. J. Mathar | n ≥ 5 | e.g.f. de l'entrée |
 | A002627 | R. J. Mathar | n ≥ 2 | e.g.f. de l'entrée |
-| A010845 | R. J. Mathar | n ≥ 2 | e.g.f. de l'entrée |
+| A010845 (non comptée : déjà réglée dans l'entrée (« follows easily » de l'EDO)) | R. J. Mathar | n ≥ 2 | e.g.f. de l'entrée |
 | A080894 | R. J. Mathar | n ≥ 3 | e.g.f. de l'entrée |
 | A227918 | R. J. Mathar | n ≥ 5 | e.g.f. de l'entrée |
 | A272261 | R. J. Mathar | n ≥ 2 | e.g.f. de l'entrée |

@@ -1,4 +1,4 @@
-# Lot 13 : 86 récurrences P-finies conjecturées par R. J. Mathar (2011–2020), prouvées
+# Lot 13 : 82 récurrences nouvelles (86 prouvées) P-finies conjecturées par R. J. Mathar (2011–2020), prouvées
 
 **Entrées.** Voir `table.md` : entrée, auteur et date de la conjecture, domaine prouvé, source de la g.f.
 Il s'agit de toutes les entrées du crawl qui ont une récurrence conjecturée « Conjecture: … a(n−1) … = 0 », sans
@@ -44,6 +44,10 @@ récurrence est prouvée pour n ≥ 3 et elle est effectivement fausse en n = 2.
   prolongée annule l'équation P, recalculée et non factorisée, modulo x¹¹⁰.
 
 ## Limites
+
+- **Déjà réglées (audit a posteriori).** A010845, A105695, A162477 et A166587 sont prouvées ici, mais l'entrée
+  signale déjà que la récurrence découle d'une équation différentielle ou d'une récurrence plus courte. Elles ne
+  sont pas comptées.
 
 - **Provenance des g.f.** La preuve suppose la g.f. explicite donnée dans l'entrée. Pour la plupart des entrées,
   c'est la formule d'origine, sans signature. Pour les autres, elle est signée (van Hoeij, Stephan, Kruchinin, Deléham,

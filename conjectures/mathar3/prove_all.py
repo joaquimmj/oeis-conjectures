@@ -51,7 +51,7 @@ def series_ok(P, d, off, N):
     return all(r.coeff(x, k) == 0 for k in range(N))
 
 targets = [A for A, e in sorted(E.items()) if A not in done and any("onjectur" in l and "a(n-1)" in l for l in e.get("formula") or [])
-           and not re.search(r"[Vv]erified|[Pp]roved|[Pp]roof|is true|confirmed", " ".join((e.get("formula") or []) + (e.get("comment") or [])))]
+           and not re.search(r"[Vv]erified|[Pp]roved|[Pp]roof|is true|confirmed|follows|straightforward to prove", " ".join((e.get("formula") or []) + (e.get("comment") or [])))]
 res = {}
 def handle(A):
     e = E[A]
