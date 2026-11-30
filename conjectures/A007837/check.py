@@ -33,3 +33,12 @@ for p in primerange(2, 50):
             if (b[n * q] - b[n * q // p]) % q: bad.append((n, p, q))
         q *= p
 print("A185895 échecs :", bad[:5], len(bad))
+# A032312 : e.g.f. (Prod (1 + x^k/k!))^2 (deux couleurs, tailles distinctes dans chaque couleur) ; données et Gauss
+import re
+txt = open("../phase0/A032312.txt").read()
+dat = [int(x) for x in re.findall(r"-?\d+", "".join(l[11:] for l in txt.split("\n") if l[:2] in ("%S", "%T", "%U")))]
+e1 = [F(a[n], factorial(n)) for n in range(N + 1)]                 # e.g.f. de A007837
+d = [int(sum(e1[i] * e1[n - i] for i in range(n + 1)) * factorial(n)) for n in range(N + 1)]
+assert d[:len(dat)] == dat, (dat[:6], d[:6])
+bad = [(n, q) for p in primerange(2, 50) for q in [p**e for e in range(1, 9) if p**e <= N] for n in range(1, N // q + 1) if (d[n * q] - d[n * q // p]) % q]
+print("A032312 échecs :", bad[:5], len(bad))

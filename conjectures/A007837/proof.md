@@ -25,3 +25,13 @@ de n cycles de longueur p^k ; le groupe G = ⟨σ⟩ ≅ C_{p^k} agit sur X.
 - A007837 : vraie.
 - A185895 : la conjecture 3 est vraie ; les conjectures 1 et 2 (changements de signe aux nombres triangulaires) ne
   sont pas traitées.
+
+## A032312 : même conjecture de Bala — vraie
+L'e.g.f. est (Π_k (1 + x^k/k!))² : a(n) compte les façons de répartir [n] en deux couleurs, puis de partitionner
+chaque couleur en blocs de tailles distinctes. L'argument précédent s'applique mot pour mot. τ préserve les
+couleurs, et dans chaque couleur les tailles sont distinctes : chaque bloc est τ-invariant. Les points fixes
+correspondent donc aux mêmes structures sur les np^{k−1} τ-cycles, et les autres orbites sont libres.
+Contrôle : `check.py`, données de l'entrée et congruences pour n·p^k ≤ 400.
+
+**Généralisation.** L'argument vaut pour toute e.g.f. de la forme Π_k (1 + c·x^k/k!)^j avec c entier, et pour
+toute espèce dont les structures fixées par τ sont « en blocs de tailles distinctes ».

@@ -1,0 +1,3 @@
+"Gauss congruences" Bala conjecture 109
+"Gauss congruences" "hold for all primes" 121
+"Gauss congruences" conjectured 122
