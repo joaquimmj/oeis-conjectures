@@ -1,0 +1,27 @@
+A097332 | G.f.: (1/(1-x))(1+2x/(1-x+sqrt(1-2x-3x^2))) | décalage 0 | [(3, [])]
+A101478 | G.f.: satisfies A(x) = x*(1+A(x))^4/(1+A(x)^2) | décalage 0 | [(4, [3])]
+A116387 | G.f.: 1/(sqrt(1-2*x-3*x^2)*(2-M(x))) | décalage 0 | [(5, [])]
+A116388 | G.f.: 1/((1+x*(1-M(x)))*sqrt(1-2*x-3*x^2)) | décalage 0 | [(7, [])]
+A116391 | G.f.: 1/((1+x)*(sqrt(1-4*x^2)-x)) | décalage 0 | [(5, [])]
+A116406 | G.f.: ((1 + x - 2x^2) + (1+x)*sqrt(1-4x^2))/(2(1-4x^2)) | décalage 0 | [(3, [])]
+A117187 | G.f.: (1+x)c(x^2)/((1-x^2*c(x^2))sqrt(1-4x^2)) | décalage 0 | [(3, [])]
+A162479 | erreur a polynomial expected, got -Y**2*x**4/(x**2 - 2*x + 1) + 4*Y
+A162482 | G.f.: (1/(1-x)^3)*M(x/(1-x)^3) | décalage 0 | [(6, [])]
+A186239 | G.f.: A(x) satisfies A(x) = 1+x*A(x)+x^2*A(x)^2+2*x^3*A(x)^3 | décalage 0 | [(4, [])]
+A186240 | G.f.: A(x) defined by A(x) = 1 +x*A(x) +x^2*A(x)^2 +3*x^3*A( | décalage 0 | [(4, [])]
+A190788 | G.f.: ((x-1)*sqrt(1-4*x^2))/((x-1)*sqrt(1-4*x^2)+x) | décalage 0 | [(8, [7])]
+A212205 | G.f.: ((1+2*x)*sqrt(1-6*x^2+x^4)-1+5*x^2-2*x^3)/(2*x*(1-6*x^ | décalage 0 | [(7, [])]
+A234269 | G.f.: (1-2*x^2-sqrt(1-4*x^2-4*x^3))/(2*x*sqrt(1-4*x^2-4*x^3) | décalage 0 | [(4, [])]
+A239201 | G.f.: -(x * sqrt(5*x^2 -6*x +1) -2*x^3 +3*x^2 -x) / ((3*x^2  | décalage 0 | [(4, [])]
+A239204 | G.f.: ((x-1)*sqrt(x^2-6*x+1)-x^2-4*x+1)/(8*x^3) | décalage 0 | [(3, [])]
+A242781 | G.f.: (1 - 2*x - sqrt(1-4*x))/(4*x^2 + sqrt(1-4*x)*(3*x+1) - | décalage 0 | [(5, [])]
+A243022 | erreur sqrt(1 - 4*x**2) contains an element of the set of generator
+A243642 | erreur sqrt(1 - 4*x) contains an element of the set of generators.
+A243816 | erreur sqrt(4*x**2 + 1) contains an element of the set of generator
+A244886 | G.f.: (1-x+sqrt(1-2*x-3*x^2))/(1-3*x+x^2+x^3+(1-x^2)*sqrt(1- | décalage 0 | [(6, [])]
+A247102 | G.f.: (6*x+2)/(sqrt(-3*x^2-6*x+1)*(4*x^2+4*x)) - (2*x+1)/(2* | décalage 0 | [(4, [])]
+A247173 | G.f.: (-1)/(2*x^2+2*x) +(-2*x^3-3*x^2+1) / (sqrt(x^4+4*x^3-2 | décalage 0 | [(5, [])]
+A276310 | G.f.: A(x) satisfies: x = A(x)-2*A(x)^2-2*A(x)^3 | décalage 0 | [(3, [])]
+A276314 | G.f.: A(x) satisfies: x = A(x)-A(x)^2-3*A(x)^3 | décalage 0 | [(4, [])]
+A285195 | erreur sqrt(1 - 4*x) contains an element of the set of generators.
+21 avec g.f. exploitable dans le nom ; 21 prouvées : A097332 A101478 A116387 A116388 A116391 A116406 A117187 A162482 A186239 A186240 A190788 A212205 A234269 A239201 A239204 A242781 A244886 A247102 A247173 A276310 A276314

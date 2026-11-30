@@ -1,4 +1,4 @@
-# Lot 13 : 82 récurrences nouvelles (86 prouvées) P-finies conjecturées par R. J. Mathar (2011–2020), prouvées
+# Lot 13 : 103 récurrences nouvelles (107 prouvées) P-finies conjecturées par R. J. Mathar (2011–2020), prouvées
 
 **Entrées.** Voir `table.md` : entrée, auteur et date de la conjecture, domaine prouvé, source de la g.f.
 Il s'agit de toutes les entrées du crawl qui ont une récurrence conjecturée « Conjecture: … a(n−1) … = 0 », sans
@@ -23,6 +23,12 @@ enchaînée (« a = b »), ou avec un décalage d'offset : 29 de plus sont prouv
    valeurs, indiquées dans le tableau : A105695, A109263, A174195, A210474, A228771, A244884, A257104, A128652,
    A247471, A386368. Les auteurs ne
    précisait pas de domaine ; ces conjectures sont donc vraies à partir du seuil indiqué.
+
+## g.f. donnée dans le nom de l'entrée (`prove_name.py`, 21 entrées)
+
+Pour ces entrées, la série génératrice figure dans le nom (« Expansion of … »), qui en est donc la définition.
+On applique la même preuve (`prove_more.handle`), sans hypothèse supplémentaire sur la provenance.
+Contrôle : `check3.py results3.json` (sortie `check3.out`, 0 échec).
 
 ## Suites à série génératrice exponentielle (`egf2.py`, 9 entrées)
 

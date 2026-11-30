@@ -86,3 +86,24 @@
 | A272261 | R. J. Mathar | n ≥ 2 | e.g.f. de l'entrée |
 | A278992 | R. J. Mathar | n ≥ 5 | e.g.f. de l'entrée |
 | A111942 | R. J. Mathar | n ≥ 3 (fausse en n = 2, hors du domaine n > 2 annoncé) | e.g.f. de l'entrée |
+| A097332 | R. J. Mathar (Nov 26 2012) | n ≥ 3 | nom de l'entrée |
+| A101478 | R. J. Mathar (Nov 10 2013) | n ≥ 4 (fausse en n = 3) | nom de l'entrée |
+| A116387 | R. J. Mathar (Nov 15 2011) | n ≥ 5 | nom de l'entrée |
+| A116388 | R. J. Mathar (Jun 22 2016) | n ≥ 7 | nom de l'entrée |
+| A116391 | R. J. Mathar (Jan 23 2020) | n ≥ 5 | nom de l'entrée |
+| A116406 | R. J. Mathar (Nov 28 2014) | n ≥ 3 | nom de l'entrée |
+| A117187 | R. J. Mathar (Dec 10 2011) | n ≥ 3 | nom de l'entrée |
+| A162482 | R. J. Mathar (Feb 10 2015) | n ≥ 6 | nom de l'entrée |
+| A186239 | R. J. Mathar (Nov 14 2011) | n ≥ 4 | nom de l'entrée |
+| A186240 | R. J. Mathar (Sep 27 2013) | n ≥ 4 | nom de l'entrée |
+| A190788 | R. J. Mathar (Nov 28 2013) | n ≥ 8 (fausse en n = 7) | nom de l'entrée |
+| A212205 | R. J. Mathar (Aug 20 2018) | n ≥ 7 | nom de l'entrée |
+| A234269 | R. J. Mathar (Jan 24 2020) | n ≥ 4 | nom de l'entrée |
+| A239201 | R. J. Mathar (Oct 07 2016) | n ≥ 4 | nom de l'entrée |
+| A239204 | R. J. Mathar (Nov 02 2014) | n ≥ 3 | nom de l'entrée |
+| A242781 | R. J. Mathar (Jan 25 2020) | n ≥ 5 | nom de l'entrée |
+| A244886 | R. J. Mathar (Jan 24 2020) | n ≥ 6 | nom de l'entrée |
+| A247102 | R. J. Mathar (Jan 25 2020) | n ≥ 4 | nom de l'entrée |
+| A247173 | R. J. Mathar (Jan 25 2020) | n ≥ 5 | nom de l'entrée |
+| A276310 | R. J. Mathar (Sep 17 2016) | n ≥ 3 | nom de l'entrée |
+| A276314 | R. J. Mathar (Sep 17 2016) | n ≥ 4 | nom de l'entrée |

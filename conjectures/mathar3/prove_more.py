@@ -57,11 +57,12 @@ def build(kind, s, aux):
         if any(isinstance(p, sp.Pow) and isinstance(p.exp, sp.Rational) and p.exp.q > 1 for p in sp.sympify(Q).atoms(sp.Pow)):
             Q = algebraic_eq(P_of(rhs)).subs(Y, g)
         P = sp.resultant(sp.expand(P), sp.expand(Q), g)
-    rads = [p for p in P.atoms(sp.Pow) if isinstance(p.exp, sp.Rational) and p.exp.q > 1]
-    if rads:
-        sol = sp.solve(P, Y)
-        if len(sol) != 1: raise ValueError
-        P = algebraic_eq(sol[0])
+    rads = sorted({p for p in sp.sympify(P).atoms(sp.Pow) if isinstance(p.exp, sp.Rational) and p.exp.q > 1}, key=sp.count_ops)
+    for i, p in enumerate(rads):   # élimination de chaque radical b^(u/q) : r^q = b, résultant en r
+        r = sp.Symbol("rr%d" % i)
+        P = sp.numer(sp.together(sp.sympify(P).xreplace({q: r**int(q.exp * q.exp.q) for q in rads if q.base == p.base})))
+        P = sp.resultant(sp.expand(P), sp.expand(r**p.exp.q - p.base), r)
+        if not P.has(*[q for q in rads if q.base != p.base]): pass
     return sp.expand(P)
 
 res = {}

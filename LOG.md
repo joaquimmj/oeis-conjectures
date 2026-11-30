@@ -89,3 +89,4 @@
 - 2026-11-30 : lot 13 étendu (équations « satisfies », séries auxiliaires) : 29 récurrences de plus, 77 au total ; contrôles corrigés (récurrences longues désormais testées). Total 441.
 - 2026-11-30 : 9 récurrences de Mathar pour des e.g.f. (somme de R·e^H, réduction exacte) prouvées. Total 450.
 - 2026-11-30 : audit a posteriori : A010845, A105695, A162477, A166587, A047098, A057083 étaient déjà réglées dans leur entrée (« follows easily », « verified ») ; retirées du décompte. Total 444.
+- 2026-11-30 : 21 récurrences de Mathar de plus (g.f. donnée dans le nom de l'entrée). Total 465.
