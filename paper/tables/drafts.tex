@@ -141,6 +141,16 @@ The conjecture a(n) = A284929(n+1) is true. Proof: let s: 0-\char62{}10, 1-\char
 {\small\raggedright\ttfamily
 \%C A007413 Shevelev's conjecture is true. Since A076826(2m+1) = 1 and A076826(2m) = 2*A010060(m), it is equivalent to a(n) = A000069(n+1) - A000069(n), and with A000069(j+1) = 2j + 1 - A010060(j) one checks with Walnut that these differences are the fixed point of 1 -\char62{} 123, 2 -\char62{} 13, 3 -\char62{} 2 (the block of the j-th letter starts at position 2j + A010060(j)). - \char95{}Joaquim Manji-Jung\char95{}, Nov 18 2026\par
 }
+\subsection*{\texttt{conjectures/A007820/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A007820 Bala's conjecture is true: for odd m = 2k+1, pairing i with m-i gives Prod\char95{}\char123{}i\char60{}=m\char125{} 1/(1-it) == (1/E)(1 + m t + m t Sum\char95{}i 1/A\char95{}i) (mod m\char94{}2) with A\char95{}i = 1 + i(m-i)t\char94{}2 and E = Prod A\char95{}i; as 1/E is even, S(2m,m) == m*X (mod m\char94{}2) with X = [s\char94{}k] (1/E)(1 + Sum 1/(1 + i(m-i)s)) = [s\char94{}k] ((k+1)/E + s (1/E)') = (2k+1)[s\char94{}k] 1/E, so m\char94{}2 divides S(2m,m). - \char95{}Joaquim Manji-Jung\char95{}, Nov 30 2026\par
+}
+\subsection*{\texttt{conjectures/A007837/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A007837 Bala's conjecture is true: let C\char95{}\char123{}p\char94{}k\char125{} act on the partitions of [n p\char94{}k] by a permutation with n cycles of length p\char94{}k; an element not fixed by the order-p subgroup \char60{}tau\char62{} has a free orbit (size p\char94{}k), and a partition fixed by tau has each block tau-invariant (block sizes are distinct), i.e., it is a partition of the n p\char94{}(k-1) tau-cycles into blocks of distinct sizes. Hence a(n p\char94{}k) == a(n p\char94{}(k-1)) (mod p\char94{}k). - \char95{}Joaquim Manji-Jung\char95{}, Nov 30 2026\par
+\%C A185895 Conjecture 3 (Gauss congruences) is true, by the same cyclic-group argument as in A007837, with weight (-1)\char94{}(number of blocks), which is constant on orbits and preserved by the fixed-point bijection. Conjectures 1 and 2 are not addressed here. - \char95{}Joaquim Manji-Jung\char95{}, Nov 30 2026\par
+\%C A032312 Bala's conjecture (Gauss congruences) is true: the e.g.f. is (Product (1 + x\char94{}k/k!))\char94{}2, i.e., two-colored set partitions with distinct block sizes within each color; the cyclic-group argument of A007837 applies verbatim. - \char95{}Joaquim Manji-Jung\char95{}, Nov 30 2026\par
+}
 \subsection*{\texttt{conjectures/A008278/draft.txt}}
 {\small\raggedright\ttfamily
 \%C A008278 Wiseman's conjecture is true: such a divisor amounts to placing k-1 non-attacking rooks on the staircase board with rows of lengths 1, 2, ..., n-1 (prime p\char95{}i has exponent at most n-i), and the rook numbers of this board satisfy r(n,j) = r(n-1,j) + (n-j)*r(n-1,j-1), the recurrence of Stirling2(n,n-j). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
@@ -169,6 +179,21 @@ The conjecture a(n) = A284929(n+1) is true. Proof: let s: 0-\char62{}10, 1-\char
 {\small\raggedright\ttfamily
 \%C A040027 Yanev's conjecture is true: Sum\char95{}n Stirling2(n+1,k+1)*x\char94{}n/n! = exp(x)*(exp(x)-1)\char94{}k/k!, so the right side has e.g.f. H(x) = exp(x)*C(exp(x)-1) with C(y) = Sum\char95{}k A058006(k)*y\char94{}k/k!; since C' - C = -1/(1+y)\char94{}2, H' = (1+exp(x))*H - 1 with H(0) = 1, which is the derivative form of the e.g.f. equation above (for the sequence shifted by one). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 }
+\subsection*{\texttt{conjectures/A045671/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A045671 Kimberling's conjectures are true. In w = sigma(w), sigma: 0-\char62{}11, 1-\char62{}1110, the n-th 0 is the last letter of the block of the n-th 1, 00 never occurs, and 1's at distance d in \char123{}1,2\char125{} give 0's at distance 2d+2; hence the positions of 1's and 0's satisfy the mex rule with b(n) = 2a(n) + 2n. The morphism is Pisot, and the exact Dumont-Thomas computation gives -(9+sqrt(17))/32 \char60{} n*r - A045671(n) \char60{} (27+3*sqrt(17))/32 and -(9+sqrt(17))/16 \char60{} n*r - A045672(n) \char60{} (27+3*sqrt(17))/16 (optimal), inside the conjectured intervals. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A045672 Kimberling's conjectures are true. In w = sigma(w), sigma: 0-\char62{}11, 1-\char62{}1110, the n-th 0 is the last letter of the block of the n-th 1, 00 never occurs, and 1's at distance d in \char123{}1,2\char125{} give 0's at distance 2d+2; hence the positions of 1's and 0's satisfy the mex rule with b(n) = 2a(n) + 2n. The morphism is Pisot, and the exact Dumont-Thomas computation gives -(9+sqrt(17))/32 \char60{} n*r - A045671(n) \char60{} (27+3*sqrt(17))/32 and -(9+sqrt(17))/16 \char60{} n*r - A045672(n) \char60{} (27+3*sqrt(17))/16 (optimal), inside the conjectured intervals. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
+\subsection*{\texttt{conjectures/A047863/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A047863 All five observations of Ralf Stephan are true. For an odd prime p, a(n) mod p is periodic with period p-1 for n \char62{}= 1: with d = ord\char95{}p(2) and zeta a primitive d-th root of unity in GF(p), a(n) == d\char94{}(-1) Sum\char95{}r g(r, n mod d) Sum\char95{}j zeta\char94{}(-jr) (1+zeta\char94{}j)\char94{}n, where 2\char94{}(k(n-k)) = g(k mod d, n mod d). One period then gives a(n) mod 5 in \char123{}1,2\char125{}, 3 | a(2n), 7 | a(6n+5), 13 | a(12n+3); evenness is clear from the terms k = 0, n. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
+\subsection*{\texttt{conjectures/A049473/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A049473 Kimberling's conjecture is true (with a(n) = A049473(n) in s(a(n)) \char60{} 1/n\char94{}2 \char60{} s(a(n)-1)): telescoping gives s(a) \char60{} 1/(2a(a+1)) (as 1/k\char94{}3 \char60{} 1/(k(k\char94{}2-1))) and s(a-1) \char62{} 1/(2a\char94{}2-2a+1) (as 1/(2k\char94{}2-2k+1) - 1/(2k\char94{}2+2k+1) = 4k/(4k\char94{}4+1) \char60{} 1/k\char94{}3), while (2a-1)\char94{}2 \char60{} 2n\char94{}2 \char60{} (2a+1)\char94{}2 and parity give 2a\char94{}2-2a+1 \char60{}= n\char94{}2 \char60{}= 2a(a+1). The differences of A049473 are 1 exactly at m = floor((j+1/2)*sqrt(2)) = A001953(j), and 0 on the complement A001954. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A001953 Kimberling's conjecture is true (with a(n) = A049473(n) in s(a(n)) \char60{} 1/n\char94{}2 \char60{} s(a(n)-1)): telescoping gives s(a) \char60{} 1/(2a(a+1)) (as 1/k\char94{}3 \char60{} 1/(k(k\char94{}2-1))) and s(a-1) \char62{} 1/(2a\char94{}2-2a+1) (as 1/(2k\char94{}2-2k+1) - 1/(2k\char94{}2+2k+1) = 4k/(4k\char94{}4+1) \char60{} 1/k\char94{}3), while (2a-1)\char94{}2 \char60{} 2n\char94{}2 \char60{} (2a+1)\char94{}2 and parity give 2a\char94{}2-2a+1 \char60{}= n\char94{}2 \char60{}= 2a(a+1). The differences of A049473 are 1 exactly at m = floor((j+1/2)*sqrt(2)) = A001953(j), and 0 on the complement A001954. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A001954 Kimberling's conjecture is true (with a(n) = A049473(n) in s(a(n)) \char60{} 1/n\char94{}2 \char60{} s(a(n)-1)): telescoping gives s(a) \char60{} 1/(2a(a+1)) (as 1/k\char94{}3 \char60{} 1/(k(k\char94{}2-1))) and s(a-1) \char62{} 1/(2a\char94{}2-2a+1) (as 1/(2k\char94{}2-2k+1) - 1/(2k\char94{}2+2k+1) = 4k/(4k\char94{}4+1) \char60{} 1/k\char94{}3), while (2a-1)\char94{}2 \char60{} 2n\char94{}2 \char60{} (2a+1)\char94{}2 and parity give 2a\char94{}2-2a+1 \char60{}= n\char94{}2 \char60{}= 2a(a+1). The differences of A049473 are 1 exactly at m = floor((j+1/2)*sqrt(2)) = A001953(j), and 0 on the complement A001954. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
 \subsection*{\texttt{conjectures/A050446/draft.txt}}
 {\small\raggedright\ttfamily
 \%C A050446 Rascoe's conjecture is true: replacing each letter x in even position by m+1-x maps these words bijectively onto the words with w1 \char60{}= w2 \char62{}= w3 \char60{}= ... over [m], and splitting a word w1 \char62{}= w2 \char60{}= w3 \char62{}= ... at its first letter m (which is in odd position 2k+1) gives the recurrence T(n,m) = T(n,m-1) + Sum\char95{}k T(2k,m-1)*T(n-1-2k,m) above. - \char95{}Joaquim Manji-Jung\char95{}, Nov 18 2026\par
@@ -181,9 +206,18 @@ The conjecture a(n) = A284929(n+1) is true. Proof: let s: 0-\char62{}10, 1-\char
 {\small\raggedright\ttfamily
 \%C A055938 Stephan's conjectures are true. Since A005187(m+1) - A005187(m) = 1 + A007814(m+1), the terms come in runs of consecutive integers separated by gaps of 3, and the gaps of 3 occur at the indices n = A005187(j), j \char62{}= 1; hence a(n+1) - a(n) = 1 iff n is in the sequence. The identity a(n) = A080578(n+1) - 2 then follows by induction, since A080578 obeys the same rule. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 }
+\subsection*{\texttt{conjectures/A057194/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A057194 The conjecture A057194(n) \char60{} A216151(n) for n \char62{} 1 is true: both satisfy a(n+1) = (Product\char95{}\char123{}k\char60{}=n\char125{} a(k))*(Sum\char95{}\char123{}k\char60{}=n\char125{} a(k)) with positive terms and A057194(2) = 1 \char60{} 2 = A216151(2), so by induction the product and the sum, hence the next term, are strictly smaller for A057194. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A216151 The conjecture A057194(n) \char60{} A216151(n) for n \char62{} 1 is true: both satisfy a(n+1) = (Product\char95{}\char123{}k\char60{}=n\char125{} a(k))*(Sum\char95{}\char123{}k\char60{}=n\char125{} a(k)) with positive terms and A057194(2) = 1 \char60{} 2 = A216151(2), so by induction the product and the sum, hence the next term, are strictly smaller for A057194. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
 \subsection*{\texttt{conjectures/A060973/draft.txt}}
 {\small\raggedright\ttfamily
 \%C A060973 Both conjectures of Peter Bala are true; since a(n) = n - A006165(n) has a closed form synchronized in base 2, they are proved with the Walnut theorem prover. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
+\subsection*{\texttt{conjectures/A066802/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A066802 Bala's conjecture is true: by Lagrange-Burmann, Sum\char95{}n ([x\char94{}n] G(x)\char94{}(2n)) z\char94{}n = 1/(1 - z*F'(w)) with F = G\char94{}2 and w = z*F(w); writing u = G(w), w = z*u\char94{}2, this is an explicit element of Q(z)[u]/(Q) for the degree-8 polynomial Q obtained from the quadratic equation of G, and an exact reduction shows that it is annihilated by the operator of the hypergeometric recurrence (3n-2)\char94{}2(3n-1)\char94{}2(3n)\char94{}2 a(n) = (6n)(6n-1)...(6n-5) a(n-1) of binomial(6n,3n); both series start with 1. - \char95{}Joaquim Manji-Jung\char95{}, Nov 30 2026\par
 }
 \subsection*{\texttt{conjectures/A070864/draft.txt}}
 {\small\raggedright\ttfamily
@@ -217,9 +251,18 @@ The conjecture a(n) = A284929(n+1) is true. Proof: let s: 0-\char62{}10, 1-\char
 {\small\raggedright\ttfamily
 \%C A080253 Bala's conjecture is true: exp(x)/(2-exp(2x)) = G(exp(x)-1) with G(u) = (1+u)/(1-2u-u\char94{}2) an integral power series, so a(n) = Sum\char95{}j g\char95{}j*j!*Stirling2(n,j) and, as in A004123, a(n) mod k is periodic for n \char62{}= log\char95{}2(k) with period dividing A002322(k), hence phi(k). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 }
+\subsection*{\texttt{conjectures/A081692/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A081692 Kimberling's conjecture is true: in w = sigma(w), sigma: 0-\char62{}01, 1-\char62{}0000, the n-th 1 is the second letter of the block of the n-th 0, so 11 never occurs, consecutive 0's are at distance d in \char123{}1,2\char125{} and the corresponding 1's at distance 2 or 6 = d(d+1); positions of 0's and 1's are complementary with the n-th 1 beyond the n-th 0, so they satisfy the defining mex rule and coincide with A081692 and A081693. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A081693 Kimberling's conjecture is true: in w = sigma(w), sigma: 0-\char62{}01, 1-\char62{}0000, the n-th 1 is the second letter of the block of the n-th 0, so 11 never occurs, consecutive 0's are at distance d in \char123{}1,2\char125{} and the corresponding 1's at distance 2 or 6 = d(d+1); positions of 0's and 1's are complementary with the n-th 1 beyond the n-th 0, so they satisfy the defining mex rule and coincide with A081692 and A081693. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
 \subsection*{\texttt{conjectures/A083207/draft.txt}}
 {\small\raggedright\ttfamily
 \%C A083207 The conjecture that any 12 consecutive numbers include a Zumkeller number is true: 3*2\char94{}a is Zumkeller for a \char62{}= 1 (take \char123{}3*2\char94{}a, 2, 4, ..., 2\char94{}(a-1)\char125{}), and q*m is Zumkeller whenever q is and gcd(q,m) = 1 (multiply both halves by the divisors of m); among 12 consecutive numbers there are two consecutive multiples of 6, one of which has 3-adic valuation 1, hence is 3*2\char94{}a*m with gcd(m,6) = 1. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
+\subsection*{\texttt{conjectures/A086398/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A086398 Kimberling's conjecture is true: by Dekking (A285301, A284753) and Fokkink-Joshi, a(n) = A284753(n) - 1 = 2*A026363(n) - 1, which gives the morphic description, and then n*(1+sqrt(3)) - a(n) = 2*(n*(1+sqrt(3))/2 - A026363(n)) + 1 lies in (-1, 2+sqrt(3)] by the exact bounds -1 \char60{} n*(1+sqrt(3))/2 - A026363(n) \char60{}= (1+sqrt(3))/2. - \char95{}Joaquim Manji-Jung\char95{}, Nov 29 2026\par
 }
 \subsection*{\texttt{conjectures/A088538/draft.txt}}
 {\small\raggedright\ttfamily
@@ -229,13 +272,29 @@ The conjecture a(n) = A284929(n+1) is true. Proof: let s: 0-\char62{}10, 1-\char
 {\small\raggedright\ttfamily
 \%C A088617 Callan's conjecture is true: the ratio T(n,k+1)/T(n,k) = (n+k+1)(n-k)/((k+1)(k+2)) is decreasing in k and, at k = x*n, tends to (1-x\char94{}2)/x\char94{}2, which equals 1 at x = 1/sqrt(2); hence the distribution of k concentrates around n/sqrt(2), and the expected number of U's is \char126{} n/sqrt(2). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 }
+\subsection*{\texttt{conjectures/A100035/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A100035 The sequence is the concatenation of (1,2,3) and, for k \char62{}= 2 and m = 2k, the blocks (1, m, m-1, m+1, m, m-2, m+1, m-3, m, m-4, ..., 2, m+1) of length 4k-1 starting at 2k\char94{}2-3k+2; by induction, after each block the adjacent pairs used are exactly all pairs in [1, 2k+1], which makes each step greedy. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A100036 The conjecture is true: n = 2k first occurs at 2k\char94{}2-3k+3 = A096376(k-1) and n = 2k+1 at A096376(k-1)+2 (block structure in A100035), so the first differences are 2 and 2n-7 (n even) after 1, 1, 1, 2, 2. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A100037 The formula a(n) = 2n\char94{}2 - n + 3 is true: by the block structure of A100035, the second copy takes n as the low value of block n, at position (2n\char94{}2-3n+2) + 2n + 1. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A100038 The formula a(n) = 2n\char94{}2 + 3n + 6 is true (low value n of block n+1 of A100035). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A100039 The formula a(n) = 2n\char94{}2 + 7n + 13 is true (low value n of block n+2 of A100035). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
 \subsection*{\texttt{conjectures/A101513/draft.txt}}
 {\small\raggedright\ttfamily
 \%C A101513 Sloane's conjectures (1)-(4) are true. By induction, row n consists of the primes p \char62{}= 5 with 2p in row n-1, followed by the next composites in increasing order: a prime p is eligible exactly when 2p lies in the previous row, and every composite c is eligible because the composites of the previous row fill an interval of length \char62{} sqrt(c), which therefore contains a multiple of the least prime factor of c (explicit Montgomery-Vaughan and Rosser-Schoenfeld bounds for n \char62{}= 1500, direct computation below). Conjecture (5) is not addressed. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 }
+\subsection*{\texttt{conjectures/A103885/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A103885 Bala's conjecture is true: by residues Sum a(n) z\char94{}n = Tr(g) - g(v) with g(w) = (1-w\char94{}2)/(2(1-w-w\char94{}2)) and v the root near 1 of v\char94{}3 - v\char94{}2 + z*v + z, while by Lagrange inversion 2 - Sum\char95{}n [x\char94{}n] G(x)\char94{}(-n) z\char94{}n = 2 - 1/(1 - z*H'(w)) with H = 1/G, w = z/u and z*u\char94{}3 + z*u\char94{}2 - u + 1 = 0; exact reduction in both cubic fields shows that the operator of the second-order recurrence maps both to -4z, so they coincide (both equal 1 at z = 0). - \char95{}Joaquim Manji-Jung\char95{}, Nov 30 2026\par
+}
 \subsection*{\texttt{conjectures/A112310/draft.txt}}
 {\small\raggedright\ttfamily
 \%C A112310 Adamson's conjecture is true from the second group on: for k \char62{}= 2 the k-th group consists of the n whose lazy representation has k-1 digits, and its sum is A023610(k-2). Proof: the lazy representations with L digits are the binary words of length L with no 00 and leading digit 1; such a word is 1 followed by a word of length L-1, or 10 followed by a word of length L-2, so the total number T(L) of ones satisfies T(L) = T(L-1) + T(L-2) + A000045(L+1) with T(1) = 1, T(2) = 3, which is the recurrence of A023610. - \char95{}Joaquim Manji-Jung\char95{}, Nov 18 2026\par
+}
+\subsection*{\texttt{conjectures/A116731/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A116731 Meeussen's conjecture is true: with the left inversion table (L\char95{}1,...,L\char95{}n), 0 \char60{}= L\char95{}i \char60{}= i-1, bubble sort makes Sum L\char95{}i swaps and max L\char95{}i passes; for each P = max L the sums fill [P, Sum\char95{}i min(i-1,P)], so the number of distinct pairs is Sum\char95{}\char123{}P=0..n-1\char125{} (Sum\char95{}i min(i-1,P) - P + 1) = (n\char94{}3 - 3n\char94{}2 + 5n)/3. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 }
 \subsection*{\texttt{conjectures/A118006/draft.txt}}
 {\small\raggedright\ttfamily
@@ -245,10 +304,19 @@ The conjecture a(n) = A284929(n+1) is true. Proof: let s: 0-\char62{}10, 1-\char
 {\small\raggedright\ttfamily
 \%C A120160 All three conjectures of Hadjicostas are true. The Josephus one is the case k = 5 of the general theorem (see A005427). For Conjectures 1 and 2: in base 5/4 the parent of N \char62{}= 1 is 4*floor(N/5), so numbers with n digits form an interval I\char95{}n, and I\char95{}\char123{}n+1\char125{} is the union of the blocks [5M, 5M+4] over the multiples 4M in I\char95{}n; with U\char95{}n = ceiling(min I\char95{}n/4) one gets U\char95{}\char123{}n+1\char125{} = U\char95{}n + ceiling(U\char95{}n/4) and \#(multiples of 4 in I\char95{}n) = U\char95{}\char123{}n+1\char125{} - U\char95{}n, i.e. U\char95{}n = Sum\char95{}\char123{}i\char60{}=n\char125{} a(i). Conjecture 1 holds when 0 is not counted (it fails only at n = 2 otherwise). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 }
+\subsection*{\texttt{conjectures/A122399/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A122399 Bala's conjecture is true: a(n) = Sum\char95{}k c\char94{}k k! S(n,k) k\char94{}n (c = 1 here; c = 4 for A338040), and since k! == 0 (mod p) for k \char62{}= p and k! S(n,k) = Sum\char95{}i (-1)\char94{}(k-i) binomial(k,i) i\char94{}n, a(n) == Sum\char95{}\char123{}k\char60{}p\char125{} Sum\char95{}i c\char94{}k (-1)\char94{}(k-i) binomial(k,i) (k*i)\char94{}n (mod p), which is periodic with period p-1 for n \char62{}= 1 by Fermat's little theorem. - \char95{}Joaquim Manji-Jung\char95{}, Nov 29 2026\par
+\%C A338040 Bala's conjecture is true: a(n) = Sum\char95{}k c\char94{}k k! S(n,k) k\char94{}n (c = 4 here, c = 1 for A122399), and since k! == 0 (mod p) for k \char62{}= p and k! S(n,k) = Sum\char95{}i (-1)\char94{}(k-i) binomial(k,i) i\char94{}n, a(n) == Sum\char95{}\char123{}k\char60{}p\char125{} Sum\char95{}i c\char94{}k (-1)\char94{}(k-i) binomial(k,i) (k*i)\char94{}n (mod p), which is periodic with period p-1 for n \char62{}= 1 by Fermat's little theorem. - \char95{}Joaquim Manji-Jung\char95{}, Nov 29 2026\par
+}
 \subsection*{\texttt{conjectures/A123365/draft.txt}}
 {\small\raggedright\ttfamily
 \%C A123722 Both conjectures are true. s = A000224 is multiplicative with s(p) = (p+1)/2 and, for odd r, s(r) \char60{}= (r+1)/2 with equality iff r = 1 or r is prime. If n = 3r with 3 not dividing r, s(n) = ceiling((n+1)/3) becomes 2*s(r) = r+1, forcing r to be an odd prime; if 9 divides n, ratio bounds leave only n = 9. Conversely s(3p) = p+1 for every odd prime p. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 \%C A123723 The conjecture is true: writing n = 2\char94{}b*r with r odd, s(n) = ceiling((n+1)/4) becomes s(2\char94{}b)*s(r) = 2\char94{}(b-2)*r + 1; for b = 2 this forces s(r) = (r+1)/2, i.e., r prime; b = 3 gives only n = 8; and for b \char62{}= 4, s(2\char94{}b)/2\char94{}b \char60{}= 1/4 leaves no solution. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
+\subsection*{\texttt{conjectures/A128103/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A128103 Bala's conjecture is true: writing j\char94{}n = Sum\char95{}l l! S(n,l) binomial(j,l), the double sum becomes Sum\char95{}l l! S(n,l) T(n,l) with T(n,l) = (-1)\char94{}(n+l) [u\char94{}(n-l)] (1+u)\char94{}(n-l-1)/(1-u), i.e., (-2)\char94{}(n-l)/2 for l \char60{} n and 1 for l = n; so it equals (n! + A\char95{}n(-1))/2 by Frobenius' formula A\char95{}n(t) = Sum\char95{}l l! S(n,l) (t-1)\char94{}(n-l) for the Eulerian polynomial. - \char95{}Joaquim Manji-Jung\char95{}, Nov 30 2026\par
 }
 \subsection*{\texttt{conjectures/A143772/draft.txt}}
 {\small\raggedright\ttfamily
@@ -266,6 +334,10 @@ The conjecture a(n) = A284929(n+1) is true. Proof: let s: 0-\char62{}10, 1-\char
 \subsection*{\texttt{conjectures/A170941/draft.txt}}
 {\small\raggedright\ttfamily
 \%C A170941 Callan's conjecture is true: by inclusion-exclusion a(n) = Sum\char95{}h (-1)\char94{}h*binomial(n-h,h)*A000085(n-2h), and since A000085(m) \char62{}= (m-1)*A000085(m-2) each term divided by A000085(n) is at most 1/h!, while it tends to 1/h! for fixed h (A000085(m)/A000085(m-1) \char126{} sqrt(m)); dominated convergence gives the limit 1/e. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
+\subsection*{\texttt{conjectures/A171947/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A171947 All five conjectures above hold for Hofstadter's description (which reproduces the data): it gives S = \char123{}1\char125{} U \char123{}n \char62{}= 2: v\char95{}2(n-1) odd\char125{} (odd n \char62{} 1 is in S iff (n+1)/2 is not), which is 2*A003159+1 and Beauchamp's congruence description; a(n)+a(n+1)-1 is in S by a short 2-adic case analysis; and both morphic descriptions follow since c(i) = [i = 0 or v\char95{}2(i) odd] satisfies the fixed-point relations of the 4-uniform squares 0-\char62{}0010, 1-\char62{}1010 (resp. 1-c for 0-\char62{}0101, 1-\char62{}1101). Equivalence with Fraenkel's UpMark game was not checked. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 }
 \subsection*{\texttt{conjectures/A225132/draft.txt}}
 {\small\raggedright\ttfamily
@@ -353,6 +425,35 @@ The conjecture a(n) = A284929(n+1) is true. Proof: let s: 0-\char62{}10, 1-\char
 \subsection*{\texttt{conjectures/A371176/draft.txt}}
 {\small\raggedright\ttfamily
 \%C A371176 Kotesovec's conjecture is true, and in fact lim\char95{}\char123{}n-\char62{}oo\char125{} log(a(n))/log(n) = log(2)/log((1+sqrt(5))/2). Proof: by Branicky's correspondence with Schreier sets, the number of terms in [2\char94{}(m-1), 2\char94{}m) is the number of Schreier sets with maximum m, which is A000045(m); hence there are A000045(m+2) - 1 terms \char60{} 2\char94{}m, so if a(n) has m binary digits then log(n) = m*log((1+sqrt(5))/2) + O(1) and log(a(n)) = m*log(2) + O(1). - \char95{}Joaquim Manji-Jung\char95{}, Nov 18 2026\par
+}
+\subsection*{\texttt{conjectures/bala2/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A001008 Bala's conjecture is true for every m != 0: the right side has g.f. (1/(m(1-x))) Sum\char95{}k ((-1)\char94{}(k+1)/k) binomial(mk,k) y\char94{}k with y = x/(1-x)\char94{}m, and Sum\char95{}k binomial(mk,k) y\char94{}k/k = m*log B(y) where B = 1 + y*B\char94{}m (Lagrange); since B = 1 - x solves this for y = -x/(1-x)\char94{}m, the g.f. is -log(1-x)/(1-x) = Sum H(n) x\char94{}n. - \char95{}Joaquim Manji-Jung\char95{}, Nov 30 2026\par
+\%C A056789 Bala's formula for a(p\char94{}n) is true: writing k = p\char94{}i*j with p not dividing j, the terms with n-i = f \char62{}= 1 contribute p\char94{}f * p\char94{}(2f)(p-1)/(2p), and k = p\char94{}n contributes 1. - \char95{}Joaquim Manji-Jung\char95{}, Nov 30 2026\par
+\%C A076552 Bala's conjecture is true: with N = 2n+1, Sum\char95{}k 16\char94{}k B(2k) binomial(N,2k) = 4\char94{}N B\char95{}N(1/4) + 2N, while E\char95{}m(x) = 2/(m+1)*(B\char95{}\char123{}m+1\char125{}(x) - 2\char94{}(m+1) B\char95{}\char123{}m+1\char125{}(x/2)), B\char95{}N(-x) = -(B\char95{}N(x) + N x\char94{}(N-1)) and B\char95{}N(1/2) = 0 give E\char95{}\char123{}2n\char125{}(-1/2) = (2/N)(2\char94{}N B\char95{}N(1/4) + N 2\char94{}(1-N)). - \char95{}Joaquim Manji-Jung\char95{}, Nov 30 2026\par
+}
+\subsection*{\texttt{conjectures/bala3/draft.txt}}
+{\small\raggedright\ttfamily
+A237757: replace "Conjectural g.f.:" by "G.f.:" and add\par
+  Proof: taking least part m, there are 2m parts \char62{}= m with at least one equal to m; subtracting m from each part gives a partition of n-2m\char94{}2 into at most 2m-1 parts. Hence g.f. Sum\char95{}\char123{}m\char62{}=1\char125{} q\char94{}(2m\char94{}2)/Prod\char95{}\char123{}k=1..2m-1\char125{}(1-q\char94{}k). - [author], Nov 2026\par
+A048285: replace "Conjectural g.f.:" by "G.f.:" and add\par
+  G.f.: Sum\char95{}\char123{}H\char62{}=0\char125{} x\char94{}H * Prod\char95{}\char123{}h=1..H\char125{} 1/(1 - x - x\char94{}2 - ... - x\char94{}h) (equivalent, since 1-2x+x\char94{}i = (1-x)(1-x-...-x\char94{}(i-1))). Proof: a path U\char94{}a1 D\char94{}b1 ... U\char94{}ak D\char94{}bk has weakly increasing peaks iff a\char95{}\char123{}i+1\char125{} \char62{}= b\char95{}i; at each peak height h the descents b in [1..h] form a composition, giving the factor 1/(1-x-...-x\char94{}h); H is the last (maximal) peak height. - [author], Nov 2026\par
+A167638: replace "Conjecture:" by a proved formula and add\par
+  Proof: with G(t,y) = Sum\char95{}\char123{}m\char62{}=1\char125{} N\char95{}m(y) t\char94{}m (Narayana polynomials, G = t(1+G)(1+yG)) one has t*G'/G = 1/sqrt(1-2t(1+y)+t\char94{}2(1-y)\char94{}2) = Sum\char95{}\char123{}n\char62{}=0\char125{} g(n,y) t\char94{}n, so exp(Sum\char95{}\char123{}n\char62{}=1\char125{} g(n,y) t\char94{}n/n) = G/t; set t = x\char94{}2, y = 1+x and compare with the g.f. above. - [author], Nov 2026\par
+}
+\subsection*{\texttt{conjectures/batch11/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A084091 The conjectured Dirichlet g.f. is true: y/(1+y+y\char94{}2) = Sum\char95{}m chi(m) y\char94{}m with chi the nontrivial character mod 3, so a(n) = Sum\char95{}\char123{}2\char94{}k | n\char125{} chi(n/2\char94{}k) and Sum a(n)/n\char94{}s = L(chi,s)/(1-2\char94{}(-s)). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A327551 The conjecture is true: on positions 0..2n-1 the shuffle is x -\char62{} 2x mod (2n-1) with 2n-1 fixed, so the cycles are the two fixed points 0 and 2n-1 plus the nonzero orbits of doubling mod 2n-1, i.e., A081844(n-1) - 1 + 2. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A088226 The formula a(k\char94{}2+2m+1) = m, a(k\char94{}2+2m+2) = k-m holds (induction on the recurrence, checking the three steps that cross k\char94{}2). Hence the conjecture holds for n-1 rather than n: a(n) = d/2 where d is the even one among n-1-t\char94{}2 and (t+1)\char94{}2-(n-1), t = floor(sqrt(n-1)), which is Stephan's PARI program applied to n-1; as written (offset 1) it fails at n = 2. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
+\subsection*{\texttt{conjectures/batch12/draft.txt}}
+{\small\raggedright\ttfamily
+A047098, A025756, A054341, A048775: append to each Mathar conjecture "(proved by reducing the operator modulo the algebraic equation of the g.f.)"; A047098 also: G.f. A = (1+w)/(1-w) with w = x(1+w)\char94{}3, which proves Somos's cubic.\par
+A002104: "The recurrence follows from the ODE (1-x)f'' - (3-2x)f' + (2-x)f = 0 satisfied by the e.g.f."\par
+A008676: "Layman's formula is true: both sides satisfy a(n+15) = a(n) + 1 and agree for n \char60{} 15."\par
+A057083: "Sykora's conjecture is true: in Z[M]/(M\char94{}3-1), N = 1-M satisfies N\char94{}3 = 3N\char94{}2 - 3N, so z(n) satisfies the recurrence of 1/(1-3x+3x\char94{}2)."\par
+- [author], Nov 2026\par
 }
 \subsection*{\texttt{conjectures/batch8/draft.txt}}
 {\small\raggedright\ttfamily
@@ -617,6 +718,18 @@ The conjecture a(n) = A284929(n+1) is true. Proof: let s: 0-\char62{}10, 1-\char
 \%C A285591 The conjecture is true: the transform halves (rounding up) each maximal run of the underlying morphic word, whose run frequencies are computed exactly from the Perron eigenvector of the induced block substitution (see the companion repository). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 \%C A285593 The conjecture is true: the transform halves (rounding up) each maximal run of the underlying morphic word, whose run frequencies are computed exactly from the Perron eigenvector of the induced block substitution (see the companion repository). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 \%C A285594 The conjecture is true: the transform halves (rounding up) each maximal run of the underlying morphic word, whose run frequencies are computed exactly from the Perron eigenvector of the induced block substitution (see the companion repository). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
+\subsection*{\texttt{conjectures/mathar3/draft.txt}}
+{\small\raggedright\ttfamily
+For each entry in table.md, append to Mathar's "Conjecture: ... = 0" line:\par
+  "[Proved for n \char62{}= N: the operator reduces to a polynomial of degree N-1 modulo the algebraic equation of the g.f.]"\par
+and, for A105695, A109263, A174195, A210474, A228771, A244884, A257104, note the small n where it fails (see table.md).\par
+- [author], Nov 2026\par
+}
+\subsection*{\texttt{conjectures/plouffe92/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A002414 The g.f. x*(1+5*x)/(1-x)\char94{}4 is correct (a(n) is a cubic polynomial, so (1-x)\char94{}4 times the g.f. is a polynomial of degree \char60{}= 3, here x + 5x\char94{}2). - \char95{}Joaquim Manji-Jung\char95{}, Nov 30 2026\par
+\%C A002467 Plouffe's formula is correct: a(n) = n! - A000166(n) and n!/e = A000166(n) + eps with |eps| \char60{} 1/(n+1) \char60{}= 1/2. - \char95{}Joaquim Manji-Jung\char95{}, Nov 30 2026\par
 }
 \subsection*{\texttt{conjectures/precalg/draft.txt}}
 {\small\raggedright\ttfamily

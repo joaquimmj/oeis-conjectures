@@ -129,6 +129,41 @@ add('A155200', 'Hanna 2009', '$\\nu_2(a(n))=s_2(n)$', 'T', 'H', 's:A155200')
 add(['A123722', 'A123723'], 'Layman 2006', 'multiples of $3$ (resp.\\ $4$) among the terms are $3p$ (resp.\\ $4p$)', 'T', 'H', 's:A123722')
 add('A143772', 'Wilson 2008', 'every even number is a value; odd values are $1$ and $3$', 'T', 'H', 's:A143772')
 add('A101513', 'Sloane 2005', 'statements (1)--(4) on a coprimality triangle', 'T', 'H,X', 's:A101513')
+# Batches 9 (continued) to 12 (merged November 30, 2026)
+add(['A100036', 'A100037', 'A100038', 'A100039'], 'Stephan 2007', 'positions of the copies of $\\mathbb{N}$ in A100035', 'T', 'H', 's:late2')
+add('A116731', 'Meeussen 2008', '(swaps, passes) pairs of bubble sort', 'T', 'H', 's:late2')
+add(['A057194', 'A216151'], 'Perry 2012', 'A057194$(n)<$ A216151$(n)$', 'T', 'H', 's:late2')
+add('A084091', 'Stephan', 'Dirichlet g.f.', 'T', 'H', 's:late2')
+add('A327551', 'Sloane', 'cycles of the perfect shuffle', 'T', 'H', 's:late2')
+add('A088226', 'Stephan 2013', 'least even distance to a square', 'M', 'H', 's:late2')
+add('A047863', 'Stephan 2013', 'four divisibility statements', 'T', 'H', 's:late2')
+add(['A049473', 'A001953', 'A001954'], 'Kimberling 2014', 'tail of $\\zeta(3)$ and Beatty positions', 'T', 'H', 's:late2')
+add('A171947', 'Zumkeller et al.', 'equivalent descriptions (Hofstadter form)', 'T', 'H', 's:late2')
+add(['A081692', 'A081693'], 'Kimberling 2017', 'mex sequences = positions in a fixed point', 'T', 'H', 's:late2')
+add('A086398', 'Kimberling 2017', '$-1<n(1+\\sqrt3)-a(n)<4$', 'T', 'H,X', 's:late2')
+add(['A122399', 'A338040'], 'Bala 2022', 'pure period $p-1$ modulo $p$', 'T', 'H', 's:late2')
+add('A066802', 'Bala 2022', '$\\binom{6n}{3n}=[x^n]G(x)^{2n}$', 'T', 'H,S', 's:late2')
+add(['A002414', 'A002467'], 'Plouffe 1992--93', 'g.f.\\ and rounding formula', 'T', 'H', 's:late2')
+add('A103885', 'Bala', '$a(n)=-[x^n]G(x)^{-n}$', 'T', 'H,S', 's:late2')
+add('A007820', 'Bala 2025', '$(2n+1)^2\\mid S(2(2n+1),2n+1)$', 'T', 'H', 's:A007820')
+add(['A001008', 'A056789', 'A076552'], 'Bala', 'harmonic identity; $a(p^n)$; Bernoulli and Euler', 'T', 'H', 's:late2')
+add('A128103', 'Bala 2020', 'double sum for even ascents', 'T', 'H', 's:late2')
+add(['A007837', 'A032312'], 'Bala 2022', 'Gauss congruences', 'T', 'H', 's:late2')
+add('A185895', 'Bala 2022', 'Gauss congruence (conjecture 3 of 3)', 'T', 'H', 's:late2')
+add(['A237757', 'A048285', 'A167638'], 'Bala 2017--24', 'conjectured g.f.s', 'T', 'H', 's:late2')
+add(['A025756', 'A054341', 'A048775'], 'Mathar 2011--12', 'polynomial recurrence', 'T', 'S', 's:batch12')
+add('A002104', 'Mathar 2012', 'polynomial recurrence', 'T', 'H', 's:batch12')
+add('A008676', 'Layman 2009', 'floor formula', 'T', 'H', 's:batch12')
+# Batch 13: Mathar's P-recurrences, third series
+m3 = []
+for line in open('conjectures/mathar3/table.md').read().splitlines()[2:]:
+    c = [x.strip() for x in line.split('|')[1:-1]]
+    if len(c) < 4 or 'non compt' in c[0]: continue
+    a = re.findall(r'A\d{6}', c[0])[0]
+    m3.append((a, c[1], c[2], c[3]))
+for a in dict.fromkeys(a for a, *_ in m3):  # A060774 has two conjectured recurrences: one entry
+    add(a, 'Mathar', 'polynomial recurrence', 'M' if a == 'A108630' else 'T', 'S', 's:mathar3')
+
 
 cat = [c for c in cat if c[0]]
 ids = [c[0] for c in cat]
@@ -201,6 +236,24 @@ with open(OUT + 'precalg.tex', 'w') as f:
         data = 'yes' if pa[a][0][2].endswith('OK') else 'no ($n=5$)'
         f.write(f'\\oeis{{{a}}} & $n\\ge{st}$ & {data}\\\\\n')
 print('done')
+
+
+# ---------------------------------------------------------------- batch 13 table
+def dom_tex(d):
+    if d.startswith('fausse'):
+        return 'false as written; $n\\ge7$ after $n\\to n+1$'
+    m = re.match(r'n ≥ (\d+)(?: \(fausse en n = ([\d, ]+)(.*)\))?', d)
+    s = f'$n\\ge{m.group(1)}$'
+    if m.group(2): s += f' (fails at $n={m.group(2).strip()}$)'
+    return s
+SRC = {"entrée (sans signature)": 'entry', "nom de l'entrée": 'name of the entry',
+       "transcrite à la main (`prove_man.py`)": 'entry, transcribed', "réversion (voir proof.md)": 'series reversion',
+       "e.g.f. de l'entrée": 'e.g.f.\\ of the entry',
+       "forme close hypergéométrique de l'entrée (`hyper.py`)": 'hypergeometric closed form'}
+with open(OUT + 'mathar3.tex', 'w') as f:
+    for a, who, dom, src in m3:
+        f.write(f'\\oeis{{{a}}} & {dom_tex(dom)} & {SRC.get(src, src)}\\\\\n')
+print('mathar3 rows', len(m3))
 
 # ---------------------------------------------------------------- draft OEIS comments
 import glob

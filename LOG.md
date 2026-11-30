@@ -93,3 +93,4 @@
 - 2026-11-30 : 9 récurrences de plus (g.f. par réversion de série). Total 474.
 - 2026-11-30 : 16 récurrences de plus (g.f. transcrites à la main) : 15 vraies, A108630 fausse telle qu'écrite et vraie après décalage. Total 490.
 - 2026-11-30 : 6 récurrences de plus (formes closes hypergéométriques). Total 496.
+- 2026-11-30 : article étendu à 509 entrées (lots 9 à 13 : section 29 « Further statements », dont A007820, et section 32 « Polynomial recurrences, third series », 134 entrées) ; 104 pages, compilé sans erreur. A060774 (deux récurrences) compté une fois.

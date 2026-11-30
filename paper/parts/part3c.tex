@@ -228,3 +228,62 @@ $p\ge5$ reached in row $t$ has $v_{t-1}<p<2p$, so it is skipped, while a composi
 Statement (5) is not treated. The explicit inequality is evaluated on a geometric grid with step $5\%$ up to
 $10^{12}$ and argued to be monotone beyond; this step deserves a careful second reading.
 
+\section{Further statements (batches 9 to 12)}\label{s:late2}
+The results of this section and of Section~\ref{s:mathar3} were settled after November 19, 2026. Each proof is
+in the folder of the repository named in the table, with a check script written from the definition of the entry.
+
+\subsection{Bala's divisibility conjecture (\oeis{A007820})}\label{s:A007820}
+\oeis{A007820} lists the Stirling numbers $S(2n,n)$. Bala (2025) conjectured that $(2n+1)^2$ divides
+$S(2(2n+1),2n+1)$.
+\begin{theorem} For every odd $m$, $m^2\mid S(2m,m)$.\end{theorem}
+\begin{proof} Let $k=(m-1)/2$. Since $S(2m,m)=h_m(1,\dots,m)$ is the coefficient of $t^m$ in
+$\prod_{i=1}^m(1-it)^{-1}$, pair $i$ with $m-i$ for $i\le k$: with $c_i=i(m-i)$ and $A_i=1+c_it^2$,
+\[\prod_{i=1}^m\frac1{1-it}=\frac1{1-mt}\prod_{i=1}^k\frac1{A_i-mt}.\]
+Coefficientwise modulo $m^2$ (all series have integer coefficients), $1/(A_i-mt)\equiv1/A_i+mt/A_i^2$ and
+$1/(1-mt)\equiv1+mt$, so with $E=\prod_iA_i$ the product is $\equiv E^{-1}\bigl(1+mt+mt\sum_i1/A_i\bigr)$. As $E^{-1}$ is
+even in $t$ and $m$ is odd, only the terms with the factor $mt$ reach $t^m$; with $s=t^2$,
+\[S(2m,m)\equiv m\,X\pmod{m^2},\qquad X=[s^k]\,E(s)^{-1}\Bigl(1+\sum_{i\le k}\frac1{1+c_is}\Bigr).\]
+Now $sE'/E=\sum_ic_is/(1+c_is)=k-\sum_i1/(1+c_is)$, so the bracket is $(k+1)-sE'/E$ and
+$E^{-1}\bigl((k+1)-sE'/E\bigr)=(k+1)E^{-1}+s\,(E^{-1})'$. Taking $[s^k]$ gives $X=(k+1)b_k+kb_k=m\,b_k$ with
+$b_k=[s^k]E^{-1}\in\mathbb{Z}$. Hence $S(2m,m)\equiv m^2b_k\equiv0\pmod{m^2}$. \end{proof}
+\texttt{A007820/scan.py} checks the divisibility for odd $m\le601$, and \texttt{A007820/reduction.py} the congruence for
+$m\le301$ and the identity $X=mb_k$ for $m\le201$. The same argument gives $m^2\mid h_m(x_1,\dots,x_m)$ whenever the
+$x_i$ pair up as $x_i\equiv m-x_j\pmod m$.
+
+\subsection{Other statements}
+\begin{center}\small\begin{longtable}{R{2.5cm}R{4.4cm}R{2.1cm}R{5cm}}\toprule
+Entries & Statement & Result & Argument (folder)\\\midrule\endhead
+\oeis{A100036}--\oeis{A100039} & Stephan (2007): positions of the copies of $\mathbb{N}$ in \oeis{A100035} are $2n^2-n+3$, $2n^2+3n+6$, $2n^2+7n+13$ and partial sums & true (typo $n/2-7$ for $2n-7$ in A100036) & explicit block structure of A100035, by induction on the set of adjacent pairs (\texttt{A100035/})\\
+\oeis{A116731} & Meeussen (2008): number of distinct (swaps, passes) pairs of bubble sort & true & inversion tables: the pair is $(\sum L_i,\max L_i)$ (\texttt{A116731/})\\
+\oeis{A057194}, \oeis{A216151} & Perry (2012): A057194$(n)<$ A216151$(n)$ for $n>1$ & true & same recursion, larger second term; induction (\texttt{A057194/})\\
+\oeis{A084091} & Stephan: Dirichlet g.f.\ $L(\chi_3,s)/(1-2^{-s})$ & true & $a(n)=\sum_{2^k\mid n}\chi_3(n/2^k)$ (\texttt{batch11/})\\
+\oeis{A327551} & Sloane (2019): cycles of the perfect shuffle & true & the shuffle is $x\mapsto2x\bmod(2n-1)$ (\texttt{batch11/})\\
+\oeis{A088226} & Stephan (2013): least even distance to a square & false as written ($n=2$), true with $n-1$ & block formula by induction (\texttt{batch11/})\\
+\oeis{A047863} & Stephan (2013): $5\nmid a(n)$, parity, $3\mid a(2n)$, $7\mid a(6n+5)$, $13\mid a(12n+3)$ & true & periodicity of $a(n)\bmod p$, discrete Fourier analysis over $\mathbb{F}_p$ (\texttt{A047863/})\\
+\oeis{A049473}, \oeis{A001953}, \oeis{A001954} & Kimberling (2014): $s(a(n))<1/n^2<s(a(n)-1)$ for the tail $s$ of $\zeta(3)$, and the Beatty positions & true & exact telescoping bounds and parity (\texttt{A049473/})\\
+\oeis{A171947} & Zumkeller, Kimberling, Beauchamp: equivalent descriptions of the $P$-positions of UpMark & true for Hofstadter's description, which reproduces the data & $2$-adic characterisation and $4$-uniform morphisms; equivalence with Fraenkel's definition not checked (\texttt{A171947/})\\
+\oeis{A081692}, \oeis{A081693} & Kimberling (2017): the mex sequences are the positions of $0$ and $1$ in the fixed point of $0\to01$, $1\to0000$ & true & each $1$ comes from a $0$, gaps $d(d+1)$ (\texttt{A081692/})\\
+\oeis{A086398} & Kimberling (2017): positions of $1$ in \oeis{A285301}, and $-1<n(1+\sqrt3)-a(n)<4$ & true & identification by Fokkink--Joshi and Dekking (prior work); bounds $-1<D\le2+\sqrt3$ from the exact computation for \oeis{A026363} (\texttt{A086398/})\\
+\oeis{A122399}, \oeis{A338040} & Bala (2022): $a(n)\bmod p$ is purely periodic with period $p-1$ & true & $k!\equiv0$ for $k\ge p$, then Fermat (\texttt{A122399/})\\
+\oeis{A066802} & Bala (2022): $\binom{6n}{3n}=[x^n]G(x)^{2n}$, $G$ algebraic & true & Lagrange--B\"urmann, then exact reduction of the hypergeometric operator in $\mathbb{Q}(z)[u]/(Q)$ (\texttt{A066802/})\\
+\oeis{A002414}, \oeis{A002467} & Plouffe (1992, 1993): g.f.\ and $a(n)=\mathrm{round}((1-1/e)n!)$ & true & immediate (\texttt{plouffe92/})\\
+\oeis{A103885} & Bala: $a(n)=-[x^n]G(x)^{-n}$, $G$ the g.f.\ of \oeis{A144097} & true & residues in a cubic field and Lagrange inversion give the same exact annihilating operator (\texttt{A103885/})\\
+\oeis{A001008}, \oeis{A056789}, \oeis{A076552} & Bala: harmonic identity for every $m\ne0$; formula for $a(p^n)$; Bernoulli and Euler & true & Lagrange inversion ($B=1+yB^m$); counting by gcd (\texttt{bala2/})\\
+\oeis{A128103} & Bala (2020): double sum for permutations with an even number of ascents & true & Stirling expansion, convolution, Frobenius' formula (\texttt{A128103/})\\
+\oeis{A007837}, \oeis{A032312}, \oeis{A185895} & Bala (2022): Gauss congruences $a(np^k)\equiv a(np^{k-1})\pmod{p^k}$ & true (for A185895, conjecture 3 of 3) & action of a cyclic $p$-group; fixed points are partitions of the quotient (\texttt{A007837/})\\
+\oeis{A237757}, \oeis{A048285}, \oeis{A167638} & Bala (2017--24): three conjectured g.f.s & true & bijection; decomposition by peak height; $tG'/G=1/\sqrt\Delta$ for the Narayana series (\texttt{bala3/})\\\bottomrule
+\end{longtable}\end{center}
+
+\subsection{Five statements of 2009--2012}\label{s:batch12}
+\begin{proposition} (a) Mathar's recurrences for \oeis{A025756}, \oeis{A054341} and \oeis{A048775} hold for $n\ge3$,
+$n\ge2$ and $n\ge4$. (b) In \oeis{A002104}, $a(n)-(n+1)a(n-1)+2(n-1)a(n-2)-(n-2)a(n-3)=0$ for $n\ge2$. (c) In
+\oeis{A008676}, $a(n)=\lfloor2(n+3)/3\rfloor-\lfloor3(n+3)/5\rfloor$ for all $n$.\end{proposition}
+\begin{proof} (a) Method of Section~\ref{s:precalg}, with $P=(3-2Y)^3-(1-9x)Y^3$ from the g.f.\ $3/(2+(1-9x)^{1/3})$,
+$P=((1-2x)Y-1)^2-Y((1-2x)Y-1)+x^2Y^2$ from $1/(1-2x-x^2c(x^2))$, and, from
+$A=\frac1{2x}\bigl((1-4x)^{-1/2}-1\bigr)-(1-x)^{-2}$, $P=(2x(Y(1-x)^2+1)+(1-x)^2)^2(1-4x)-(1-x)^4$; the
+reduction holds for every root of $P$, hence for the explicit g.f. (b) The e.g.f.\ $f=-\log(1-x)e^x$ satisfies
+$(1-x)(f'-f)=e^x$, hence $(1-x)f''-(3-2x)f'+(2-x)f=0$; the coefficient of $x^n/n!$ is the recurrence shifted by $2$.
+(c) $a(n)$ counts the $j\ge0$ with $5j\le n$ and $j\equiv2n\pmod3$; replacing $n$ by $n+15$ adds one such $j$, and
+the right side also grows by $10-9=1$; the cases $n\le14$ are checked. \end{proof}
+Two further recurrences of the batch (\oeis{A047098}, \oeis{A057083}) were already settled in their entries and are
+not counted. Checks: \texttt{batch12/verify.py}.

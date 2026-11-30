@@ -81,6 +81,35 @@ $2$, inhomogeneous), \oeis{A103973} (order $3$) and \oeis{A190171} (order $8$) h
 Only $6$ of the about $100$ ``D-finite'' conjectures crawled have a generating function of this form; the others
 (hypergeometric, series reversions, several radicals) are not treated.
 
+\section{Polynomial recurrences, third series}\label{s:mathar3}
+This section extends Section~\ref{s:precalg} to all the entries of the crawl with a conjectured recurrence of
+R.~J.~Mathar (2011--2020) of the form $\sum_ip_i(n)a(n-i)=0$, not marked as proved, and whose generating function
+can be written as a root of an explicit polynomial $P(x,Y)$. The generating function comes from the entry itself:
+an explicit formula (with radicals, the Catalan series $c$ or the Motzkin series $M$), the name of the entry
+(``Expansion of \dots''), a functional equation or an auxiliary series, a series reversion, an e.g.f., or a
+hypergeometric closed form. Radicals and auxiliary series are eliminated by resultants; when squaring introduces
+spurious factors, the factor satisfied by the data is kept, and the data extended to $120$ terms satisfy $P$
+modulo $x^{110}$ (\texttt{mathar3/check4.py}). The operator $L(A)$ is then reduced exactly in $\mathbb{Q}(x)[Y]/(P)$ as
+in Section~\ref{s:precalg}. For the $9$ entries given by an e.g.f.\ $f=\sum_iR_ie^{H_i}$ with $R_i,H_i$ in a quadratic
+extension of $\mathbb{Q}(x)$, the operator is applied to $b(n)=a(n)/n!$ term by term using
+$(Re^H)'=(R'+RH')e^H$; all exponential terms cancel and a polynomial remains. For the $6$ entries with a
+hypergeometric closed form $a(n)=\sum c_ih_i(n)$, each $\sum_kp_k(n)h_i(n-k)/h_i(n)$ simplifies to the zero rational
+function, and the small $n$ are decided on the data.
+\begin{theorem} The recurrences conjectured in the following $134$ entries hold for $n$ as indicated. Where the
+table says ``fails at'', the conjectured recurrence is false at these small $n$ (the entry gave no range) and true
+from the stated bound on. In \oeis{A108630} the recurrence is false as written (it fails at $n=7,8,\dots$) and true for
+$n\ge7$ after the shift $b(m)=a(m-1)$, so it is counted as mixed. \oeis{A060774} has two conjectured recurrences,
+both proved.\end{theorem}
+\begin{center}\small\begin{longtable}{lR{5.2cm}R{5cm}}\toprule
+OEIS & holds for & source of the g.f.\\\midrule\endhead
+\tinput tables/mathar3.tex \bottomrule
+\end{longtable}\end{center}
+The entries \oeis{A010845}, \oeis{A105695}, \oeis{A162477} and \oeis{A166587} were proved in the same run but were
+already settled (in the entry, or by Israel and Munarini), and are not counted. Proofs and checks:
+\texttt{conjectures/mathar3/} (\texttt{prove\_all.py}, \texttt{prove\_more.py}, \texttt{prove\_name.py},
+\texttt{prove\_rev.py}, \texttt{prove\_man.py}, \texttt{hyper.py}, and the \texttt{check*.py} scripts, all with
+zero failures).
+
 \section{The family \oeis{A297830}: three false bounds}\label{s:beatty}
 These $20$ entries are defined by $a(n)=2b(n-1)-b(n-2)+cn+d$ or similar, $a$ and $b$ complementary, each with a
 conjectured bound on $a(n)-\alpha n$ or $b(n)-\beta n$.
