@@ -126,6 +126,9 @@ add('A033485', 'Cloitre 2003', 'limit of $a(2n)/a(n)\\cdot\\log n/n$ is $1.64\\l
 add('A083207', '2010', '12 consecutive integers contain a Zumkeller number', 'T', 'H', 's:A083207')
 add('A022344', 'Ramsey 2007', 'products of Wythoff rows', 'T', 'H,R', 's:A022344')
 add('A155200', 'Hanna 2009', '$\\nu_2(a(n))=s_2(n)$', 'T', 'H', 's:A155200')
+add(['A123722', 'A123723'], 'Layman 2006', 'multiples of $3$ (resp.\\ $4$) among the terms are $3p$ (resp.\\ $4p$)', 'T', 'H', 's:A123722')
+add('A143772', 'Wilson 2008', 'every even number is a value; odd values are $1$ and $3$', 'T', 'H', 's:A143772')
+add('A101513', 'Sloane 2005', 'statements (1)--(4) on a coprimality triangle', 'T', 'H,X', 's:A101513')
 
 cat = [c for c in cat if c[0]]
 ids = [c[0] for c in cat]

@@ -229,6 +229,10 @@ The conjecture a(n) = A284929(n+1) is true. Proof: let s: 0-\char62{}10, 1-\char
 {\small\raggedright\ttfamily
 \%C A088617 Callan's conjecture is true: the ratio T(n,k+1)/T(n,k) = (n+k+1)(n-k)/((k+1)(k+2)) is decreasing in k and, at k = x*n, tends to (1-x\char94{}2)/x\char94{}2, which equals 1 at x = 1/sqrt(2); hence the distribution of k concentrates around n/sqrt(2), and the expected number of U's is \char126{} n/sqrt(2). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 }
+\subsection*{\texttt{conjectures/A101513/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A101513 Sloane's conjectures (1)-(4) are true. By induction, row n consists of the primes p \char62{}= 5 with 2p in row n-1, followed by the next composites in increasing order: a prime p is eligible exactly when 2p lies in the previous row, and every composite c is eligible because the composites of the previous row fill an interval of length \char62{} sqrt(c), which therefore contains a multiple of the least prime factor of c (explicit Montgomery-Vaughan and Rosser-Schoenfeld bounds for n \char62{}= 1500, direct computation below). Conjecture (5) is not addressed. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
 \subsection*{\texttt{conjectures/A112310/draft.txt}}
 {\small\raggedright\ttfamily
 \%C A112310 Adamson's conjecture is true from the second group on: for k \char62{}= 2 the k-th group consists of the n whose lazy representation has k-1 digits, and its sum is A023610(k-2). Proof: the lazy representations with L digits are the binary words of length L with no 00 and leading digit 1; such a word is 1 followed by a word of length L-1, or 10 followed by a word of length L-2, so the total number T(L) of ones satisfies T(L) = T(L-1) + T(L-2) + A000045(L+1) with T(1) = 1, T(2) = 3, which is the recurrence of A023610. - \char95{}Joaquim Manji-Jung\char95{}, Nov 18 2026\par
@@ -240,6 +244,15 @@ The conjecture a(n) = A284929(n+1) is true. Proof: let s: 0-\char62{}10, 1-\char
 \subsection*{\texttt{conjectures/A120160/draft.txt}}
 {\small\raggedright\ttfamily
 \%C A120160 All three conjectures of Hadjicostas are true. The Josephus one is the case k = 5 of the general theorem (see A005427). For Conjectures 1 and 2: in base 5/4 the parent of N \char62{}= 1 is 4*floor(N/5), so numbers with n digits form an interval I\char95{}n, and I\char95{}\char123{}n+1\char125{} is the union of the blocks [5M, 5M+4] over the multiples 4M in I\char95{}n; with U\char95{}n = ceiling(min I\char95{}n/4) one gets U\char95{}\char123{}n+1\char125{} = U\char95{}n + ceiling(U\char95{}n/4) and \#(multiples of 4 in I\char95{}n) = U\char95{}\char123{}n+1\char125{} - U\char95{}n, i.e. U\char95{}n = Sum\char95{}\char123{}i\char60{}=n\char125{} a(i). Conjecture 1 holds when 0 is not counted (it fails only at n = 2 otherwise). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
+\subsection*{\texttt{conjectures/A123365/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A123722 Both conjectures are true. s = A000224 is multiplicative with s(p) = (p+1)/2 and, for odd r, s(r) \char60{}= (r+1)/2 with equality iff r = 1 or r is prime. If n = 3r with 3 not dividing r, s(n) = ceiling((n+1)/3) becomes 2*s(r) = r+1, forcing r to be an odd prime; if 9 divides n, ratio bounds leave only n = 9. Conversely s(3p) = p+1 for every odd prime p. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A123723 The conjecture is true: writing n = 2\char94{}b*r with r odd, s(n) = ceiling((n+1)/4) becomes s(2\char94{}b)*s(r) = 2\char94{}(b-2)*r + 1; for b = 2 this forces s(r) = (r+1)/2, i.e., r prime; b = 3 gives only n = 8; and for b \char62{}= 4, s(2\char94{}b)/2\char94{}b \char60{}= 1/4 leaves no solution. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+}
+\subsection*{\texttt{conjectures/A143772/draft.txt}}
+{\small\raggedright\ttfamily
+\%C A143772 The conjecture is true. Odd values: if m is odd every k + m/k is even; if m is even, an odd prime p dividing a(n) divides both m+1 and 2 + m/2, i.e., 3/2 == 0 (mod p), so p = 3, and similarly 9 cannot divide a(n); hence the odd values are 1 and 3. Even values: for even e take a prime q == 1 (mod e); then for primes r, gcd over the divisors of q*r is gcd(q+r, q\char94{}2-1), and choosing (Chinese remainder theorem and Dirichlet) a prime r == e*t0 - q (mod q\char94{}2-1) with gcd(t0, (q\char94{}2-1)/e) = 1 gives exactly e. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 }
 \subsection*{\texttt{conjectures/A155200/draft.txt}}
 {\small\raggedright\ttfamily
@@ -294,7 +307,7 @@ The conjecture a(n) = A284929(n+1) is true. Proof: let s: 0-\char62{}10, 1-\char
 }
 \subsection*{\texttt{conjectures/A299405/draft.txt}}
 {\small\raggedright\ttfamily
-\%C A299405 The conjecture is false: even with n replaced by n+1 (as written, with offset 0, every line fails at n = 0), c(26) = 113 gives 17*27 - 3 - 4*113 = 4 \char62{} 3. With that shift, the bounds for a, b, d, e are true, and the bound for c is true with 4 in place of 3 (Walnut proof: the differences x(n) - floor(17n/4) are 2-automatic and the candidates obey the "least new" rules). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
+\%C A299405 The conjecture is false: even with n replaced by n+1 (as written, with offset 0, every line fails at n = 0), c(26) = 113 gives 17*27 - 3 - 4*113 = 4 \char62{} 3. With that shift, the bounds for a, b, d, e are true, and the bound for c is true with 4 in place of 3 (Walnut proof: the differences x(n) - floor(17n/4) are 2-automatic and the candidates obey the "least new" rules). This agrees with Bosma et al. (2025, Section 3), who already note that the remainder of c is bounded by 4, not 3. - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 \%C A299409 The conjecture is false: c(26) = 113 violates the bound for c even after shifting n to n+1; see A299405 (Walnut proof of the corrected bounds). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 \%C A299637 The conjecture is false: c(26) = 113 violates the bound for c even after shifting n to n+1; see A299405 (Walnut proof of the corrected bounds). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par
 \%C A299638 The conjecture is false: c(26) = 113 violates the bound for c even after shifting n to n+1; see A299405 (Walnut proof of the corrected bounds). - \char95{}Joaquim Manji-Jung\char95{}, Nov 19 2026\par

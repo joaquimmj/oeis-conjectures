@@ -1,4 +1,4 @@
-# A123722, A123723 : nombre de carrés modulo n (Bernard, ~2006) — vraies ; A123365 (cubes) — partielle
+# A123722, A123723 : nombre de carrés modulo n (Layman, 2006) — vraies ; A123365 (cubes) — partielle
 
 s(n) désigne le nombre de carrés modulo n (A000224). Il est multiplicatif. Formules classiques aux puissances
 premières (vérifiées par `check.py`) :

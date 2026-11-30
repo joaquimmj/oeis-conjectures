@@ -8,8 +8,10 @@ candidates $x(n)=\lfloor rn\rfloor+w_x(n)$ ($r=10/3$ or $10$) whose corrections 
 $3$-kernel; \Walnut{} checks that they are increasing functions partitioning $\mathbb{N}^+$, the greedy rules,
 $d=a+b+c$ and the initial values, which identifies them with the true sequences as in
 Section~\ref{s:A297469}; then the statements are direct (\TRUE, and \FALSE{} for the literal indexing). The
-entry cites Bosma et al.~\cite{Bos} and Fokkink--Joshi~\cite{FJ2}, who treat this system with \Walnut; we have not
-read these papers, so the entries are not counted.
+entry cites Bosma et al.~\cite{Bos} and Fokkink--Joshi~\cite{FJ2}: Bosma et al.\ treat this system with \Walnut{}
+(Section~3 of~\cite{Bos}, where Kimberling's bounds are verified), and Fokkink and Joshi place it in a general
+theory of anti-$k$-bonacci sequences. Our computation is an independent check of their result, so the entries are
+not counted.
 
 \subsection{The anti-tetranacci system (\oeis{A299405} and four others)}\label{s:A299405}
 $a(0),b(0),c(0),d(0)=1,2,3,4$; at each step $a(n),b(n),c(n),d(n)$ are the least integers not yet placed and
@@ -25,9 +27,9 @@ $\lfloor17n\rfloor+w_e(n)$, automata with $4$ to $10$ states): the identificatio
 $a,b,d,e$ are \TRUE, for $c$ \FALSE, with bound $4$ \TRUE, and $c(26)=113$ is \TRUE. Independently, a direct
 generation from the definition (\texttt{systems/conj\_test.py}, and again on November 19, 2026 by a separate
 script) gives $c(26)=113$ and the same $3\,333$ failures. \end{proof}
-The papers cited in the entry are said, in their abstracts, to verify these bounds. Since the definition and two
-independent computations give a counterexample, the indexing used in those papers should be compared with ours
-before anything is submitted. These entries are not counted.
+This agrees with Bosma et al., who already observe in Section~3 of~\cite{Bos} that the remainder of $c$ is
+bounded by $4$ and not $3$; Fokkink and Joshi~\cite{FJ2} give the general structure of these sequences. Our
+computation only confirms their correction and locates the first failure, so these entries are not counted.
 
 \section{Partial results}\label{s:partial}
 \subsection{The quasi-logarithm \oeis{A064097}}

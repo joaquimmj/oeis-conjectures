@@ -152,7 +152,7 @@ number $T(L)$ of $1$s satisfies $T(L)=T(L-1)+T(L-2)+F(L+1)$, $T(1)=1$, $T(2)=3$:
   $\sigma_n(2^{v+1})/\sigma_n(2^v)$.
 \end{enumerate}
 
-\section{Two further arithmetic statements}\label{s:late}
+\section{Further arithmetic statements}\label{s:late}
 \subsection{Hanna's valuation conjecture (\oeis{A155200})}\label{s:A155200}
 Let $A(x)=\sum a(n)x^n=\exp\bigl(\sum_{n\ge1}2^{n^2}x^n/n\bigr)$. Hanna (2009) conjectured $\nu_2(a(n))=s_2(n)$.
 \begin{theorem} For every $n\ge0$, $a(n)/2^{s_2(n)}$ is an odd integer.\end{theorem}
@@ -174,3 +174,57 @@ consecutive multiples of $6$, $6x$ and $6x+6$; one of $x$, $x+1$ is prime to $3$
 $a\ge1$ and $\gcd(m,6)=1$, which is Zumkeller. The gap $12$ occurs below $10^5$. \end{proof}
 This is an immediate corollary of a fact already in the entry (Ianakiev: $2^q3^rs$ is Zumkeller for odd $r$ and
 $\gcd(s,6)=1$); the contribution is modest.
+
+\subsection{Squares modulo $n$ (\oeis{A123722}, \oeis{A123723})}\label{s:A123722}
+Let $s(n)$ be the number of squares modulo $n$ (\oeis{A000224}); it is multiplicative, with $s(2)=2$,
+$s(2^b)=(2^{b-1}+4)/3$ for even $b\ge2$, $s(2^b)=(2^{b-1}+5)/3$ for odd $b\ge3$, and for odd $p$,
+$s(p^e)=(p^{e+1}+p+2)/(2(p+1))$ for even $e$ and $(p^{e+1}+2p+1)/(2(p+1))$ for odd $e$. The entries list the $n$ with
+$s(n)=\lceil(n+1)/3\rceil$ and $s(n)=\lceil(n+1)/4\rceil$; Layman (2006) conjectured that a term $n>3$ divisible by $3$
+(resp.\ $n>4$ divisible by $4$) has $n/3$ (resp.\ $n/4$) prime, and that $3p$ is a term for every odd prime $p$.
+\begin{lemma}\label{l:sq} For odd $r$, $s(r)\le(r+1)/2$, with equality if and only if $r=1$ or $r$ is prime.\end{lemma}
+\begin{proof} For $e\ge2$ the formulas give $s(p^e)<(p^e+1)/2$, and $(q_1+1)(q_2+1)/4<(q_1q_2+1)/2$ is
+$(q_1-1)(q_2-1)>0$; induct on the number of prime factors. \end{proof}
+\begin{proposition} Both conjectures are true.\end{proposition}
+\begin{proof} \emph{A123722.} For a prime $p\ne3$, $s(3p)=2\cdot\frac{p+1}2=\lceil(3p+1)/3\rceil$, and $s(9)=4$.
+Conversely let $n=3^ar$, $3\nmid r$, so $s(n)=n/3+1$. If $a=1$ then $2s(r)=r+1$, so $r$ is odd and, by
+Lemma~\ref{l:sq}, prime. If $a\ge2$, $s(3^a)/3^a\le4/9$ forces $\prod_{q\,\|\,r}s(q)/q>3/4$, while $s(q)/q\le3/5$ for an odd
+prime power $q\ge5$ and $s(2^b)/2^b\le1/2$ for $b\ge2$; so $r\in\{1,2\}$, $s(18)=8\ne7$, and $s(3^a)=3^{a-1}+1$ only
+for $a\le2$: $n=9$. \emph{A123723.} Let $n=2^br$, $r$ odd, $b\ge2$, so $s(2^b)s(r)=2^{b-2}r+1$. For $b=2$,
+$s(r)=(r+1)/2$ and $r$ is prime by Lemma~\ref{l:sq}. For $b=3$, $s(r)=(2r+1)/3\le(r+1)/2$ forces $n=8$. For $b\ge4$,
+$s(2^b)/2^b\le1/4$ with equality only at $b=4$, which leaves $n=16$, and $s(16)=4\ne5$. \end{proof}
+The analogous statement for cubes (\oeis{A123365}) is checked up to $3\cdot10^6$ but not proved.
+
+\subsection{Wilson's gcd conjecture (\oeis{A143772})}\label{s:A143772}
+For composite $m$ let $g(m)=\gcd_{k\mid m}(k+m/k)$. Wilson (2008) conjectured that every even number is a value of
+$g$ and that the only odd values are $1$ and $3$.
+\begin{theorem} This is true.\end{theorem}
+\begin{proof} \emph{Odd values.} $g(4)=1$, $g(8)=3$. If $m$ is odd every $k+m/k$ is even, so an odd value needs
+$m$ even. If an odd prime $p$ divides $g(m)$, then $m\equiv-1\pmod p$ ($k=1$) and $p\mid2+m/2\equiv3/2$ ($k=2$),
+so $p=3$; and $9\mid g(m)$ would give $3/2\equiv0\pmod9$. \emph{Even values.} Let $e\ge2$ be even. By Dirichlet take
+a prime $q\equiv1\pmod e$ and put $M_1=(q^2-1)/e$. For $m=qr$ with $r\ne q$ prime,
+$g(m)=\gcd(qr+1,q+r)=\gcd(q+r,q^2-1)$. By the Chinese remainder theorem choose $t_0$ prime to $M_1$ with $et_0-q$
+prime to $eM_1$ (for $\ell\mid e$, $et_0-q\equiv-q\not\equiv0$; for odd $\ell\nmid e$, avoid $t_0\equiv0$ and
+$t_0\equiv q/e$). By Dirichlet take a prime $r>q$ with $r\equiv et_0-q\pmod{eM_1}$. Then $q+r=e(t_0+jM_1)$ and
+$g(m)=e\gcd(t_0+jM_1,M_1)=e$. \end{proof}
+\texttt{A143772/check.py} confirms that the odd values for $m\le3\cdot10^5$ are exactly $\{1,3\}$ and builds a
+witness for each even $e\le300$, e.g.\ $g(21)=2$, $g(2629)=10$.
+
+\subsection{Sloane's coprimality triangle (\oeis{A101513})}\label{s:A101513}
+Row $1$ is $\{1\}$, row $2$ is $\{2,3\}$, and row $n$ consists of the $n$ smallest unused integers sharing a prime
+factor with some element of row $n-1$. Sloane (2005) conjectured: (1) a number $\ge4$ is skipped when first reached
+if and only if it is prime; (2) every integer appears; (3) primes appear in increasing order; (4) for a prime
+$p\ge5$, $2p$ appears in some row and $p$ in the next; (5) a formula for the last term of each row.
+\begin{theorem} Statements (1)--(4) are true.\end{theorem}
+\begin{proof}[Sketch] Let $H(n)$ say that row $n$ consists of the primes $p\ge5$ with $2p$ in row $n-1$, followed by
+all composites of an interval $I_n=(v_{n-1},v_n]$. If $H(n-1)$ holds, an unplaced prime $p$ is eligible if and only
+if $2p$ is in row $n-1$ (otherwise all multiples of $p$ exceed $v_{n-1}$), and a composite $c\in I_n$ is eligible as
+soon as $I_{n-1}$, which consists of $L_{n-1}$ consecutive integers whose composites all lie in row $n-1$, has
+length at least $\sqrt{v_n}+1$, since it then contains a multiple of the least prime factor of $c$. The
+Montgomery--Vaughan bound $\pi(x+y)-\pi(x)\le2y/\log y$ and the Rosser--Schoenfeld bound $\pi(x)<1.25506\,x/\log x$
+give $(n-P_n)/(\sqrt{v_{n+1}}+1)\ge1.083$ for $1500\le n\le10^{12}$ (minimum at $n=1500$, the ratio then increases
+towards $\sqrt2$), hence $H(n-1)\Rightarrow H(n)$ for $n>1500$; $H(n)$ is checked directly for $3\le n\le1500$
+(\texttt{A101513/sim.py}, all integers below $583\,511$). Statements (2)--(4) are read off $H(n)$, and a prime
+$p\ge5$ reached in row $t$ has $v_{t-1}<p<2p$, so it is skipped, while a composite never is. \end{proof}
+Statement (5) is not treated. The explicit inequality is evaluated on a geometric grid with step $5\%$ up to
+$10^{12}$ and argued to be monotone beyond; this step deserves a careful second reading.
+
