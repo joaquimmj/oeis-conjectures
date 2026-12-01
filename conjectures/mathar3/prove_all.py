@@ -45,6 +45,24 @@ def algebraic_eq(ex):
     for r, rel in rels: P = sp.resultant(sp.expand(P), sp.expand(rel), r)
     return sp.expand(P)
 
+# Exact choice of the factor. A(x) is a root of P = prod of irreducible factors, so it is a root of at least one;
+# a factor G with G(x, A) != 0 mod x^k, for the k known terms of A (the data, computed from the definition), is
+# excluded exactly. The factor is accepted only if every other factor is excluded in this way.
+CERT = {}
+def first_nonzero(P, d, off, N):
+    A = sum(sp.Integer(v) * x**(k + off) for k, v in enumerate(d[:N]))
+    r = sp.expand(P.subs(Y, A))
+    return next((k for k in range(N) if r.coeff(x, k) != 0), None)
+def select_factor(facs, d, off, name, N=None):
+    N = min(len(d), 20) if N is None else N
+    ks = [first_nonzero(f, d, off, N) for f in facs]
+    keep = [f for f, k in zip(facs, ks) if k is None]
+    CERT[name] = dict(N=N, nfactors=len(facs), excluded_at=[k for k in ks if k is not None], unique=len(keep) == 1)
+    return keep[0] if len(keep) == 1 else None
+def dump_cert(fn):
+    old = json.load(open(fn)) if glob.glob(fn) else {}
+    old.update(CERT); json.dump(old, open(fn, "w"), indent=1)
+
 def series_ok(P, d, off, N):
     A = sum(sp.Integer(v) * x**(k + off) for k, v in enumerate(d[:N]))
     r = sp.expand(P.subs(Y, A))
@@ -63,7 +81,7 @@ def handle(A):
         try:
             P = algebraic_eq(ex)
             facs = [f for f, _ in sp.factor_list(P, x, Y)[1] if sp.degree(f, Y) > 0]
-            fac = next((f for f in facs if series_ok(f, d, off, min(len(d), 20))), None)
+            fac = select_factor(facs, d, off, A)
         except TO: raise
         except Exception: continue
         if fac is None: continue
@@ -91,5 +109,6 @@ if __name__ == "__main__":
       except TO: print(A, "| délai dépassé", flush=True)
       finally: signal.alarm(0)
   json.dump(res, open("results.json", "w"), indent=1, ensure_ascii=False)
+  dump_cert("factor_cert.json")
   ok = [A for A, v in res.items() if v["out"] and all(o[1] is not None and all(m < o[1] for m in o[2]) for o in v["out"])]
   print(len(targets), "cibles ;", len(res), "avec g.f. algébrique exploitable ;", len(ok), "prouvées :", " ".join(ok))

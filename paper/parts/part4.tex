@@ -87,9 +87,22 @@ R.~J.~Mathar (2011--2020) of the form $\sum_ip_i(n)a(n-i)=0$, not marked as prov
 can be written as a root of an explicit polynomial $P(x,Y)$. The generating function comes from the entry itself:
 an explicit formula (with radicals, the Catalan series $c$ or the Motzkin series $M$), the name of the entry
 (``Expansion of \dots''), a functional equation or an auxiliary series, a series reversion, an e.g.f., or a
-hypergeometric closed form. Radicals and auxiliary series are eliminated by resultants; when squaring introduces
-spurious factors, the factor satisfied by the data is kept, and the data extended to $120$ terms satisfy $P$
-modulo $x^{110}$ (\texttt{mathar3/check4.py}). The operator $L(A)$ is then reduced exactly in $\mathbb{Q}(x)[Y]/(P)$ as
+hypergeometric closed form. Radicals and auxiliary series are eliminated by resultants, which gives an exact polynomial $P$
+with $P(x,A)=0$; when $P$ is reducible, the irreducible factor $F$ with $F(x,A)=0$ is chosen by the following exact
+argument.
+\begin{lemma}\label{l:factor} Let $P=\prod_jF_j$ in $\mathbb{Q}[x,Y]$ with $P(x,A)=0$ for a power series $A$. If, for
+every $j$ with $F_j\ne F$, some coefficient of $x^k$ in $F_j(x,A)$ is nonzero, then $F(x,A)=0$.\end{lemma}
+\begin{proof} $\mathbb{Q}[[x]]$ is an integral domain, so $F_j(x,A)=0$ for some $j$, and the hypothesis excludes every
+$j$ with $F_j\ne F$.\end{proof}
+The coefficients of $x^k$, $k<N$, of $F_j(x,A)$ depend only on the first $N$ terms of $A$, which are taken from the
+data of the entry ($N=\min(20,\text{number of terms})$). So a factor that disagrees with the data at some
+coefficient is excluded exactly, while agreement of $F$ with the data is not used as evidence.
+\texttt{mathar3/prove\_all.py} (\texttt{select\_factor}) accepts $F$ only when all other factors are excluded in this
+way, and records the excluding coefficient of each in \texttt{factor\_cert.json}. (A first version kept the first
+factor that agreed with the data, and checked $P$ modulo $x^{110}$ on data extended by the conjectured recurrence,
+\texttt{check4.py}; that check is circular and is kept only as a consistency test.) \emph{Status:} the rerun that produces \texttt{factor\_cert.json} for the $134$ entries has not yet been done
+for this version (to verify); until it is, the choice of the factor in this section rests on the first version's
+procedure, and these entries are proved only conditionally on it. The operator $L(A)$ is then reduced exactly in $\mathbb{Q}(x)[Y]/(P)$ as
 in Section~\ref{s:precalg}. For the $9$ entries given by an e.g.f.\ $f=\sum_iR_ie^{H_i}$ with $R_i,H_i$ in a quadratic
 extension of $\mathbb{Q}(x)$, the operator is applied to $b(n)=a(n)/n!$ term by term using
 $(Re^H)'=(R'+RH')e^H$; all exponential terms cancel and a polynomial remains. For the $6$ entries with a

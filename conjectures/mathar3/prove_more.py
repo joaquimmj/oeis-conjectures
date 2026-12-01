@@ -2,7 +2,7 @@
 # (« where g = ... »), formes enchaînées « a = b », décalage d'offset. Même preuve exacte que prove_all.py.
 import json, re, signal
 import sympy as sp
-from prove_all import E, targets, algebraic_eq, series_ok, prove, parse_rec, x, Y, n, TR, CAT, MOT, TO
+from prove_all import select_factor, dump_cert, E, targets, algebraic_eq, series_ok, prove, parse_rec, x, Y, n, TR, CAT, MOT, TO
 from sympy.parsing.sympy_parser import parse_expr
 R1 = json.load(open("results.json"))
 G = sp.Symbol("G")
@@ -79,7 +79,7 @@ def handle(A):
             off = off0 + sh
             if off < 0: continue
             facs = [f for f, _ in sp.factor_list(P, x, Y)[1] if sp.degree(f, Y) > 0]
-            fac = next((f for f in facs if series_ok(f, d, off, min(len(d), 20))), None)
+            fac = select_factor(facs, d, off, A)
             if fac is None: continue
             out = []
             for rl in recs:
@@ -110,5 +110,6 @@ if __name__ == "__main__":
         except Exception as ex: print(A, "| erreur", str(ex)[:60], flush=True)
         finally: signal.alarm(0)
     json.dump(res, open("results2.json", "w"), indent=1, ensure_ascii=False)
+    dump_cert("factor_cert.json")
     ok = [A for A, v in res.items() if v["out"] and all(o[1] is not None and all(m < o[1] for m in o[2]) for o in v["out"])]
     print(len(res), "avec équation exploitable ;", len(ok), "prouvées :", " ".join(ok))

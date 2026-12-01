@@ -1,8 +1,21 @@
 # A101513 : simulation du triangle et test des conjectures (1)-(4) de Sloane.
 # Ligne n : les n plus petits entiers non utilisés ayant un facteur premier commun avec un élément de la ligne n-1.
 import sys
-from sympy import isprime, primefactors
 R = int(sys.argv[1])
+# smallest-prime-factor sieve (no external dependency); rows 1..R use integers below about 0.6 R^2
+N = int(0.7 * R * R) + 1000
+spf = list(range(N + 1))
+for i in range(2, int(N ** 0.5) + 1):
+    if spf[i] == i:
+        for j in range(i * i, N + 1, i):
+            if spf[j] == j: spf[j] = i
+def isprime(x): return x >= 2 and spf[x] == x
+def primefactors(x):
+    out = []
+    while x > 1:
+        p = spf[x]; out.append(p)
+        while x % p == 0: x //= p
+    return out
 used, rows = set([1, 2, 3]), [[1], [2, 3]]
 row_of = {1: 1, 2: 2, 3: 2}
 postponed = set()

@@ -166,20 +166,46 @@ for a in dict.fromkeys(a for a, *_ in m3):  # A060774 has two conjectured recurr
 
 
 cat = [c for c in cat if c[0]]
+# ---------------------------------------------------------------- prior work (checked Dec 1, 2026)
+# K = already resolved before us (ours is another proof), Q = immediate consequence of a published result,
+# Cor = the statement as printed is a typo of a statement proved earlier (ours is a correction).
+# Entries not listed: no earlier resolution found in the sources of Section s:related (not a proof of novelty).
+PRIOR = {
+    'A005590': ('K', 'Akeran 2004 (Stephan, no.\\ 103)'),
+    'A074355': ('Cor', 'Harris 2004 (Stephan, no.\\ 95)'),
+    'A000918': ('K', 'Schorn 2020 (OEIS)'),
+    'A090826': ('K', 'EYZ 2017, Thm.\\ 19'), 'A111053': ('K', 'EYZ 2017, Thm.\\ 21'),
+    'A200312': ('K', 'EYZ 2017, Thm.\\ 28'), 'A210474': ('K', 'EYZ 2017, Thm.\\ 30'),
+    'A002414': ('K', 'Plouffe 1992, p.\\ A.262'),
+    'A002467': ('Q', 'derangement numbers'),
+    'A285077': ('K', 'Dekking 2017 (OEIS)'), 'A285078': ('K', 'Dekking 2017 (OEIS)'),
+    'A284753': ('K', 'Fokkink--Joshi 2025, Thm.\\ 19'),
+    'A032123': ('K', 'Niu 2026'), 'A002627': ('K', 'Munarini 2014 (OEIS); Niu 2026'),
+    'A001008': ('K', 'Niu 2026'), 'A056789': ('K', 'proof in the entry'),
+    'A003959': ('K', 'Anton 2021 (OEIS)'),
+    'A361190': ('Q', 'published theorem'),
+}
+assert set(PRIOR) <= {c[0] for c in cat}, set(PRIOR) - {c[0] for c in cat}
 ids = [c[0] for c in cat]
 dup = sorted({a for a in ids if ids.count(a) > 1})
 assert not dup, dup
 res = {k: sum(1 for c in cat if c[3] == k) for k in ('T', 'F', 'M', 'T2')}
-json.dump({'total': len(cat), **res}, open(OUT + 'counts.json', 'w'))
-print('entries', len(cat), res)
+nov = {k: sum(1 for v in PRIOR.values() if v[0] == k) for k in ('K', 'Q', 'Cor')}
+nnew = len(cat) - len(PRIOR)
+json.dump({'total': len(cat), **res, 'new': nnew, **nov}, open(OUT + 'counts.json', 'w'))
+print('entries', len(cat), res, 'new', nnew, nov)
 
 names = {'T': 'true', 'F': 'false', 'M': 'mixed', 'T2': 'true, $n\\ge2$'}
 with open(OUT + 'catalogue.tex', 'w') as f:
     for a, who, what, r, m, sec in sorted(cat):
-        f.write(f'\\oeis{{{a}}} & {who} & {what} & {names[r]} & {m} & \\ref{{{sec}}}\\\\\n')
+        pr = PRIOR.get(a, ('', ''))
+        pr = f'{pr[0]}: {pr[1]}' if pr[0] else 'none found'
+        f.write(f'\\oeis{{{a}}} & {who} & {what} & {names[r]} & {m} & {pr} & \\ref{{{sec}}}\\\\\n')
 with open(OUT + 'counts.tex', 'w') as f:
     f.write(f'\\newcommand{{\\Ntotal}}{{{len(cat)}}}\\newcommand{{\\Ntrue}}{{{res["T"]}}}'
-            f'\\newcommand{{\\Nfalse}}{{{res["F"]}}}\\newcommand{{\\Nmixed}}{{{res["M"]}}}\\newcommand{{\\Ntwo}}{{{res["T2"]}}}\n')
+            f'\\newcommand{{\\Nfalse}}{{{res["F"]}}}\\newcommand{{\\Nmixed}}{{{res["M"]}}}\\newcommand{{\\Ntwo}}{{{res["T2"]}}}'
+            f'\\newcommand{{\\Nnew}}{{{nnew}}}\\newcommand{{\\Nknown}}{{{nov["K"]}}}\\newcommand{{\\Ncons}}{{{nov["Q"]}}}'
+            f'\\newcommand{{\\Ncorr}}{{{nov["Cor"]}}}\n')
 
 # ---------------------------------------------------------------- complementary equations
 def tex_expr(s):

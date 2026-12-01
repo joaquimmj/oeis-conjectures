@@ -2,7 +2,7 @@
 # Expression explicite -> P par algebraic_eq ; série auxiliaire G -> résultant. Même preuve exacte (prove).
 import json, re, signal, sys
 import sympy as sp
-from prove_all import E, prove, parse_rec, series_ok, algebraic_eq, x, Y, n, TO
+from prove_all import select_factor, dump_cert, E, prove, parse_rec, series_ok, algebraic_eq, x, Y, n, TO
 G = sp.Symbol("G")
 q2, s4 = sp.sqrt(1 - 4*x**2), sp.sqrt(1 - 4*x)
 Cat = (1 - s4)/(2*x)
@@ -48,7 +48,7 @@ def run(A, P):
     for sh in (0, 1, -1, 2):
         off = off0 + sh
         if off < 0: continue
-        fac = next((f for f in facs if series_ok(f, d, off, min(len(d), 20))), None)
+        fac = select_factor(facs, d, off, A)
         if fac is None: continue
         out = []
         for rl in [l for l in e["formula"] if "onjectur" in l and "a(n-1)" in l]:
@@ -82,3 +82,4 @@ res["A108630"] = dict(gf="nom de l'entrée", P=str(fac)[:300], offset=1, shift=1
                       note="fausse telle qu'écrite (échoue en n = %s…) ; vraie pour b(m) = a(m−1) : %s" % (bad1[:3], r))
 print("A108630 | telle qu'écrite : échecs", bad1[:5], "| décalée :", r)
 json.dump(res, open("results5.json", "w"), indent=1, ensure_ascii=False)
+dump_cert("factor_cert.json")

@@ -7,14 +7,26 @@ a systematic crawl of the OEIS.
 
 \subsection{What is counted}
 An entry is counted once, when at least one conjecture written in it (or a formula marked ``conjectured'')
-is settled here and we found no earlier proof or refutation. Statements that appear without the word
-``conjecture'' (``it appears that'', or a limit stated without proof) are counted only when they are worded
-as conjectures; the $25$ further complementary equations of Section~\ref{s:compeq} are proved but not
-counted. Entries already settled by others (Dekking, Zabolotskii, Shallit, Bosma et al., Ashburn, Song and
-others) are listed in Part~\ref{part:five} and are not counted. Systematic work of the same kind includes Bosma et
-al.~\cite{Bos} and Ashburn~\cite{As} with \Walnut, and Fried~\cite{Fr1,Fr2} for number-theoretic and
-generating-function conjectures; none of the 44 entries settled in~\cite{Fr1,Fr2} is among those counted here.
+is settled here. Statements that appear without the word ``conjecture'' (``it appears that'', or a limit
+stated without proof) are counted only when they are worded as conjectures; the $25$ further complementary
+equations of Section~\ref{s:compeq} are proved but not counted. Entries whose conjecture was settled by others
+before this work and which we only discuss (Dekking, Zabolotskii, Shallit, Bosma et al., Ashburn, Song and
+others) are listed in Part~\ref{part:five} and are not counted.
 
+Counting an entry is not a claim of priority. For each entry we record, in Appendix~\ref{a:catalogue}, what we
+found about earlier work, in four classes:
+\begin{center}
+\begin{tabular}{lr}\toprule
+Status with respect to earlier work & Entries\\\midrule
+no earlier resolution found (first resolution as far as we know) & \Nnew\\
+already resolved earlier; ours is another proof & \Nknown\\
+immediate consequence of a published result & \Ncons\\
+the statement as printed is a typo of a statement proved earlier; ours is a correction & \Ncorr\\\midrule
+total & \Ntotal\\\bottomrule
+\end{tabular}
+\end{center}
+``No earlier resolution found'' means only that none appears in the sources listed in
+Section~\ref{s:related}; it is not a proof of novelty, and corrections are welcome. By outcome:
 \begin{center}
 \begin{tabular}{lr}\toprule
 Result & Entries\\\midrule
@@ -25,6 +37,52 @@ true for $n\ge2$ only & \Ntwo\\\midrule
 total & \Ntotal\\\bottomrule
 \end{tabular}
 \end{center}
+
+\subsection{Earlier and related work}\label{s:related}
+Collections of OEIS conjectures and their solutions go back at least to Plouffe's 1992
+thesis~\cite{Pl}, whose appendix lists generating functions found by guessing and checks some of them, and to
+Stephan's list of 100 conjectures~\cite{St}, most of which were solved within months by readers; the record of
+solutions is kept with the list. Ekhad, Yang and Zeilberger~\cite{EYZ} proved many of Mathar's conjectured
+recurrences automatically, by the same principle as Section~\ref{s:precalg} (a recurrence conjectured for an
+algebraic or holonomic generating function is a finite check), and Mathar~\cite{Ma21} derived P-finite
+recurrences for whole classes of generating functions with roots of polynomials. With \Walnut, Bosma et
+al.~\cite{Bos} and Ashburn~\cite{As} settled many conjectures on automatic and Fibonacci-automatic sequences, and
+Fried~\cite{Fr1,Fr2} treated number-theoretic and generating-function conjectures. Tsoukalas et al.~\cite{Ts}
+report formal (Lean) proofs of $44$ of $492$ OEIS conjectures found by an AI proof-search agent; their published
+proofs concern $27$ entries, none of which is counted here, and their method (formal verification) is
+different from ours (hand proofs and exact computation, with scripts).
+
+We checked every counted entry against these sources (Stephan's record, the theorem list of~\cite{EYZ}, the
+sequences of~\cite{Ma21}, Plouffe's appendix for the entries it covers, the entries of~\cite{Fr1,Fr2,Ts}), and
+against the full text of each entry as crawled in November 2026 (comments, formulas and links that prove or
+refute the conjecture, or cite a paper that does). This found \Nknown{}~entries already resolved: \oeis{A005590}
+(Akeran 2004, Stephan's no.~103), \oeis{A090826}, \oeis{A111053}, \oeis{A200312}, \oeis{A210474} (\cite{EYZ},
+Theorems~19, 21, 28, 30), \oeis{A002414} (\cite{Pl}, p.~A.262), \oeis{A000918} (P. Schorn, 2020, in the entry),
+\oeis{A285077}, \oeis{A285078} (Dekking, 2017, in the entries), \oeis{A284753} (\cite{FJ}, Theorem~19),
+\oeis{A032123}, \oeis{A002627} (\cite{Niu2}; for \oeis{A002627} also Munarini, 2014, in the entry), \oeis{A001008}
+(\cite{Niu1}), \oeis{A056789} and \oeis{A003959} (arguments written in the entries). For \oeis{A074355}, the
+generating function printed in the entry (and in Stephan's no.~95) has a wrong denominator, and Stephan's record
+lists no.~95 as proved by Harris in 2004, presumably in corrected form; the theorem of Section~\ref{s:A074355} is
+counted as a correction of the entry, not a resolution. Two entries
+are immediate consequences of published results (\oeis{A002467}, from the derangement numbers, and
+\oeis{A361190}, from Denisov--Wachtel). For \oeis{A006165}, part~(vii) of Bala's seven statements was proved by
+Yoo~\cite{Yoo}; parts (i)--(vi) were open. For \oeis{A284894} and \oeis{A285669} boundedness of $nr-a(n)$ was known
+(Dekking, Adamczewski~\cite{Ad}); the conjectured bounds were not. None of the $52$ sequences of~\cite{Ma21} is
+counted. The first version of this paper had missed these sources; we thank M.~A. Alekseyev for pointing to them.
+
+\subsection{Reliability}\label{s:reliability}
+The results rest on three kinds of argument, and the catalogue says which one each entry uses.
+\emph{Proofs for all $n$}: hand proofs (H), \Walnut{} (W), whose \TRUE{} answer is a decision procedure's
+verdict for all $n$, and published theorems (R). \emph{Exact certificates}: the discrepancy computations (X) and
+the algebraic reductions (S) end with a finite check that implies the statement for all $n$, by a lemma stated
+with the method (Sections~\ref{s:method}, \ref{s:precalg}, \ref{s:mathar3}); the check is done in exact
+arithmetic, and the certificate is stored in the repository. \emph{Finite checks}: computations up to a bound
+(``agrees for $n\le N$'', grids of values) are never counted as proofs; where a section mentions one, it is only
+a consistency check of a proof given separately. Counterexamples (C) are exact computations of a single value,
+recomputed by an independent program (Appendix~\ref{a:verif}). One gap remains in this version: for the $134$ entries of
+Section~\ref{s:mathar3}, the exact choice of the irreducible factor (Lemma~\ref{l:factor}) is implemented but its
+certificate has not yet been regenerated (to verify).
+
 The complete list, with the author of each conjecture, the result, the method and the section with the
 proof, is Appendix~\ref{a:catalogue}.
 
@@ -46,7 +104,8 @@ The results differ a lot in depth. We list first those that we believe need a re
   $nr-a(n)$ in $\mathbb{Q}(\sqrt d)$ (Parts~\ref{part:one} and~\ref{part:two}). The smallest counterexample to
   \oeis{A284364} is $n=2\,977\,771$.
 \item \textbf{Stephan's conjecture for \oeis{A005590}}: $a(3n)=0$ if and only if $n$ is fibbinary, by an
-  invariant quadratic cone (Theorem~\ref{t:A005590}).
+  invariant quadratic cone (Theorem~\ref{t:A005590}). This conjecture was already proved by Akeran in 2004
+  (Stephan's no.~103~\cite{St}); ours is a different proof.
 \item \textbf{Cloitre's constant for binary partitions is wrong} (\oeis{A033485}): the limit of
   $a(2n)/a(n)\cdot\log n/n$ exists and is $2\log2=1.386\ldots$, not $1.64\ldots$ (Theorem~\ref{t:A033485}); this also follows from
   de Bruijn's 1948 asymptotics.
@@ -56,8 +115,8 @@ The results differ a lot in depth. We list first those that we believe need a re
   Bosma et al.~\cite{Bos} (the bound is $4$, not $3$), so the entry is not counted.
 \end{itemize}
 Many other results are short. Some are classical arguments that had not been written down in the entry
-(Shevelev's conjecture in \oeis{A014664} is the lifting-the-exponent lemma). We count them all, since each
-entry still presented the statement as open, but we mark the trivial ones as such.
+(Shevelev's conjecture in \oeis{A014664} is the lifting-the-exponent lemma). We count them, since the entry
+still presented the statement as open, but we mark the trivial ones as such.
 
 \subsection{Methods}
 \begin{description}

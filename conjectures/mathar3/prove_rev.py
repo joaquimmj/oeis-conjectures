@@ -2,7 +2,7 @@
 # en équation algébrique P(x, Y) = 0 (dérivations dans proof.md), puis même preuve exacte que prove_all.
 import json, re, signal
 import sympy as sp
-from prove_all import E, prove, parse_rec, series_ok, x, Y, n, TO
+from prove_all import select_factor, dump_cert, E, prove, parse_rec, series_ok, x, Y, n, TO
 B, C, t = sp.symbols("B C t")
 def elim(P, Q, v): return sp.resultant(sp.expand(P), sp.expand(Q), v)
 F1 = lambda u: u*(1 - u)
@@ -24,7 +24,7 @@ for A, P in EQ.items():
         e = E[A]; d = [int(v) for v in e["data"].split(",")]; off = int(e["offset"].split(",")[0])
         P = sp.numer(sp.together(sp.expand(P)))
         facs = [f for f, _ in sp.factor_list(P, x, Y)[1] if sp.degree(f, Y) > 0]
-        fac = next((f for f in facs if series_ok(f, d, off, min(len(d), 20))), None)
+        fac = select_factor(facs, d, off, A)
         if fac is None: print(A, "| aucun facteur ne colle aux données"); continue
         out = []
         for rl in [l for l in e["formula"] if "onjectur" in l and "a(n-1)" in l]:
@@ -40,3 +40,4 @@ for A, P in EQ.items():
     except TO: print(A, "| délai dépassé")
     finally: signal.alarm(0)
 json.dump(res, open("results4.json", "w"), indent=1, ensure_ascii=False)
+dump_cert("factor_cert.json")

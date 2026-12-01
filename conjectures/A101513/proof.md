@@ -48,8 +48,14 @@ On montre H(n−1) ⇒ H(n), pour n > 1500.
 ## Contrôles
 `sim.py` vérifie (1) à (4), ainsi que H(n), sur 1500 lignes (tous les entiers < 583 511).
 
+## Pas de récurrence sous forme close (révision du 1er décembre 2026)
+La version précédente évaluait l'inégalité sur une grille jusqu'à 10¹² et affirmait la monotonie sans preuve.
+`ineq2.py` remplace cela par une inégalité explicite valable pour tout n ≥ 2400 : L_{n−1} ≤ 2(n−1) donne
+P_n ≤ 2n/ln n ; Rosser–Schoenfeld donne √v_{n+1} ≤ 0,74160(n+2) ; la fonction
+g(n) = n(1 − 0,74160 − 2/ln n) − 2·0,74160 − 1 est croissante sur [2400, ∞) et g(2400) = 0,98 > 0.
+La base H(n), 3 ≤ n ≤ 2500, est vérifiée par `sim.py 2500` (`sim2500.out`, tous les entiers < 1 617 019),
+sans dépendance externe (crible).
+
 ## Limites
 - (5) n'est pas traitée.
-- Le minimum de l'inégalité explicite est cherché sur une grille géométrique (pas de 5 %) jusqu'à 10¹². Au-delà,
-  la monotonie est argumentée sans calcul.
 - Preuve non relue par un pair.

@@ -58,8 +58,8 @@ $\nu(0)=1$, $\nu(1)=b$, $\nu(n)=b\,\nu(n-1)+\lambda(1+q+\dots+q^{n-2})\nu(n-2)$;
 For $n\ge2$, $c_j(n)=bc_j(n-1)+\lambda\sum_{i=0}^{\min(j,n-2)}c_{j-i}(n-2)$, hence
 \[ C_j(x)(1-bx-\lambda x^2)=[j=0]+\lambda x^2\sum_{i=1}^j\Bigl(C_{j-i}(x)-\sum_{m<i}c_{j-i}(m)x^m\Bigr), \]
 a triangular system with $C_0=1/(1-bx-\lambda x^2)$.
-\begin{theorem} (a) For \oeis{A074355} ($b=1$, $\lambda=3$, $j=1$) Stephan's generating function
-$(9x^4+3x^3)/(1-3x-3x^2)^2$ is false (its $x^4$ coefficient is $27$, while $a(4)=15$); the correct one is
+\begin{theorem} (a) For \oeis{A074355} ($b=1$, $\lambda=3$, $j=1$) the generating function printed in the entry,
+$(9x^4+3x^3)/(1-3x-3x^2)^2$, is false (its $x^4$ coefficient is $27$, while $a(4)=15$); the correct one is
 $(9x^4+3x^3)/(1-x-3x^2)^2$. (b) The generating functions conjectured in \oeis{A074356}, \oeis{A074357} ($b=1$,
 $\lambda=3$, $j=2,3$) and \oeis{A074358}, \oeis{A074359}, \oeis{A074360} ($b=\lambda=2$, $j=1,2,3$) by Mathar, Wu
 and Barker are true, as are Barker's recursion of order $6$ for \oeis{A074356} and his closed form and recursion of
@@ -69,6 +69,12 @@ solves the system exactly and compares with each conjecture: the differences van
 $(1-2x-2x^2)^2$ gives the order-$4$ recursion of \oeis{A074358} for $n>4$; Barker's closed form satisfies it (double
 roots $1\pm\sqrt3$) and agrees for $n\le40$. The denominator $(1-x-3x^2)^3$ and a numerator of degree $7$ give the
 order-$6$ recursion of \oeis{A074356} for $n>7$. \end{proof}
+Part (a) is not counted as a resolution. The same generating function, with the same denominator
+$(1-3x-3x^2)^2$, is no.~95 of Stephan's list~\cite{St}, and the record of solutions lists it as proved by M. Harris
+in December 2004. We have not seen Harris's argument (to verify); since the printed formula already fails at
+$x^4$, what was proved must be the corrected form with denominator $(1-x-3x^2)^2$, the square of the denominator of
+$C_0$. So (a) only corrects the entry.
+
 
 \section{Elementary identities}\label{s:elem}
 \subsection{Layman's closed form (\oeis{A070864})}\label{s:A070864}
@@ -215,19 +221,24 @@ factor with some element of row $n-1$. Sloane (2005) conjectured: (1) a number $
 if and only if it is prime; (2) every integer appears; (3) primes appear in increasing order; (4) for a prime
 $p\ge5$, $2p$ appears in some row and $p$ in the next; (5) a formula for the last term of each row.
 \begin{theorem} Statements (1)--(4) are true.\end{theorem}
-\begin{proof}[Sketch] Let $H(n)$ say that row $n$ consists of the primes $p\ge5$ with $2p$ in row $n-1$, followed by
+\begin{proof} Let $H(n)$ say that row $n$ consists of the primes $p\ge5$ with $2p$ in row $n-1$, followed by
 all composites of an interval $I_n=(v_{n-1},v_n]$. If $H(n-1)$ holds, an unplaced prime $p$ is eligible if and only
 if $2p$ is in row $n-1$ (otherwise all multiples of $p$ exceed $v_{n-1}$), and a composite $c\in I_n$ is eligible as
 soon as $I_{n-1}$, which consists of $L_{n-1}$ consecutive integers whose composites all lie in row $n-1$, has
-length at least $\sqrt{v_n}+1$, since it then contains a multiple of the least prime factor of $c$. The
-Montgomery--Vaughan bound $\pi(x+y)-\pi(x)\le2y/\log y$~\cite{MV} and the Rosser--Schoenfeld bound
-$\pi(x)<1.25506\,x/\log x$~\cite{RoS}
-give $(n-P_n)/(\sqrt{v_{n+1}}+1)\ge1.083$ for $1500\le n\le10^{12}$ (minimum at $n=1500$, the ratio then increases
-towards $\sqrt2$), hence $H(n-1)\Rightarrow H(n)$ for $n>1500$; $H(n)$ is checked directly for $3\le n\le1500$
-(\texttt{A101513/sim.py}, all integers below $583\,511$). Statements (2)--(4) are read off $H(n)$, and a prime
+length at least $\sqrt{v_n}+1$, since it then contains a multiple of the least prime factor of $c$. For $n\ge2400$ this holds by
+the Montgomery--Vaughan bound $\pi(x+y)-\pi(x)\le2y/\log y$~\cite{MV} and the Rosser--Schoenfeld bound
+$\pi(x)<1.25506\,x/\log x$~\cite{RoS}. (a) The interval $I_{n-1}$ of length $L=L_{n-1}$ contains at least
+$L(1-2/\log L)$ composites, all in row $n-1$, so $L(1-2/\log L)\le n-1$ and $L\le2(n-1)$. The primes of row $n$
+are the $p$ with $2p\in I_{n-1}$, so $P_n\le2y/\log y$ with $y=L/2+1\le n$, hence $P_n\le2n/\log n$. (b) The
+integers up to $v=v_{n+1}$ are placed (at most $(n+1)(n+2)/2$ of them) or unplaced primes, so
+$v(1-1.25506/\log v)\le(n+1)(n+2)/2$, which gives $\sqrt v\le\kappa(n+2)$ with $\kappa=0.74160$ (separately for
+$v<10^6$ and $v\ge10^6$). (c) Hence $L_n\ge K_n=n-P_n\ge n-2n/\log n\ge\kappa(n+2)+1\ge\sqrt{v_{n+1}}+1$: the
+middle inequality is $g(n)=n(1-\kappa-2/\log n)-2\kappa-1\ge0$, and $g$ is increasing on $[2400,\infty)$ with
+$g(2400)=0.98$ (\texttt{A101513/ineq2.py}). So $H(n)\Rightarrow H(n+1)$ for $n\ge2400$, and $H(n)$ is checked
+directly for $3\le n\le2500$ (\texttt{A101513/sim.py}). Statements (2)--(4) are read off $H(n)$, and a prime
 $p\ge5$ reached in row $t$ has $v_{t-1}<p<2p$, so it is skipped, while a composite never is. \end{proof}
-Statement (5) is not treated. The explicit inequality is evaluated on a geometric grid with step $5\%$ up to
-$10^{12}$ and argued to be monotone beyond; this step deserves a careful second reading.
+Statement (5) is not treated. A first version of this proof replaced (a)--(c) by a numerical evaluation on a grid
+up to $10^{12}$ and an unproved monotonicity claim; the closed-form step above removes that gap.
 
 \section{Further statements (batches 9 to 12)}\label{s:late2}
 The results of this section and of Section~\ref{s:mathar3} were settled after November 19, 2026. Each proof is
@@ -248,8 +259,7 @@ Now $sE'/E=\sum_ic_is/(1+c_is)=k-\sum_i1/(1+c_is)$, so the bracket is $(k+1)-sE'
 $E^{-1}\bigl((k+1)-sE'/E\bigr)=(k+1)E^{-1}+s\,(E^{-1})'$. Taking $[s^k]$ gives $X=(k+1)b_k+kb_k=m\,b_k$ with
 $b_k=[s^k]E^{-1}\in\mathbb{Z}$. Hence $S(2m,m)\equiv m^2b_k\equiv0\pmod{m^2}$. \end{proof}
 \texttt{A007820/scan.py} checks the divisibility for odd $m\le601$, and \texttt{A007820/reduction.py} the congruence for
-$m\le301$ and the identity $X=mb_k$ for $m\le201$. The same argument gives $m^2\mid h_m(x_1,\dots,x_m)$ whenever the
-$x_i$ pair up as $x_i\equiv m-x_j\pmod m$.
+$m\le301$ and the identity $X=mb_k$ for $m\le201$.
 
 \subsection{Other statements}
 \begin{center}\small\begin{longtable}{R{2.5cm}R{4.4cm}R{2.1cm}R{5cm}}\toprule
