@@ -100,9 +100,11 @@ coefficient is excluded exactly, while agreement of $F$ with the data is not use
 \texttt{mathar3/prove\_all.py} (\texttt{select\_factor}) accepts $F$ only when all other factors are excluded in this
 way, and records the excluding coefficient of each in \texttt{factor\_cert.json}. (A first version kept the first
 factor that agreed with the data, and checked $P$ modulo $x^{110}$ on data extended by the conjectured recurrence,
-\texttt{check4.py}; that check is circular and is kept only as a consistency test.) \emph{Status:} the rerun that produces \texttt{factor\_cert.json} for the $134$ entries has not yet been done
-for this version (to verify); until it is, the choice of the factor in this section rests on the first version's
-procedure, and these entries are proved only conditionally on it. The operator $L(A)$ is then reduced exactly in $\mathbb{Q}(x)[Y]/(P)$ as
+\texttt{check4.py}; that check is circular and is kept only as a consistency test.) \emph{Status:} \texttt{factor\_cert.json} certifies the factor of all $120$ entries of this section that use one
+(the e.g.f.\ and hypergeometric entries below need none), with $N=20$ ($N=17$ for three entries with fewer terms):
+for $119$ of them $P$ has a single irreducible factor of positive degree in $Y$, and for the remaining one (A006343) the
+other factor is excluded at the coefficient of $x^0$. The rerun (logs \texttt{run\_cert*.out}) gives the same ranges of $n$ as the
+first version. The operator $L(A)$ is then reduced exactly in $\mathbb{Q}(x)[Y]/(P)$ as
 in Section~\ref{s:precalg}. For the $9$ entries given by an e.g.f.\ $f=\sum_iR_ie^{H_i}$ with $R_i,H_i$ in a quadratic
 extension of $\mathbb{Q}(x)$, the operator is applied to $b(n)=a(n)/n!$ term by term using
 $(Re^H)'=(R'+RH')e^H$; all exponential terms cancel and a polynomial remains. For the $6$ entries with a
