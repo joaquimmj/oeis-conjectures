@@ -19,5 +19,6 @@ for A in pa.targets:
     except Exception as ex: print(A, "| erreur", str(ex)[:60], flush=True)
     finally: signal.alarm(0)
 json.dump(res, open("results3.json", "w"), indent=1, ensure_ascii=False)
+pa.dump_cert("factor_cert.json")
 ok = [A for A, v in res.items() if v["out"] and all(o[1] is not None and all(m < o[1] for m in o[2]) for o in v["out"])]
 print(len(res), "avec g.f. exploitable dans le nom ;", len(ok), "prouvées :", " ".join(ok))
