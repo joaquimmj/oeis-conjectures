@@ -167,24 +167,33 @@ for a in dict.fromkeys(a for a, *_ in m3):  # A060774 has two conjectured recurr
 
 cat = [c for c in cat if c[0]]
 # ---------------------------------------------------------------- prior work (checked Dec 1, 2026)
-# K = already resolved before us (ours is another proof), Q = immediate consequence of a published result,
+# K = already resolved before us (ours is another proof), Q = follows quickly from a published or classical result,
+# or from a fact already stated in the entry (as the section with the proof says),
 # Cor = the statement as printed is a typo of a statement proved earlier (ours is a correction).
 # Entries not listed: no earlier resolution found in the sources of Section s:related (not a proof of novelty).
 PRIOR = {
     'A005590': ('K', 'Akeran 2004 (Stephan, no.\\ 103)'),
-    'A074355': ('Cor', 'Harris 2004 (Stephan, no.\\ 95)'),
+    'A074355': ('Cor', 'proof reported by Harris 2004, not seen (Stephan, no.\\ 95)'),
     'A000918': ('K', 'Schorn 2020 (OEIS)'),
     'A090826': ('K', 'EYZ 2017, Thm.\\ 19'), 'A111053': ('K', 'EYZ 2017, Thm.\\ 21'),
     'A200312': ('K', 'EYZ 2017, Thm.\\ 28'), 'A210474': ('K', 'EYZ 2017, Thm.\\ 30'),
-    'A002414': ('K', 'Plouffe 1992, p.\\ A.262'),
     'A002467': ('Q', 'derangement numbers'),
     'A285077': ('K', 'Dekking 2017 (OEIS)'), 'A285078': ('K', 'Dekking 2017 (OEIS)'),
     'A284753': ('K', 'Fokkink--Joshi 2025, Thm.\\ 19'),
     'A032123': ('K', 'Niu 2026'), 'A002627': ('K', 'Munarini 2014 (OEIS); Niu 2026'),
     'A001008': ('K', 'Niu 2026'), 'A056789': ('K', 'proof in the entry'),
     'A003959': ('K', 'Anton 2021 (OEIS)'),
-    'A361190': ('Q', 'published theorem'),
+    'A361190': ('Q', 'Denisov--Wachtel'),
+    'A358360': ('Q', 'AASV, Thms.\\ 4, 6'),
+    'A005427': ('Q', 'Odlyzko--Wilf'),
+    'A022344': ('Q', 'Morrison 1980; Munn 2025 (OEIS)'),
+    'A033485': ('Q', 'de Bruijn 1948'),
+    'A014664': ('Q', 'lifting the exponent'),
+    'A083207': ('Q', 'Ianakiev (OEIS)'),
+    'A002414': ('Q', 'closed form in the entry'),
 }
+# formulated earlier without proof (no effect on the classes)
+NOTE = {'A002414': 'formula in Plouffe 1992, p.\\ A.262, as a conjecture'}
 assert set(PRIOR) <= {c[0] for c in cat}, set(PRIOR) - {c[0] for c in cat}
 ids = [c[0] for c in cat]
 dup = sorted({a for a in ids if ids.count(a) > 1})
@@ -200,6 +209,7 @@ with open(OUT + 'catalogue.tex', 'w') as f:
     for a, who, what, r, m, sec in sorted(cat):
         pr = PRIOR.get(a, ('', ''))
         pr = f'{pr[0]}: {pr[1]}' if pr[0] else 'none found'
+        if a in NOTE: pr += '; ' + NOTE[a]
         f.write(f'\\oeis{{{a}}} & {who} & {what} & {names[r]} & {m} & {pr} & \\ref{{{sec}}}\\\\\n')
 with open(OUT + 'counts.tex', 'w') as f:
     f.write(f'\\newcommand{{\\Ntotal}}{{{len(cat)}}}\\newcommand{{\\Ntrue}}{{{res["T"]}}}'

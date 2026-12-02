@@ -20,8 +20,8 @@ found about earlier work, in four classes:
 Status with respect to earlier work & Entries\\\midrule
 no earlier resolution found (first resolution as far as we know) & \Nnew\\
 already resolved earlier; ours is another proof & \Nknown\\
-immediate consequence of a published result & \Ncons\\
-the statement as printed is a typo of a statement proved earlier; ours is a correction & \Ncorr\\\midrule
+short consequence of a published or classical result, or of a fact stated in the entry & \Ncons\\
+the statement as printed is false; ours is a correction (an earlier proof is reported but not seen) & \Ncorr\\\midrule
 total & \Ntotal\\\bottomrule
 \end{tabular}
 \end{center}
@@ -40,7 +40,8 @@ total & \Ntotal\\\bottomrule
 
 \subsection{Earlier and related work}\label{s:related}
 Collections of OEIS conjectures and their solutions go back at least to Plouffe's 1992
-thesis~\cite{Pl}, whose appendix lists generating functions found by guessing and checks some of them, and to
+thesis~\cite{Pl}, whose appendix lists generating functions found experimentally, described there as
+conjectures, and to
 Stephan's list of 100 conjectures~\cite{St}, most of which were solved within months by readers; the record of
 solutions is kept with the list. Ekhad, Yang and Zeilberger~\cite{EYZ} proved many of Mathar's conjectured
 recurrences automatically, by the same principle as Section~\ref{s:precalg} (a recurrence conjectured for an
@@ -48,8 +49,8 @@ algebraic or holonomic generating function is a finite check), and Mathar~\cite{
 recurrences for whole classes of generating functions with roots of polynomials. With \Walnut, Bosma et
 al.~\cite{Bos} and Ashburn~\cite{As} settled many conjectures on automatic and Fibonacci-automatic sequences, and
 Fried~\cite{Fr1,Fr2} treated number-theoretic and generating-function conjectures. Tsoukalas et al.~\cite{Ts}
-report formal (Lean) proofs of $44$ of $492$ OEIS conjectures found by an AI proof-search agent; their published
-proofs concern $27$ entries, none of which is counted here, and their method (formal verification) is
+report formal (Lean) proofs of $44$ of $492$ OEIS conjectures found by an AI proof-search agent; their released
+repository contains $38$ Lean files covering $37$ distinct entries, none of which is counted here, and their method (formal verification) is
 different from ours (hand proofs and exact computation, with scripts).
 
 We checked every counted entry against these sources (Stephan's record, the theorem list of~\cite{EYZ}, the
@@ -57,29 +58,26 @@ sequences of~\cite{Ma21}, Plouffe's appendix for the entries it covers, the entr
 against the full text of each entry as crawled in November 2026 (comments, formulas and links that prove or
 refute the conjecture, or cite a paper that does). This found \Nknown{}~entries already resolved: \oeis{A005590}
 (Akeran 2004, Stephan's no.~103), \oeis{A090826}, \oeis{A111053}, \oeis{A200312}, \oeis{A210474} (\cite{EYZ},
-Theorems~19, 21, 28, 30), \oeis{A002414} (\cite{Pl}, p.~A.262), \oeis{A000918} (P. Schorn, 2020, in the entry),
+Theorems~19, 21, 28, 30), \oeis{A000918} (P. Schorn, 2020, in the entry),
 \oeis{A285077}, \oeis{A285078} (Dekking, 2017, in the entries), \oeis{A284753} (\cite{FJ}, Theorem~19),
 \oeis{A032123}, \oeis{A002627} (\cite{Niu2}; for \oeis{A002627} also Munarini, 2014, in the entry), \oeis{A001008}
-(\cite{Niu1}), \oeis{A056789} and \oeis{A003959} (arguments written in the entries). For \oeis{A074355}, the
-generating function printed in the entry (and in Stephan's no.~95) has a wrong denominator, and Stephan's record
-lists no.~95 as proved by Harris in 2004, presumably in corrected form; the theorem of Section~\ref{s:A074355} is
-counted as a correction of the entry, not a resolution. Two entries
-are immediate consequences of published results (\oeis{A002467}, from the derangement numbers, and
-\oeis{A361190}, from Denisov--Wachtel). For \oeis{A006165}, part~(vii) of Bala's seven statements was proved by
+(\cite{Niu1}), \oeis{A056789} and \oeis{A003959} (arguments written in the entries). The generating function of \oeis{A002414} is in Plouffe's
+appendix (p.~A.262, under A2414/N1966, with a shift of index), as a conjecture: that is prior formulation, not a proof.
+The formula itself follows at once from the cubic closed form of $a(n)$ in the entry, so the entry is a short
+consequence (below). For \oeis{A074355}, the generating function printed in the entry, which is
+Stephan's no.~95, has a wrong coefficient in the denominator; Stephan's record reports a proof of no.~95 by Harris
+(2004), which we have not seen, so we cannot say which statement it covers. What Section~\ref{s:A074355} establishes,
+by its own argument, is the corrected generating function; we count it as a correction. (M.~A. Alekseyev has since
+submitted the correction to the entry.) An entry is in the class ``short consequence'' when the section that settles
+it says that the statement follows in a few lines from a published or classical result, or from a fact already
+stated in the entry: \oeis{A358360} (Theorems~4 and~6 of~\cite{AASV}; the implication is now noted in the entry),
+\oeis{A005427} (the Odlyzko--Wilf formula~\cite{OW}), \oeis{A361190} (Denisov--Wachtel), \oeis{A022344}
+(Morrison's theorem and Munn's identity in the entry), \oeis{A033485} (de Bruijn's expansion~\cite{dB}),
+\oeis{A014664} (lifting the exponent), \oeis{A083207} (Ianakiev's fact in the entry), \oeis{A002414} (closed form in
+the entry) and \oeis{A002467} (derangement numbers). For \oeis{A006165}, part~(vii) of Bala's seven statements was proved by
 Yoo~\cite{Yoo}; parts (i)--(vi) were open. For \oeis{A284894} and \oeis{A285669} boundedness of $nr-a(n)$ was known
 (Dekking, Adamczewski~\cite{Ad}); the conjectured bounds were not. None of the $52$ sequences of~\cite{Ma21} is
 counted. The first version of this paper had missed these sources; we thank M.~A. Alekseyev for pointing to them.
-
-\subsection{Reliability}\label{s:reliability}
-The results rest on three kinds of argument, and the catalogue says which one each entry uses.
-\emph{Proofs for all $n$}: hand proofs (H), \Walnut{} (W), whose \TRUE{} answer is a decision procedure's
-verdict for all $n$, and published theorems (R). \emph{Exact certificates}: the discrepancy computations (X) and
-the algebraic reductions (S) end with a finite check that implies the statement for all $n$, by a lemma stated
-with the method (Sections~\ref{s:method}, \ref{s:precalg}, \ref{s:mathar3}); the check is done in exact
-arithmetic, and the certificate is stored in the repository. \emph{Finite checks}: computations up to a bound
-(``agrees for $n\le N$'', grids of values) are never counted as proofs; where a section mentions one, it is only
-a consistency check of a proof given separately. Counterexamples (C) are exact computations of a single value,
-recomputed by an independent program (Appendix~\ref{a:verif}).
 
 The complete list, with the author of each conjecture, the result, the method and the section with the
 proof, is Appendix~\ref{a:catalogue}.
@@ -135,12 +133,29 @@ still presented the statement as open, but we mark the trivial ones as such.
   Alekseyev--Amdeberhan--Shallit--Vukusic for $\nu_3$ of Delannoy numbers (\oeis{A358360}).
 \end{description}
 
-\subsection{Reliability}
-None of these proofs has been refereed. Every proof was
-checked by programs written from the OEIS definitions, independently of the code that found the result.
-On November 19, 2026, the whole verification suite was re-run from a fresh clone of the repository: all
-seventeen \Walnut{} scripts give exactly the recorded answers, and the Python checks pass (Appendix~\ref{a:verif}).
-Each falsity claim was also re-checked against the data of the entry fetched from the OEIS on that day.
+\subsection{Reliability}\label{s:reliability}
+None of these proofs has been refereed. The results rest on three kinds of argument, and the catalogue says which
+one each entry uses. \emph{Proofs for all $n$}: hand proofs (H), \Walnut{} (W), whose \TRUE{} answer is a decision
+procedure's verdict for all $n$, and published theorems (R). \emph{Exact certificates}: the discrepancy computations
+(X) and the algebraic reductions (S) end with a finite check that implies the statement for all $n$, by a lemma
+stated with the method (Sections~\ref{s:method}, \ref{s:precalg}, \ref{s:mathar3}); the check is done in exact
+arithmetic and stored in the repository. \emph{Finite checks}: computations up to a bound (``agrees for $n\le N$'')
+are never counted as proofs; where a section mentions one, it is only a consistency check of a proof given
+separately. Counterexamples (C) are exact computations of single values.
+
+The checks were run at three dates, and we keep them apart.
+\begin{itemize}
+\item \emph{November 19, 2026}: the whole verification suite of the first version (Parts~I--IV as they stood then)
+was re-run from a fresh clone: all seventeen \Walnut{} scripts give exactly the recorded answers and the Python checks
+pass (Appendix~\ref{a:verif}); each falsity claim was re-checked against the entry fetched from the OEIS that day.
+\item \emph{November 30, 2026}: Sections~\ref{s:A123722}--\ref{s:batch12} and~\ref{s:mathar3} were added. Each comes
+with its own scripts, run when the section was written; they were \emph{not} part of the November~19 re-run. On
+December~1 the checks of Part~I and the divisibility of Section~\ref{s:A007820} were run again (Appendix~\ref{a:verif}),
+and the proof of Section~\ref{s:A101513} was completed (base case recomputed up to $2500$ rows).
+\item \emph{December 2, 2026}: the pipeline of Section~\ref{s:mathar3} was re-run in full with the exact choice of the
+factor (Lemma~\ref{l:factor}); it certifies all $120$ entries that need a choice and gives the same ranges of $n$ as
+before (\texttt{mathar3/factor\_cert.json}, \texttt{run\_cert*.out}).
+\end{itemize}
 The search for prior work was a web and arXiv search and a reading of each entry; for some entries the
 original paper could not be read, and we say so. Before any of these results is submitted to the OEIS,
 the corresponding prior-work check should be completed.

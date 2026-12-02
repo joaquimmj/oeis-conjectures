@@ -24,7 +24,7 @@
 \large Binary morphic words, Kimberling's discrepancy and limit conjectures,\\ complementary equations, and
 individual problems}
 \author{Joaquim Manji-Jung\\ Paris}
-\date{November 19, 2026; revised December 1, 2026\\[2pt] {\small Preprint, not peer reviewed}}
+\date{November 19, 2026; revised December 2, 2026\\[2pt] {\small Preprint, not peer reviewed}}
 
 \begin{document}\maketitle
 
@@ -32,9 +32,9 @@ individual problems}
 We settle conjectures stated in \Ntotal{} entries of the On-Line Encyclopedia of Integer Sequences (OEIS):
 \Ntrue{} are true, \Nfalse{} are false as stated, \Nmixed{} are partly true and partly false, and \Ntwo{} holds
 only from $n=2$ on. For \Nnew{} of these entries we found no earlier resolution; \Nknown{} had already been
-resolved (by Stephan's correspondents in 2004, Ekhad--Yang--Zeilberger, Plouffe, Dekking, Fokkink--Joshi, Niu and
-others), \Ncons{} follow at once from published results and \Ncorr{} is a correction of a misprinted formula; each case
-is marked in the catalogue. The conjectures come from more than thirty contributors, among them C.~Kimberling,
+resolved (by Stephan's correspondents in 2004, Ekhad--Yang--Zeilberger, Dekking, Fokkink--Joshi, Niu and others),
+\Ncons{} are short consequences of published or classical results or of facts stated in the entry, and \Ncorr{} is a
+correction of a misprinted formula; each case is marked in the catalogue. The conjectures come from more than thirty contributors, among them C.~Kimberling,
 R.~J.~Mathar, P.~Bala, V.~Kotesovec, V.~Shevelev, R.~Stephan, D.~Callan, P.~Hadjicostas, V.~Yanev and
 N.~J.~A.~Sloane. The main result is a proof of the conjecture of Doche and Mend\`es France (2001) on the number of
 real roots of the polynomials $\sum_{j<2^n}\mathrm{GRS}(j)\,y^{\mathrm{wt}(j)}$ (\oeis{A347171}), which they had
@@ -47,9 +47,11 @@ morphic words, of which $63$ are true (in most cases with the exact infimum and 
 explicit counterexamples such as $n=2\,977\,771$ for \oeis{A284364}. Later batches add Bala's conjecture that $(2n+1)^2$ divides
 $S(2(2n+1),2n+1)$ (\oeis{A007820}) and $134$ polynomial recurrences conjectured by R.~J.~Mathar. The tools are hand proofs,
 the \Walnut{} prover, exact computation with certificates in $\mathbb{Q}(\sqrt d)$, Perron--Frobenius
-frequencies and exact computer algebra. Every computational claim was re-run on November 19, 2026 from the
-public repository; Sections~\ref{s:A123722}--\ref{s:batch12} and~\ref{s:mathar3} were added on November 30, 2026,
-and the comparison with earlier work (Section~\ref{s:related}) on December 1, 2026.
+frequencies and exact computer algebra. The computational claims of the first version were re-run from a fresh
+clone of the public repository on November 19, 2026. Sections~\ref{s:A123722}--\ref{s:batch12} and~\ref{s:mathar3},
+added on November 30, 2026, were checked by their own scripts when written, not by that re-run; the pipeline of
+Section~\ref{s:mathar3} was re-run in full on December 2, 2026 with an exact certificate for the choice of factor.
+The comparison with earlier work (Section~\ref{s:related}) was added on December 1--2, 2026.
 \end{abstract}
 
 \tableofcontents
