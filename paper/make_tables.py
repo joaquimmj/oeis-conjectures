@@ -217,6 +217,20 @@ with open(OUT + 'counts.tex', 'w') as f:
             f'\\newcommand{{\\Nnew}}{{{nnew}}}\\newcommand{{\\Nknown}}{{{nov["K"]}}}\\newcommand{{\\Ncons}}{{{nov["Q"]}}}'
             f'\\newcommand{{\\Ncorr}}{{{nov["Cor"]}}}\n')
 
+# ---------------------------------------------------------------- dated record (paper/first_dates.py writes dates.tsv)
+if os.path.exists(OUT + 'dates.tsv'):
+    dates = {a: (h, d) for a, h, d in (l.rstrip('\n').split('\t') for l in open(OUT + 'dates.tsv'))}
+    short = {'T': 'true', 'F': 'false', 'M': 'mixed', 'T2': 'true, $n\\ge2$'}
+    cells = []
+    for a, who, what, r, m, sec in sorted(cat):
+        h, d = dates[a]
+        cells.append(f'\\oeis{{{a}}} & {short[r]} & {d} & \\href{{https://github.com/joaquimmj/oeis-conjectures/commit/{h}}}{{\\texttt{{{h}}}}}')
+    half = (len(cells) + 1) // 2
+    with open(OUT + 'dated.tex', 'w') as f:
+        for i in range(half):
+            right = cells[half + i] if half + i < len(cells) else '&&&'
+            f.write(cells[i] + ' & ' + right + '\\\\\n')
+
 # ---------------------------------------------------------------- complementary equations
 def tex_expr(s):
     s = s.replace('**', '^').replace('*', '')
