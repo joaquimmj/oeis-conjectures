@@ -16,7 +16,8 @@ not refereed yet). Part I is the original note on binary morphic words; the othe
 **Highlights**
 - [A347171](https://oeis.org/A347171): the conjecture of Doche and Mendès France (2001) on the number of real
   roots of the Rudin–Shapiro polynomials P_n(y) = Σ GRS(j) y^wt(j) is true; all real roots are simple. The authors
-  had checked it up to degree 200 and wrote that they could not prove it.
+  had checked it up to degree 200 and wrote that they could not prove it. Paper: [arXiv:2612.15830](https://arxiv.org/abs/2612.15830)
+  (math.CO).
 - [A284364](https://oeis.org/A284364): Kimberling's bound is false, first at n = 2,977,771 (published in the OEIS).
 - [A033485](https://oeis.org/A033485): Cloitre's constant 1.64… is wrong; the limit is 2 log 2.
 - [A366860](https://oeis.org/A366860), [A371176](https://oeis.org/A371176), [A005427](https://oeis.org/A005427):
