@@ -19,6 +19,9 @@ not refereed yet). Part I is the original note on binary morphic words; the othe
   had checked it up to degree 200 and wrote that they could not prove it. Paper: [arXiv:2612.15830](https://arxiv.org/abs/2612.15830)
   (math.CO).
 - [A284364](https://oeis.org/A284364): Kimberling's bound is false, first at n = 2,977,771 (published in the OEIS).
+- Kimberling's 2017 conjectures on binary morphic words, 140 entries: 55 bounds true, with their exact optimal
+  values; 13 bounds false; 63 limits true; 8 limits false; one bound holds only from n = 2 on. Note:
+  [Kimberling's discrepancy and limit conjectures for binary morphic words](conjectures/kimberling/paper/note.pdf).
 - [A033485](https://oeis.org/A033485): Cloitre's constant 1.64… is wrong; the limit is 2 log 2.
 - [A366860](https://oeis.org/A366860), [A371176](https://oeis.org/A371176), [A005427](https://oeis.org/A005427):
   Gutkovskiy's nested recursions for every k, Kotesovec's exponent, Hadjicostas's Josephus conjecture for every k.
